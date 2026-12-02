@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Hack 3 · Macht klare Agreements · House of Future Skills</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;padding:0;background:#FFFFFF;color:#1C2236;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#1C2236;text-decoration:underline;text-decoration-color:#FECC32;text-decoration-thickness:2px}
+a:hover{color:#EF774E}
+textarea,button,input{font-family:inherit}
+button:disabled{opacity:0.45;cursor:not-allowed}
+input::placeholder,textarea::placeholder{color:#4F5466}
+@keyframes blobA{0%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:58% 42% 61% 39%/45% 55% 45% 55%}25%{transform:translate(-220px,120px) rotate(25deg) scale(1.25,0.85);border-radius:30% 70% 40% 60%/65% 30% 70% 35%}50%{transform:translate(-380px,320px) rotate(50deg) scale(0.9,1.2);border-radius:70% 30% 65% 35%/35% 70% 30% 65%}75%{transform:translate(-160px,420px) rotate(20deg) scale(1.15);border-radius:45% 55% 30% 70%/60% 40% 60% 40%}100%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:58% 42% 61% 39%/45% 55% 45% 55%}}
+@keyframes blobB{0%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:45% 55% 52% 48%/55% 45% 55% 45%}25%{transform:translate(260px,-180px) rotate(-30deg) scale(0.85,1.3);border-radius:70% 30% 35% 65%/40% 70% 30% 60%}50%{transform:translate(480px,-80px) rotate(-55deg) scale(1.3,0.9);border-radius:35% 65% 70% 30%/65% 35% 65% 35%}75%{transform:translate(220px,180px) rotate(-15deg) scale(1.1);border-radius:60% 40% 30% 70%/30% 60% 40% 70%}100%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:45% 55% 52% 48%/55% 45% 55% 45%}}
+@keyframes blobC{0%{transform:translate(0,0) scale(1) rotate(0deg);border-radius:50% 50% 40% 60%/55% 40% 60% 45%}25%{transform:translate(-200px,-260px) scale(1.3,0.8) rotate(35deg);border-radius:30% 70% 60% 40%/70% 30% 70% 30%}50%{transform:translate(-420px,-380px) scale(0.85,1.25) rotate(70deg);border-radius:65% 35% 30% 70%/40% 65% 35% 60%}75%{transform:translate(-240px,-120px) scale(1.2) rotate(30deg);border-radius:40% 60% 70% 30%/60% 40% 60% 40%}100%{transform:translate(0,0) scale(1) rotate(0deg);border-radius:50% 50% 40% 60%/55% 40% 60% 45%}}
+@keyframes toastIn{from{opacity:0;transform:translate(-50%,16px)}to{opacity:1;transform:translate(-50%,0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes popIn{from{opacity:0;transform:translateY(16px) scale(0.97)}to{opacity:1;transform:none}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-3deg) scale(1.02)}75%{transform:rotate(3deg) scale(1.02)}}
+
+@media (prefers-reduced-motion: reduce){[data-blob]{animation:none !important}[data-reveal],[data-word],[data-mark]{transition:none !important}[data-anim]{animation:none !important}}
+</style>
+</helmet>
+
+<div style="position:relative;min-height:100vh;overflow:hidden;">
+  <div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none;z-index:0;">
+    <div data-blob="1" style="position:absolute;top:-120px;right:-140px;width:380px;height:350px;background:#FECC32;opacity:0.3;animation:blobA 38s ease-in-out infinite;"></div>
+    <div data-blob="2" style="position:absolute;top:36%;left:-180px;width:400px;height:370px;background:#FFF6DC;opacity:0.5;animation:blobB 46s ease-in-out infinite;"></div>
+    <div data-blob="3" style="position:absolute;bottom:-100px;right:-140px;width:340px;height:320px;background:#FECC32;opacity:0.25;animation:blobC 42s ease-in-out infinite;"></div>
+  </div>
+
+  <main data-screen-label="Hack 3" style="position:relative;z-index:1;max-width:760px;margin:0 auto;padding:28px 24px 120px;display:flex;flex-direction:column;gap:80px;">
+    <header style="display:flex;flex-direction:column;gap:24px;">
+      <div data-reveal="1" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:24px;">
+        <a href="./Uebersicht.dc.html" aria-label="House of Future Skills, zur Übersicht" style="display:inline-flex;align-items:center;min-height:44px;text-decoration:none;"><img src="./assets/logo-hofs.svg" alt="House of Future Skills" style="height:40px;width:auto;display:block;"></a>
+        <span style="font-size:15px;font-weight:600;color:#4F5466;">Happy Meeting · Hack 3 von 13</span>
+      </div>
+      <h2 data-reveal="1" data-headline="1" style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(32px,7vw,40px);line-height:1.15;letter-spacing:-0.01em;text-wrap:pretty;">Macht klare <span data-mark="1" style="background-image: linear-gradient(rgb(254, 204, 50), rgb(254, 204, 50)); background-repeat: no-repeat; background-position: 0px 92%; background-size: 100% 52%; border-radius: 0.35em 0.15em 0.45em 0.2em / 0.3em 0.5em 0.25em 0.45em; padding: 0px 0.14em; margin: 0px -0.06em; -webkit-box-decoration-break: clone; box-decoration-break: clone;">Agreements</span> für eure Meetings</h2>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.5;color:#1C2236;max-width:560px;text-wrap:pretty;">Wenige, aber glasklare Spielregeln, die ihr gemeinsam vereinbart, halten länger als alles, was euch vorgesetzt wird. In diesem Hack bereitest du eure eigenen vor.</p>
+    </header>
+
+    <section style="display:grid;grid-template-columns:minmax(0,1fr);gap:20px;">
+      <h3 data-reveal="1" style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Der Hack in Kürze</h3>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.6;text-wrap:pretty;max-width:620px;">Niemand mag Regeln. Chaos und Anarchie mögen wir noch weniger. Deshalb heissen sie hier Agreements: gemeinsam vereinbart, und sie gelten für alle gleich. Unabhängig von Hierarchie, Gehalt oder Lautstärke.</p>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.6;text-wrap:pretty;max-width:620px;">Du legst hier nichts fest. Du bereitest einen Entwurf vor, den du ins nächste Meeting mitbringst. <strong style="font-weight:600;">Das Team entscheidet.</strong></p>
+    </section>
+
+
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:20px;">
+      <h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">1. Die Klassiker</h3>
+      <p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Für eure Inspiration: Paradebeispiele aus der Praxis.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;"><sc-if value="{{ classicChips_0._ok }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ classicChips_0.pick }}" aria-pressed="{{ classicChips_0.sel }}" title="{{ classicChips_0.title }}" style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px 10px 10px;min-height:44px;border-radius:99px;border:2px solid {{ classicChips_0.border }};background:{{ classicChips_0.bg }};color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:all 0.25s;font-family:inherit;" style-hover="transform:translateY(-2px);border-color:#FECC32;box-shadow:0 6px 16px rgba(28,34,54,0.10)"><span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;background:{{ classicChips_0.iconBg }};font-size:15px;font-weight:600;line-height:1;">{{ classicChips_0.icon }}</span>Pünktlich sein</button></sc-if><sc-if value="{{ classicChips_1._ok }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ classicChips_1.pick }}" aria-pressed="{{ classicChips_1.sel }}" title="{{ classicChips_1.title }}" style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px 10px 10px;min-height:44px;border-radius:99px;border:2px solid {{ classicChips_1.border }};background:{{ classicChips_1.bg }};color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:all 0.25s;font-family:inherit;" style-hover="transform:translateY(-2px);border-color:#FECC32;box-shadow:0 6px 16px rgba(28,34,54,0.10)"><span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;background:{{ classicChips_1.iconBg }};font-size:15px;font-weight:600;line-height:1;">{{ classicChips_1.icon }}</span>Handy aus</button></sc-if><sc-if value="{{ classicChips_2._ok }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ classicChips_2.pick }}" aria-pressed="{{ classicChips_2.sel }}" title="{{ classicChips_2.title }}" style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px 10px 10px;min-height:44px;border-radius:99px;border:2px solid {{ classicChips_2.border }};background:{{ classicChips_2.bg }};color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:all 0.25s;font-family:inherit;" style-hover="transform:translateY(-2px);border-color:#FECC32;box-shadow:0 6px 16px rgba(28,34,54,0.10)"><span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;background:{{ classicChips_2.iconBg }};font-size:15px;font-weight:600;line-height:1;">{{ classicChips_2.icon }}</span>Ausreden lassen</button></sc-if><sc-if value="{{ classicChips_3._ok }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ classicChips_3.pick }}" aria-pressed="{{ classicChips_3.sel }}" title="{{ classicChips_3.title }}" style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px 10px 10px;min-height:44px;border-radius:99px;border:2px solid {{ classicChips_3.border }};background:{{ classicChips_3.bg }};color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:all 0.25s;font-family:inherit;" style-hover="transform:translateY(-2px);border-color:#FECC32;box-shadow:0 6px 16px rgba(28,34,54,0.10)"><span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;background:{{ classicChips_3.iconBg }};font-size:15px;font-weight:600;line-height:1;">{{ classicChips_3.icon }}</span>Pünktlich aufhören</button></sc-if><sc-if value="{{ classicChips_4._ok }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ classicChips_4.pick }}" aria-pressed="{{ classicChips_4.sel }}" title="{{ classicChips_4.title }}" style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px 10px 10px;min-height:44px;border-radius:99px;border:2px solid {{ classicChips_4.border }};background:{{ classicChips_4.bg }};color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:all 0.25s;font-family:inherit;" style-hover="transform:translateY(-2px);border-color:#FECC32;box-shadow:0 6px 16px rgba(28,34,54,0.10)"><span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;background:{{ classicChips_4.iconBg }};font-size:15px;font-weight:600;line-height:1;">{{ classicChips_4.icon }}</span>Laptop zu</button></sc-if><sc-if value="{{ classicChips_5._ok }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ classicChips_5.pick }}" aria-pressed="{{ classicChips_5.sel }}" title="{{ classicChips_5.title }}" style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px 10px 10px;min-height:44px;border-radius:99px;border:2px solid {{ classicChips_5.border }};background:{{ classicChips_5.bg }};color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:all 0.25s;font-family:inherit;" style-hover="transform:translateY(-2px);border-color:#FECC32;box-shadow:0 6px 16px rgba(28,34,54,0.10)"><span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;background:{{ classicChips_5.iconBg }};font-size:15px;font-weight:600;line-height:1;">{{ classicChips_5.icon }}</span>Kamera an</button></sc-if><sc-if value="{{ classicChips_6._ok }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ classicChips_6.pick }}" aria-pressed="{{ classicChips_6.sel }}" title="{{ classicChips_6.title }}" style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px 10px 10px;min-height:44px;border-radius:99px;border:2px solid {{ classicChips_6.border }};background:{{ classicChips_6.bg }};color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:all 0.25s;font-family:inherit;" style-hover="transform:translateY(-2px);border-color:#FECC32;box-shadow:0 6px 16px rgba(28,34,54,0.10)"><span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;background:{{ classicChips_6.iconBg }};font-size:15px;font-weight:600;line-height:1;">{{ classicChips_6.icon }}</span>Ohne Agenda kein Meeting</button></sc-if><sc-if value="{{ classicChips_7._ok }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ classicChips_7.pick }}" aria-pressed="{{ classicChips_7.sel }}" title="{{ classicChips_7.title }}" style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px 10px 10px;min-height:44px;border-radius:99px;border:2px solid {{ classicChips_7.border }};background:{{ classicChips_7.bg }};color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:all 0.25s;font-family:inherit;" style-hover="transform:translateY(-2px);border-color:#FECC32;box-shadow:0 6px 16px rgba(28,34,54,0.10)"><span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;background:{{ classicChips_7.iconBg }};font-size:15px;font-weight:600;line-height:1;">{{ classicChips_7.icon }}</span>Ein Gespräch aufs Mal</button></sc-if><sc-if value="{{ classicChips_8._ok }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ classicChips_8.pick }}" aria-pressed="{{ classicChips_8.sel }}" title="{{ classicChips_8.title }}" style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px 10px 10px;min-height:44px;border-radius:99px;border:2px solid {{ classicChips_8.border }};background:{{ classicChips_8.bg }};color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:all 0.25s;font-family:inherit;" style-hover="transform:translateY(-2px);border-color:#FECC32;box-shadow:0 6px 16px rgba(28,34,54,0.10)"><span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;background:{{ classicChips_8.iconBg }};font-size:15px;font-weight:600;line-height:1;">{{ classicChips_8.icon }}</span>Kurz fassen</button></sc-if><sc-if value="{{ classicChips_9._ok }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ classicChips_9.pick }}" aria-pressed="{{ classicChips_9.sel }}" title="{{ classicChips_9.title }}" style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px 10px 10px;min-height:44px;border-radius:99px;border:2px solid {{ classicChips_9.border }};background:{{ classicChips_9.bg }};color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:all 0.25s;font-family:inherit;" style-hover="transform:translateY(-2px);border-color:#FECC32;box-shadow:0 6px 16px rgba(28,34,54,0.10)"><span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;background:{{ classicChips_9.iconBg }};font-size:15px;font-weight:600;line-height:1;">{{ classicChips_9.icon }}</span>Zwei-Füsse-Regel</button></sc-if><sc-if value="{{ classicChips_10._ok }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ classicChips_10.pick }}" aria-pressed="{{ classicChips_10.sel }}" title="{{ classicChips_10.title }}" style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px 10px 10px;min-height:44px;border-radius:99px;border:2px solid {{ classicChips_10.border }};background:{{ classicChips_10.bg }};color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:all 0.25s;font-family:inherit;" style-hover="transform:translateY(-2px);border-color:#FECC32;box-shadow:0 6px 16px rgba(28,34,54,0.10)"><span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;background:{{ classicChips_10.iconBg }};font-size:15px;font-weight:600;line-height:1;">{{ classicChips_10.icon }}</span>Bleibt im Raum</button></sc-if></div>
+    </section>
+
+    <section style="display:flex;flex-direction:column;gap:20px;">
+      <div data-reveal="1" style="display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;">
+        <h3 style="margin:0;font-size:25px;font-weight:600;line-height:1.2;">2. Eure Suchfelder</h3>
+        
+      </div>
+      <p data-reveal="1" style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Hand aufs Herz: Was nervt euch an euren Meetings gerade? Wähle ein Suchfeld und formuliere ein Agreement dagegen. Kurz, positiv, für alle machbar. Maximal fünf insgesamt, Klassiker zählen mit.</p>
+      <div style="display:grid;grid-template-columns:minmax(0,1fr);gap:8px;">
+        <sc-if value="{{ fieldCards_0._ok }}" hint-placeholder-val="{{ true }}">
+          <div data-reveal="1" data-card="{{ fieldCards_0.id }}" style="position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;border:2px solid {{ fieldCards_0.border }};background:{{ fieldCards_0.bg }};transition:background 0.35s,border-color 0.35s,box-shadow 0.35s;box-shadow:{{ fieldCards_0.shadow }};">
+  <button type="button" onClick="{{ fieldCards_0.open }}" aria-expanded="{{ fieldCards_0.isOpen }}" style="display:flex;align-items:center;gap:12px;width:100%;padding:10px 16px;min-height:52px;text-align:left;border:none;background:transparent;color:#1C2236;cursor:pointer;font-family:inherit;">
+    <span style="display:flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;border:2px solid {{ fieldCards_0.checkBorder }};background:{{ fieldCards_0.checkBg }};color:#FFFFFF;font-size:14px;font-weight:600;line-height:1;transition:all 0.3s;">{{ fieldCards_0.mark }}</span>
+    <span style="display:flex;flex-direction:column;gap:2px;flex:1;min-width:0;">
+      
+      <span style="font-size:16px;font-weight:600;line-height:1.35;text-wrap:pretty;">Am Ende weiss niemand, was entschieden wurde.</span>
+    </span>
+    <span style="flex:none;display:inline-block;width:10px;height:10px;border-right:2px solid #4F5466;border-bottom:2px solid #4F5466;transform:{{ fieldCards_0.chevron }};transition:transform 0.3s;margin:0 4px 0 2px;"></span>
+  </button>
+  <div style="display:grid;grid-template-rows:{{ fieldCards_0.rows }};transition:grid-template-rows 0.4s cubic-bezier(.2,.8,.2,1);"><div style="overflow:hidden;"><div style="display:flex;flex-direction:column;gap:10px;padding:0 16px 16px 52px;"><input type="text" value="{{ fieldCards_0.value }}" onChange="{{ fieldCards_0.set }}" onFocus="{{ fieldCards_0.focus }}" readOnly="{{ fieldCards_0.locked }}" placeholder="" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6"><div style="display:flex;"><button type="button" onClick="{{ fieldCards_0.useEx }}" style="display:inline-flex;align-items:center;gap:6px;padding:6px 12px;min-height:36px;border-radius:99px;border:1.5px dashed #CEDFF8;background:transparent;font-size:13px;line-height:1.35;color:#4F5466;cursor:pointer;text-align:left;font-family:inherit;" style-hover="border-color:#FECC32;color:#1C2236">+ Wir halten jede Entscheidung schriftlich fest.</button></div></div></div></div></div>
+        </sc-if><sc-if value="{{ fieldCards_1._ok }}" hint-placeholder-val="{{ true }}">
+          <div data-reveal="1" data-card="{{ fieldCards_1.id }}" style="position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;border:2px solid {{ fieldCards_1.border }};background:{{ fieldCards_1.bg }};transition:background 0.35s,border-color 0.35s,box-shadow 0.35s;box-shadow:{{ fieldCards_1.shadow }};">
+  <button type="button" onClick="{{ fieldCards_1.open }}" aria-expanded="{{ fieldCards_1.isOpen }}" style="display:flex;align-items:center;gap:12px;width:100%;padding:10px 16px;min-height:52px;text-align:left;border:none;background:transparent;color:#1C2236;cursor:pointer;font-family:inherit;">
+    <span style="display:flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;border:2px solid {{ fieldCards_1.checkBorder }};background:{{ fieldCards_1.checkBg }};color:#FFFFFF;font-size:14px;font-weight:600;line-height:1;transition:all 0.3s;">{{ fieldCards_1.mark }}</span>
+    <span style="display:flex;flex-direction:column;gap:2px;flex:1;min-width:0;">
+      
+      <span style="font-size:16px;font-weight:600;line-height:1.35;text-wrap:pretty;">Wir kommen vom Hundertsten ins Tausendste.</span>
+    </span>
+    <span style="flex:none;display:inline-block;width:10px;height:10px;border-right:2px solid #4F5466;border-bottom:2px solid #4F5466;transform:{{ fieldCards_1.chevron }};transition:transform 0.3s;margin:0 4px 0 2px;"></span>
+  </button>
+  <div style="display:grid;grid-template-rows:{{ fieldCards_1.rows }};transition:grid-template-rows 0.4s cubic-bezier(.2,.8,.2,1);"><div style="overflow:hidden;"><div style="display:flex;flex-direction:column;gap:10px;padding:0 16px 16px 52px;"><input type="text" value="{{ fieldCards_1.value }}" onChange="{{ fieldCards_1.set }}" onFocus="{{ fieldCards_1.focus }}" readOnly="{{ fieldCards_1.locked }}" placeholder="" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6"><div style="display:flex;"><button type="button" onClick="{{ fieldCards_1.useEx }}" style="display:inline-flex;align-items:center;gap:6px;padding:6px 12px;min-height:36px;border-radius:99px;border:1.5px dashed #CEDFF8;background:transparent;font-size:13px;line-height:1.35;color:#4F5466;cursor:pointer;text-align:left;font-family:inherit;" style-hover="border-color:#FECC32;color:#1C2236">+ Was nicht zum Thema gehört, kommt auf den Parkplatz.</button></div></div></div></div></div>
+        </sc-if><sc-if value="{{ fieldCards_2._ok }}" hint-placeholder-val="{{ true }}">
+          <div data-reveal="1" data-card="{{ fieldCards_2.id }}" style="position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;border:2px solid {{ fieldCards_2.border }};background:{{ fieldCards_2.bg }};transition:background 0.35s,border-color 0.35s,box-shadow 0.35s;box-shadow:{{ fieldCards_2.shadow }};">
+  <button type="button" onClick="{{ fieldCards_2.open }}" aria-expanded="{{ fieldCards_2.isOpen }}" style="display:flex;align-items:center;gap:12px;width:100%;padding:10px 16px;min-height:52px;text-align:left;border:none;background:transparent;color:#1C2236;cursor:pointer;font-family:inherit;">
+    <span style="display:flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;border:2px solid {{ fieldCards_2.checkBorder }};background:{{ fieldCards_2.checkBg }};color:#FFFFFF;font-size:14px;font-weight:600;line-height:1;transition:all 0.3s;">{{ fieldCards_2.mark }}</span>
+    <span style="display:flex;flex-direction:column;gap:2px;flex:1;min-width:0;">
+      
+      <span style="font-size:16px;font-weight:600;line-height:1.35;text-wrap:pretty;">Aufgaben versanden nach dem Meeting.</span>
+    </span>
+    <span style="flex:none;display:inline-block;width:10px;height:10px;border-right:2px solid #4F5466;border-bottom:2px solid #4F5466;transform:{{ fieldCards_2.chevron }};transition:transform 0.3s;margin:0 4px 0 2px;"></span>
+  </button>
+  <div style="display:grid;grid-template-rows:{{ fieldCards_2.rows }};transition:grid-template-rows 0.4s cubic-bezier(.2,.8,.2,1);"><div style="overflow:hidden;"><div style="display:flex;flex-direction:column;gap:10px;padding:0 16px 16px 52px;"><input type="text" value="{{ fieldCards_2.value }}" onChange="{{ fieldCards_2.set }}" onFocus="{{ fieldCards_2.focus }}" readOnly="{{ fieldCards_2.locked }}" placeholder="" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6"><div style="display:flex;"><button type="button" onClick="{{ fieldCards_2.useEx }}" style="display:inline-flex;align-items:center;gap:6px;padding:6px 12px;min-height:36px;border-radius:99px;border:1.5px dashed #CEDFF8;background:transparent;font-size:13px;line-height:1.35;color:#4F5466;cursor:pointer;text-align:left;font-family:inherit;" style-hover="border-color:#FECC32;color:#1C2236">+ Jede Aufgabe hat einen Namen und ein Datum.</button></div></div></div></div></div>
+        </sc-if><sc-if value="{{ fieldCards_3._ok }}" hint-placeholder-val="{{ true }}">
+          <div data-reveal="1" data-card="{{ fieldCards_3.id }}" style="position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;border:2px solid {{ fieldCards_3.border }};background:{{ fieldCards_3.bg }};transition:background 0.35s,border-color 0.35s,box-shadow 0.35s;box-shadow:{{ fieldCards_3.shadow }};">
+  <button type="button" onClick="{{ fieldCards_3.open }}" aria-expanded="{{ fieldCards_3.isOpen }}" style="display:flex;align-items:center;gap:12px;width:100%;padding:10px 16px;min-height:52px;text-align:left;border:none;background:transparent;color:#1C2236;cursor:pointer;font-family:inherit;">
+    <span style="display:flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;border:2px solid {{ fieldCards_3.checkBorder }};background:{{ fieldCards_3.checkBg }};color:#FFFFFF;font-size:14px;font-weight:600;line-height:1;transition:all 0.3s;">{{ fieldCards_3.mark }}</span>
+    <span style="display:flex;flex-direction:column;gap:2px;flex:1;min-width:0;">
+      
+      <span style="font-size:16px;font-weight:600;line-height:1.35;text-wrap:pretty;">Es reden immer dieselben.</span>
+    </span>
+    <span style="flex:none;display:inline-block;width:10px;height:10px;border-right:2px solid #4F5466;border-bottom:2px solid #4F5466;transform:{{ fieldCards_3.chevron }};transition:transform 0.3s;margin:0 4px 0 2px;"></span>
+  </button>
+  <div style="display:grid;grid-template-rows:{{ fieldCards_3.rows }};transition:grid-template-rows 0.4s cubic-bezier(.2,.8,.2,1);"><div style="overflow:hidden;"><div style="display:flex;flex-direction:column;gap:10px;padding:0 16px 16px 52px;"><input type="text" value="{{ fieldCards_3.value }}" onChange="{{ fieldCards_3.set }}" onFocus="{{ fieldCards_3.focus }}" readOnly="{{ fieldCards_3.locked }}" placeholder="" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6"><div style="display:flex;"><button type="button" onClick="{{ fieldCards_3.useEx }}" style="display:inline-flex;align-items:center;gap:6px;padding:6px 12px;min-height:36px;border-radius:99px;border:1.5px dashed #CEDFF8;background:transparent;font-size:13px;line-height:1.35;color:#4F5466;cursor:pointer;text-align:left;font-family:inherit;" style-hover="border-color:#FECC32;color:#1C2236">+ Bei wichtigen Fragen kommen alle zu Wort.</button></div></div></div></div></div>
+        </sc-if><sc-if value="{{ fieldCards_4._ok }}" hint-placeholder-val="{{ true }}">
+          <div data-reveal="1" data-card="{{ fieldCards_4.id }}" style="position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;border:2px solid {{ fieldCards_4.border }};background:{{ fieldCards_4.bg }};transition:background 0.35s,border-color 0.35s,box-shadow 0.35s;box-shadow:{{ fieldCards_4.shadow }};">
+  <button type="button" onClick="{{ fieldCards_4.open }}" aria-expanded="{{ fieldCards_4.isOpen }}" style="display:flex;align-items:center;gap:12px;width:100%;padding:10px 16px;min-height:52px;text-align:left;border:none;background:transparent;color:#1C2236;cursor:pointer;font-family:inherit;">
+    <span style="display:flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;border:2px solid {{ fieldCards_4.checkBorder }};background:{{ fieldCards_4.checkBg }};color:#FFFFFF;font-size:14px;font-weight:600;line-height:1;transition:all 0.3s;">{{ fieldCards_4.mark }}</span>
+    <span style="display:flex;flex-direction:column;gap:2px;flex:1;min-width:0;">
+      
+      <span style="font-size:16px;font-weight:600;line-height:1.35;text-wrap:pretty;">Die echte Kritik kommt erst danach im Flur.</span>
+    </span>
+    <span style="flex:none;display:inline-block;width:10px;height:10px;border-right:2px solid #4F5466;border-bottom:2px solid #4F5466;transform:{{ fieldCards_4.chevron }};transition:transform 0.3s;margin:0 4px 0 2px;"></span>
+  </button>
+  <div style="display:grid;grid-template-rows:{{ fieldCards_4.rows }};transition:grid-template-rows 0.4s cubic-bezier(.2,.8,.2,1);"><div style="overflow:hidden;"><div style="display:flex;flex-direction:column;gap:10px;padding:0 16px 16px 52px;"><input type="text" value="{{ fieldCards_4.value }}" onChange="{{ fieldCards_4.set }}" onFocus="{{ fieldCards_4.focus }}" readOnly="{{ fieldCards_4.locked }}" placeholder="" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6"><div style="display:flex;"><button type="button" onClick="{{ fieldCards_4.useEx }}" style="display:inline-flex;align-items:center;gap:6px;padding:6px 12px;min-height:36px;border-radius:99px;border:1.5px dashed #CEDFF8;background:transparent;font-size:13px;line-height:1.35;color:#4F5466;cursor:pointer;text-align:left;font-family:inherit;" style-hover="border-color:#FECC32;color:#1C2236">+ Einwände sagen wir im Meeting, nicht danach.</button></div></div></div></div></div>
+        </sc-if><sc-if value="{{ fieldCards_5._ok }}" hint-placeholder-val="{{ true }}">
+          <div data-reveal="1" data-card="{{ fieldCards_5.id }}" style="position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;border:2px solid {{ fieldCards_5.border }};background:{{ fieldCards_5.bg }};transition:background 0.35s,border-color 0.35s,box-shadow 0.35s;box-shadow:{{ fieldCards_5.shadow }};">
+  <button type="button" onClick="{{ fieldCards_5.open }}" aria-expanded="{{ fieldCards_5.isOpen }}" style="display:flex;align-items:center;gap:12px;width:100%;padding:10px 16px;min-height:52px;text-align:left;border:none;background:transparent;color:#1C2236;cursor:pointer;font-family:inherit;">
+    <span style="display:flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;border:2px solid {{ fieldCards_5.checkBorder }};background:{{ fieldCards_5.checkBg }};color:#FFFFFF;font-size:14px;font-weight:600;line-height:1;transition:all 0.3s;">{{ fieldCards_5.mark }}</span>
+    <span style="display:flex;flex-direction:column;gap:2px;flex:1;min-width:0;">
+      
+      <span style="font-size:16px;font-weight:600;line-height:1.35;text-wrap:pretty;">Alle sind da, aber niemand ist vorbereitet.</span>
+    </span>
+    <span style="flex:none;display:inline-block;width:10px;height:10px;border-right:2px solid #4F5466;border-bottom:2px solid #4F5466;transform:{{ fieldCards_5.chevron }};transition:transform 0.3s;margin:0 4px 0 2px;"></span>
+  </button>
+  <div style="display:grid;grid-template-rows:{{ fieldCards_5.rows }};transition:grid-template-rows 0.4s cubic-bezier(.2,.8,.2,1);"><div style="overflow:hidden;"><div style="display:flex;flex-direction:column;gap:10px;padding:0 16px 16px 52px;"><input type="text" value="{{ fieldCards_5.value }}" onChange="{{ fieldCards_5.set }}" onFocus="{{ fieldCards_5.focus }}" readOnly="{{ fieldCards_5.locked }}" placeholder="" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6"><div style="display:flex;"><button type="button" onClick="{{ fieldCards_5.useEx }}" style="display:inline-flex;align-items:center;gap:6px;padding:6px 12px;min-height:36px;border-radius:99px;border:1.5px dashed #CEDFF8;background:transparent;font-size:13px;line-height:1.35;color:#4F5466;cursor:pointer;text-align:left;font-family:inherit;" style-hover="border-color:#FECC32;color:#1C2236">+ Wer kommt, hat die Unterlagen gelesen.</button></div></div></div></div></div>
+        </sc-if><sc-if value="{{ fieldCards_6._ok }}" hint-placeholder-val="{{ true }}">
+          <div data-reveal="1" data-card="{{ fieldCards_6.id }}" style="position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;border:2px solid {{ fieldCards_6.border }};background:{{ fieldCards_6.bg }};transition:background 0.35s,border-color 0.35s,box-shadow 0.35s;box-shadow:{{ fieldCards_6.shadow }};">
+  <button type="button" onClick="{{ fieldCards_6.open }}" aria-expanded="{{ fieldCards_6.isOpen }}" style="display:flex;align-items:center;gap:12px;width:100%;padding:10px 16px;min-height:52px;text-align:left;border:none;background:transparent;color:#1C2236;cursor:pointer;font-family:inherit;">
+    <span style="display:flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;border:2px solid {{ fieldCards_6.checkBorder }};background:{{ fieldCards_6.checkBg }};color:#FFFFFF;font-size:14px;font-weight:600;line-height:1;transition:all 0.3s;">{{ fieldCards_6.mark }}</span>
+    <span style="display:flex;flex-direction:column;gap:2px;flex:1;min-width:0;">
+      
+      <span style="font-size:16px;font-weight:600;line-height:1.35;text-wrap:pretty;">Wenn zwei sich streiten, dreht sich das Meeting im Kreis.</span>
+    </span>
+    <span style="flex:none;display:inline-block;width:10px;height:10px;border-right:2px solid #4F5466;border-bottom:2px solid #4F5466;transform:{{ fieldCards_6.chevron }};transition:transform 0.3s;margin:0 4px 0 2px;"></span>
+  </button>
+  <div style="display:grid;grid-template-rows:{{ fieldCards_6.rows }};transition:grid-template-rows 0.4s cubic-bezier(.2,.8,.2,1);"><div style="overflow:hidden;"><div style="display:flex;flex-direction:column;gap:10px;padding:0 16px 16px 52px;"><input type="text" value="{{ fieldCards_6.value }}" onChange="{{ fieldCards_6.set }}" onFocus="{{ fieldCards_6.focus }}" readOnly="{{ fieldCards_6.locked }}" placeholder="" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6"><div style="display:flex;"><button type="button" onClick="{{ fieldCards_6.useEx }}" style="display:inline-flex;align-items:center;gap:6px;padding:6px 12px;min-height:36px;border-radius:99px;border:1.5px dashed #CEDFF8;background:transparent;font-size:13px;line-height:1.35;color:#4F5466;cursor:pointer;text-align:left;font-family:inherit;" style-hover="border-color:#FECC32;color:#1C2236">+ Bei Streit vermittelt eine neutrale Person.</button></div></div></div></div></div>
+        </sc-if><sc-if value="{{ fieldCards_7._ok }}" hint-placeholder-val="{{ true }}">
+          <div data-reveal="1" data-card="{{ fieldCards_7.id }}" style="position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;border:2px solid {{ fieldCards_7.border }};background:{{ fieldCards_7.bg }};transition:background 0.35s,border-color 0.35s,box-shadow 0.35s;box-shadow:{{ fieldCards_7.shadow }};">
+  <button type="button" onClick="{{ fieldCards_7.open }}" aria-expanded="{{ fieldCards_7.isOpen }}" style="display:flex;align-items:center;gap:12px;width:100%;padding:10px 16px;min-height:52px;text-align:left;border:none;background:transparent;color:#1C2236;cursor:pointer;font-family:inherit;">
+    <span style="display:flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;border:2px solid {{ fieldCards_7.checkBorder }};background:{{ fieldCards_7.checkBg }};color:#FFFFFF;font-size:14px;font-weight:600;line-height:1;transition:all 0.3s;">{{ fieldCards_7.mark }}</span>
+    <span style="display:flex;flex-direction:column;gap:2px;flex:1;min-width:0;">
+      
+      <span style="font-size:16px;font-weight:600;line-height:1.35;text-wrap:pretty;">Über unsere Meetings selbst reden wir nie.</span>
+    </span>
+    <span style="flex:none;display:inline-block;width:10px;height:10px;border-right:2px solid #4F5466;border-bottom:2px solid #4F5466;transform:{{ fieldCards_7.chevron }};transition:transform 0.3s;margin:0 4px 0 2px;"></span>
+  </button>
+  <div style="display:grid;grid-template-rows:{{ fieldCards_7.rows }};transition:grid-template-rows 0.4s cubic-bezier(.2,.8,.2,1);"><div style="overflow:hidden;"><div style="display:flex;flex-direction:column;gap:10px;padding:0 16px 16px 52px;"><input type="text" value="{{ fieldCards_7.value }}" onChange="{{ fieldCards_7.set }}" onFocus="{{ fieldCards_7.focus }}" readOnly="{{ fieldCards_7.locked }}" placeholder="" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6"><div style="display:flex;"><button type="button" onClick="{{ fieldCards_7.useEx }}" style="display:inline-flex;align-items:center;gap:6px;padding:6px 12px;min-height:36px;border-radius:99px;border:1.5px dashed #CEDFF8;background:transparent;font-size:13px;line-height:1.35;color:#4F5466;cursor:pointer;text-align:left;font-family:inherit;" style-hover="border-color:#FECC32;color:#1C2236">+ Am Schluss sagen alle kurz, wie das Meeting war.</button></div></div></div></div></div>
+        </sc-if><sc-if value="{{ fieldCards_8._ok }}" hint-placeholder-val="{{ true }}">
+          <div data-reveal="1" data-card="{{ fieldCards_8.id }}" style="position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;border:2px solid {{ fieldCards_8.border }};background:{{ fieldCards_8.bg }};transition:background 0.35s,border-color 0.35s,box-shadow 0.35s;box-shadow:{{ fieldCards_8.shadow }};">
+  <button type="button" onClick="{{ fieldCards_8.open }}" aria-expanded="{{ fieldCards_8.isOpen }}" style="display:flex;align-items:center;gap:12px;width:100%;padding:10px 16px;min-height:52px;text-align:left;border:none;background:transparent;color:#1C2236;cursor:pointer;font-family:inherit;">
+    <span style="display:flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;border:2px solid {{ fieldCards_8.checkBorder }};background:{{ fieldCards_8.checkBg }};color:#FFFFFF;font-size:14px;font-weight:600;line-height:1;transition:all 0.3s;">{{ fieldCards_8.mark }}</span>
+    <span style="display:flex;flex-direction:column;gap:2px;flex:1;min-width:0;">
+      
+      <span style="font-size:16px;font-weight:600;line-height:1.35;text-wrap:pretty;">Eigene Agreements schreiben …</span>
+    </span>
+    <span style="flex:none;display:inline-block;width:10px;height:10px;border-right:2px solid #4F5466;border-bottom:2px solid #4F5466;transform:{{ fieldCards_8.chevron }};transition:transform 0.3s;margin:0 4px 0 2px;"></span>
+  </button>
+  <div style="display:grid;grid-template-rows:{{ fieldCards_8.rows }};transition:grid-template-rows 0.4s cubic-bezier(.2,.8,.2,1);"><div style="overflow:hidden;"><div style="display:flex;flex-direction:column;gap:10px;padding:0 16px 16px 52px;"><input type="text" value="{{ fieldCards_8.value }}" onChange="{{ fieldCards_8.set }}" onFocus="{{ fieldCards_8.focus }}" readOnly="{{ fieldCards_8.locked }}" placeholder="" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6"><sc-for list="{{ fieldCards_8.extras }}" as="x" hint-placeholder-count="0"><input type="text" value="{{ x.value }}" onChange="{{ x.set }}" onFocus="{{ fieldCards_8.focusExtra }}" aria-label="Weiteres eigenes Agreement" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6"></sc-for><div style="display:flex;"><button type="button" onClick="{{ fieldCards_8.addExtra }}" aria-label="Weiteres eigenes Agreement hinzufügen" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:2px dashed #CEDFF8;background:transparent;font-size:22px;line-height:1;color:#1C2236;cursor:pointer;font-family:inherit;" style-hover="border-color:#FECC32;background:#FFF6DC">+</button></div></div></div></div></div>
+        </sc-if>
+      </div>
+    </section>
+
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:20px;">
+      <h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">3. In vier Wochen draufschauen</h3>
+      <p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Das Gute an diesen ersten Agreements: Ihr habt jetzt eine gemeinsame Basis. Nach vier Wochen überprüft ihr sie. Was läuft schon gut? Was muss sich ändern? Was soll neu dazukommen?</p>
+      <p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">So werden nicht nur eure Meetings besser, sondern auch eure Agreements.</p>
+    </section>
+
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:16px;padding:36px;border-radius:14px;background:#1C2236;color:#FFFFFF;"><h3 style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:28px;line-height:1.2;color:#FFFFFF;">Unsere Meeting-Agreements</h3><pre style="margin:0;white-space:pre-wrap;font-family:inherit;font-size:16px;line-height:1.65;color:#FFFFFF;">{{ draft }}</pre>
+      
+      <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+        <button type="button" onClick="{{ copyDraft }}" data-copy="1" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;min-height:44px;border-radius:99px;border:none;background:#50BDC6;color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:transform 0.2s,background 0.3s,opacity 0.3s;" style-hover="transform:translateY(-2px)">Entwurf kopieren</button>
+      </div>
+      <sc-if value="{{ showRebel }}" hint-placeholder-val="{{ true }}"><button type="button" role="switch" aria-checked="{{ rebelT.on }}" onClick="{{ toggleRebel }}" style="display:flex;align-items:center;gap:14px;background:none;border:none;padding:6px 0;cursor:pointer;text-align:left;min-height:44px;color:#FFFFFF;font-size:16px;font-family:inherit;line-height:1.4;">
+  <span style="position:relative;flex:none;width:48px;height:26px;border-radius:99px;background:{{ rebelT.bg }};transition:background 0.3s;"><span style="position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#FFFFFF;transform:{{ rebelT.knob }};transition:transform 0.3s;"></span></span>
+  <span>Für Meeting-Rebell:innen</span></button></sc-if></section>
+
+    <sc-if value="{{ copied }}" hint-placeholder-val="{{ false }}"><section data-reveal="1" style="display:flex;flex-direction:column;gap:24px;padding:40px 36px;border-radius:14px;background:#FFF6DC;border:2px solid #FECC32;">
+  
+  <p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Bringe den Entwurf ins nächste Meeting und macht daraus einen eigenen Agendapunkt.&nbsp;</p>
+  
+  <p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-style:italic;font-size:22px;line-height:1.4;color:#1C2236;">«Alle Agreements gelten für alle gleich. Aber das ist ja eh klar.»</p></section></sc-if>
+    <div style="display:flex;justify-content:flex-end;"><button type="button" onClick="{{ clear }}" style="background:none;border:none;padding:8px 0;min-height:44px;font-size:15px;color:#4F5466;cursor:pointer;text-decoration:underline;font-family:inherit;">Zurücksetzen</button></div>
+  </main>
+
+  <sc-if value="{{ infoOpen }}" hint-placeholder-val="{{ false }}">
+    <div data-om-ignore="true" onClick="{{ infoClose }}" style="position:fixed;inset:0;z-index:60;background:rgba(28,34,54,0.45);display:flex;align-items:center;justify-content:center;padding:24px;animation:fadeIn 0.25s ease;">
+      <div role="dialog" aria-modal="true" aria-labelledby="info-title" onClick="{{ stop }}" style="position:relative;width:100%;max-width:480px;display:flex;flex-direction:column;gap:20px;padding:36px 28px 28px;border-radius:22px;background:#FFFFFF;box-shadow:0 24px 60px rgba(28,34,54,0.3);animation:popIn 0.35s cubic-bezier(.2,.8,.2,1);">
+      <span style="font-size:15px;font-weight:600;color:#4F5466;">Klassiker</span>
+      <sc-if value="{{ info_0 }}" hint-placeholder-val="{{ false }}"><h3 id="info-title" style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:30px;line-height:1.2;">Pünktlich sein</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;text-wrap:pretty;">Wir starten zur abgemachten Zeit. Wer zu spät kommt, holt nach, ohne dass alle warten.</p></sc-if>
+      <sc-if value="{{ info_1 }}" hint-placeholder-val="{{ false }}"><h3 id="info-title" style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:30px;line-height:1.2;">Handy aus</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;text-wrap:pretty;">Das Handy liegt umgedreht oder in der Tasche. Die Welt dreht sich auch eine Stunde ohne dich.</p></sc-if>
+      <sc-if value="{{ info_2 }}" hint-placeholder-val="{{ false }}"><h3 id="info-title" style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:30px;line-height:1.2;">Ausreden lassen</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;text-wrap:pretty;">Wer spricht, spricht fertig. Auch wenn du die Pointe schon kennst.</p></sc-if>
+      <sc-if value="{{ info_3 }}" hint-placeholder-val="{{ false }}"><h3 id="info-title" style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:30px;line-height:1.2;">Pünktlich aufhören</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;text-wrap:pretty;">Das Ende ist so verbindlich wie der Start. Wer überzieht, klaut allen Zeit für den nächsten Termin.</p></sc-if>
+      <sc-if value="{{ info_4 }}" hint-placeholder-val="{{ false }}"><h3 id="info-title" style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:30px;line-height:1.2;">Laptop zu</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;text-wrap:pretty;">Der Laptop bleibt zu, ausser jemand protokolliert oder zeigt etwas. Mails lesen ist kein Mitmachen.</p></sc-if>
+      <sc-if value="{{ info_5 }}" hint-placeholder-val="{{ false }}"><h3 id="info-title" style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:30px;line-height:1.2;">Kamera an</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;text-wrap:pretty;">Online ist die Kamera an. Ein Gesicht hört man besser als eine schwarze Kachel.</p></sc-if>
+      <sc-if value="{{ info_6 }}" hint-placeholder-val="{{ false }}"><h3 id="info-title" style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:30px;line-height:1.2;">Ohne Agenda kein Meeting</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;text-wrap:pretty;">Keine Einladung ohne Ziel und Agenda. Wer nicht weiss, worum es geht, darf absagen.</p></sc-if>
+      <sc-if value="{{ info_7 }}" hint-placeholder-val="{{ false }}"><h3 id="info-title" style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:30px;line-height:1.2;">Ein Gespräch aufs Mal</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;text-wrap:pretty;">Keine Nebengespräche. Wenn zwei tuscheln, hören alle anderen weniger.</p></sc-if>
+      <sc-if value="{{ info_8 }}" hint-placeholder-val="{{ false }}"><h3 id="info-title" style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:30px;line-height:1.2;">Kurz fassen</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;text-wrap:pretty;">Auf den Punkt statt Anlauf. Ein guter Beitrag braucht selten mehr als eine Minute.</p></sc-if>
+      <sc-if value="{{ info_9 }}" hint-placeholder-val="{{ false }}"><h3 id="info-title" style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:30px;line-height:1.2;">Zwei-Füsse-Regel</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;text-wrap:pretty;">Wer nichts beitragen oder lernen kann, darf gehen. Ohne schlechtes Gewissen und ohne Drama.</p></sc-if>
+      <sc-if value="{{ info_10 }}" hint-placeholder-val="{{ false }}"><h3 id="info-title" style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:30px;line-height:1.2;">Bleibt im Raum</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;text-wrap:pretty;">Was hier offen gesagt wird, bleibt hier. Sonst sagt bald niemand mehr etwas offen.</p></sc-if>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:4px;">
+        <sc-if value="{{ infoNotSel }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ infoToggle }}" style="display:inline-flex;align-items:center;justify-content:center;padding:12px 24px;min-height:48px;border-radius:99px;border:none;background:#FECC32;color:#1C2236;font-size:16px;font-weight:600;cursor:pointer;font-family:inherit;" style-hover="transform:translateY(-2px)">Übernehmen</button></sc-if>
+        <sc-if value="{{ infoSel }}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{ infoToggle }}" style="display:inline-flex;align-items:center;justify-content:center;padding:12px 24px;min-height:48px;border-radius:99px;border:2px solid #CEDFF8;background:transparent;color:#1C2236;font-size:16px;font-weight:600;cursor:pointer;font-family:inherit;">Wieder entfernen</button></sc-if>
+        <button type="button" onClick="{{ infoClose }}" style="background:none;border:none;padding:8px 4px;min-height:44px;font-size:15px;color:#4F5466;cursor:pointer;text-decoration:underline;font-family:inherit;">Schliessen</button>
+      </div>
+      </div>
+    </div>
+  </sc-if>
+  <sc-if value="{{ toastVisible }}" hint-placeholder-val="{{ false }}">
+    <div role="status" data-om-ignore="true" style="position:fixed;left:50%;bottom:32px;transform:translateX(-50%);z-index:50;padding:14px 22px;border-radius:99px;background:#1C2236;color:#FFFFFF;font-size:16px;font-weight:600;box-shadow:0 12px 32px rgba(28,34,54,0.25);animation:toastIn 0.35s cubic-bezier(.2,.8,.2,1);max-width:calc(100vw - 32px);text-align:center;line-height:1.35;">{{ toastText }}</div>
+  </sc-if>
+  <canvas ref="{{ canvasRef }}" aria-hidden="true" data-om-ignore="true" inert="" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40;"></canvas>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;maxAgreements&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:5,&quot;min&quot;:3,&quot;max&quot;:7,&quot;step&quot;:1,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Verhalten&quot;},&quot;showRebel&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Verhalten&quot;},&quot;confettiIntensity&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:1,&quot;min&quot;:0.3,&quot;max&quot;:2.5,&quot;step&quot;:0.1,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Verhalten&quot;}}">
+const KEY = 'hof-hack3'; const PERSIST = ['classics', 'fields', 'keeper', 'keeperAsk', 'rebel', 'copied', 'own'];
+const CLASSICS = ['Pünktlich sein', 'Handy aus', 'Ausreden lassen', 'Pünktlich aufhören', 'Laptop zu', 'Kamera an', 'Ohne Agenda kein Meeting', 'Ein Gespräch aufs Mal', 'Kurz fassen', 'Zwei-Füsse-Regel', 'Bleibt im Raum'];
+const FIELDS = [
+  { id: 'entscheid', ex: 'Wir halten jede Entscheidung schriftlich fest.', title: 'Am Ende weiss niemand, was entschieden wurde.' },
+  { id: 'abschweif', ex: 'Was nicht zum Thema gehört, kommt auf den Parkplatz.', title: 'Wir kommen vom Hundertsten ins Tausendste.' },
+  { id: 'aufgaben', ex: 'Jede Aufgabe hat einen Namen und ein Datum.', title: 'Aufgaben versanden nach dem Meeting.' },
+  { id: 'redezeit', ex: 'Bei wichtigen Fragen kommen alle zu Wort.', title: 'Es reden immer dieselben.' },
+  { id: 'flur', ex: 'Einwände sagen wir im Meeting, nicht danach.', title: 'Die echte Kritik kommt erst danach im Flur.' },
+  { id: 'vorbereitung', ex: 'Wer kommt, hat die Unterlagen gelesen.', title: 'Alle sind da, aber niemand ist vorbereitet.' },
+  { id: 'konflikt2', ex: 'Bei Streit vermittelt eine neutrale Person.', title: 'Wenn zwei sich streiten, dreht sich das Meeting im Kreis.' },
+  { id: 'feedback2', ex: 'Am Schluss sagen alle kurz, wie das Meeting war.', title: 'Über unsere Meetings selbst reden wir nie.' },
+  { id: 'eigen', title: 'Eigene Agreements' },
+];
+class Component extends DCLogic {
+  state = { own: [], classics: [], fields: {}, keeper: '', keeperAsk: false, rebel: false, copied: false, open: null, info: null };
+
+  canvasRef = React.createRef();
+  componentDidMount() { this.neuInit(); import('./hack-shared.js').then((HM) => { this.HM = HM; HM.boot(this, KEY, PERSIST); this._esc = (e) => { if (e.key === 'Escape' && this.state.info) this.setState({ info: null }); }; document.addEventListener('keydown', this._esc); document.documentElement.lang = 'de-CH'; HM.drawMarks && HM.drawMarks(); this.onBoot && this.onBoot(); }); }
+  componentDidUpdate() { this.reveal && this.reveal(); this.neuSync(); }
+  componentWillUnmount() { document.removeEventListener('keydown', this._esc); clearInterval(this._iv); clearTimeout(this._tt); }
+  neuGone() { try { return JSON.parse(localStorage.getItem('hof-neu-weg') || '[]'); } catch (x) { return []; } }
+  neuSync() { const d = this.neuGone(); document.querySelectorAll('[data-neu]').forEach((el) => { if (d.includes(el.getAttribute('data-neu'))) el.style.display = 'none'; }); }
+  neuInit() { this._neu = (e) => { const el = e.target && e.target.closest && e.target.closest('[data-neu]'); if (!el) return; e.stopPropagation(); e.preventDefault(); const d = this.neuGone(); d.push(el.getAttribute('data-neu')); try { localStorage.setItem('hof-neu-weg', JSON.stringify(d)); } catch (x) {} this.neuSync(); }; document.addEventListener('click', this._neu, true); this.neuSync(); setTimeout(() => this.neuSync(), 600); }
+  save(p, cb) { this.setState(p, cb); }
+  toast() {} burstEl() {} rain() {} copy() {}
+  tg(on) { return { on: !!on, bg: on ? '#50BDC6' : '#CEDFF8', knob: on ? 'translateX(22px)' : 'translateX(0)' }; }
+  chips(options, selected, pick, tone) {
+    const on = tone === 'yel' ? { bg: '#FECC32', border: '#FECC32' } : tone === 'ora' ? { bg: '#F3978E', border: '#EF774E' } : { bg: '#A6E2E4', border: '#50BDC6' };
+    return options.map((o) => { const obj = typeof o === 'object' ? o : { value: o, label: o }; const sel = Array.isArray(selected) ? selected.includes(obj.value) : selected === obj.value;
+      return { title: '', ...obj, sel, icon: sel ? '✓' : '+', iconBg: sel ? '#FFFFFF' : '#FFF6DC', bg: sel ? on.bg : '#FFFFFF', border: sel ? on.border : '#CEDFF8', pick: () => pick(obj.value) }; });
+  }
+  acc(list, openId, doneMap, toggleOpen) {
+    return list.map((it, i) => { const d = !!(doneMap && doneMap[it.id]), isOpen = openId === it.id; return { ...it, num: it.num || ('0' + (i + 1)), done: d, isOpen,
+      bg: d ? '#A6E2E4' : '#FFFFFF', border: d ? '#50BDC6' : isOpen ? '#CEDFF8' : '#F3F3F3', shadow: isOpen ? '0 16px 40px rgba(28,34,54,0.10)' : 'none',
+      checkBg: d ? '#50BDC6' : 'transparent', checkBorder: d ? '#50BDC6' : '#CEDFF8', mark: d ? '✓' : '',
+      chevron: isOpen ? 'rotate(225deg) translate(-2px,-2px)' : 'rotate(45deg) translate(-2px,-2px)', rows: isOpen ? '1fr' : '0fr',
+      open: () => toggleOpen(isOpen ? null : it.id) }; });
+  }
+  common() { return { toastVisible: !!this.state.toast, toastText: this.state.toast || '', canvasRef: this.canvasRef, note: this.state.note || '', setNote: (e) => this.save({ note: e.target.value }) }; }
+  ev(key, transform) { return (e) => { const v = transform ? transform(e.target.value) : e.target.value; this.save({ [key]: v }); }; }
+  move(list, from, to) { const a = list.slice(); const [it] = a.splice(from, 1); a.splice(to, 0, it); return a; }
+  dragProps(listKey, idx) { return {
+    dragStart: (e) => { this._drag = idx; try { e.dataTransfer.effectAllowed = 'move'; e.dataTransfer.setData('text/plain', String(idx)); } catch (x) {} },
+    dragOver: (e) => { e.preventDefault(); },
+    drop: (e) => { e.preventDefault(); const from = this._drag; if (from == null || from === idx) return; this.save({ [listKey]: this.move(this.state[listKey], from, idx) }); this._drag = null; },
+    up: () => { if (idx > 0) this.save({ [listKey]: this.move(this.state[listKey], idx, idx - 1) }); },
+    down: () => { const l = this.state[listKey]; if (idx < l.length - 1) this.save({ [listKey]: this.move(this.state[listKey], idx, idx + 1) }); },
+  }; }
+
+  max() { return this.props.maxAgreements ?? 5; }
+  filled() { return FIELDS.filter((f) => (this.state.fields[f.id] || '').trim()); }
+  ownFilled() { return (this.state.own || []).map((x) => x.trim()).filter(Boolean); }
+  count() { return this.state.classics.length + this.filled().length + this.ownFilled().length; }
+  limitToast() { this.toast('Fünf reichen. Eine kurze Liste, die alle behalten, schlägt eine lange, die niemand liest.'); }
+  fullToast() { this.toast((this.max() === 5 ? 'Fünf' : this.max()) + '. Mehr braucht es nicht.'); }
+  toggleClassic(v) {
+    const has = this.state.classics.includes(v);
+    if (!has && this.count() >= this.max()) { this.limitToast(); return; }
+    const classics = has ? this.state.classics.filter((x) => x !== v) : [...this.state.classics, v];
+    this.save({ classics }, () => { if (!has) { if (this.count() >= this.max()) this.fullToast(); else this.toast('Klassiker. Läuft.'); } });
+  }
+  setField(id, v) {
+    const was = !!(this.state.fields[id] || '').trim();
+    if (!was && v.trim() && this.count() >= this.max()) { this.limitToast(); return; }
+    this.save({ fields: { ...this.state.fields, [id]: v } }, () => { if (!was && v.trim() && this.count() >= this.max()) this.fullToast(); });
+  }
+  setOwn(j, v) {
+    const own = (this.state.own || []).slice(), was = !!(own[j] || '').trim();
+    if (!was && v.trim() && this.count() >= this.max()) { this.limitToast(); return; }
+    own[j] = v; this.save({ own }, () => { if (!was && v.trim() && this.count() >= this.max()) this.fullToast(); });
+  }
+  draft() {
+    const s = this.state, items = [...s.classics, ...this.filled().map((f) => s.fields[f.id].trim()), ...this.ownFilled()];
+    const blocks = [];
+    if (items.length) blocks.push(items.map((i) => '• ' + i).join('\n'));
+    blocks.push('In vier Wochen schauen wir hin: Was läuft gut? Was ändern wir? Was kommt dazu?');
+    blocks.push('Nicht in Stein gemeisselt. Wir passen an, was nicht funktioniert.');
+    if (s.rebel && (this.props.showRebel ?? true)) blocks.push('Wer nicht da ist, kann auch nicht mitreden. Revolution braucht Konsequenz.');
+    return blocks.join('\n\n');
+  }
+  copyText() { return 'Unsere Meeting-Agreements:\n\n' + this.draft();
+  }
+  renderVals0() {
+    const s = this.state, full = this.count() >= this.max();
+    return { ...this.common(), count: this.count(), max: this.max(), counterBg: full ? '#FECC32' : '#F3F3F3',
+      classicChips: this.chips(CLASSICS, s.classics, (v) => this.setState({ info: v })),
+      ...Object.fromEntries(CLASSICS.map((c, i) => ['info_' + i, s.info === c])),
+      infoOpen: !!s.info, infoSel: !!s.info && s.classics.includes(s.info), infoNotSel: !!s.info && !s.classics.includes(s.info),
+      infoToggle: () => { const v = s.info, has = s.classics.includes(v); if (!has && this.count() >= this.max()) { this.limitToast(); return; } this.setState({ info: null }); this.toggleClassic(v); },
+      infoClose: () => this.setState({ info: null }), stop: (e) => e.stopPropagation(),
+      fieldCards: this.acc(FIELDS, s.open, Object.fromEntries(FIELDS.map((f) => [f.id, !!(s.fields[f.id] || '').trim()])), (id) => this.setState({ open: id })).map((c) => {
+        const locked = full && !(s.fields[c.id] || '').trim();
+        return { ...c, value: s.fields[c.id] || '', locked, extras: (s.own || []).map((val, j) => ({ value: val, set: (e) => this.setOwn(j, e.target.value) })),
+          addExtra: () => { if (full) { this.limitToast(); return; } this.save({ own: [...(s.own || []), ''] }); },
+          focusExtra: () => {},
+          useEx: () => { if (c.ex && !locked) this.setField(c.id, c.ex); else if (locked) this.limitToast(); }, probValue: s.fields.eigenProblem || '', setProb: (e) => this.save({ fields: { ...this.state.fields, eigenProblem: e.target.value } }), set: (e) => this.setField(c.id, e.target.value), focus: () => { if (locked) this.limitToast(); } }; }),
+      keeper: s.keeper, setKeeper: this.ev('keeper'),
+      keeperChip: this.chips([{ value: 'ask', label: 'Frage ich im Meeting' }], s.keeperAsk ? 'ask' : null, () => this.save({ keeperAsk: !s.keeperAsk })),
+      draft: this.draft(), copyDraft: () => this.copy(this.copyText(), 'Im Gepäck fürs nächste Meeting.').then((ok) => { if (ok) { this.burstEl('[data-copy]'); this.save({ copied: true }); } }),
+      rebelT: this.tg(s.rebel), toggleRebel: () => this.save({ rebel: !s.rebel }), showRebel: this.props.showRebel ?? true, copied: s.copied,
+      clear: () => this.save({ own: [], classics: [], fields: {}, keeper: '', keeperAsk: false, rebel: false, copied: false, open: null }) };
+  }
+  renderVals() { const v = this.renderVals0(); for (const k of ["classicChips","fieldCards","keeperChip"]) { (v[k] || []).forEach((it, i) => { v[k + '_' + i] = { _ok: true, ...it }; }); } return v; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Hack 9 · Thaiboxing?? Nein, Timeboxing · House of Future Skills</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;padding:0;background:#FFFFFF;color:#1C2236;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#1C2236;text-decoration:underline;text-decoration-color:#FECC32;text-decoration-thickness:2px}
+a:hover{color:#EF774E}
+textarea,button,input{font-family:inherit}
+button:disabled{opacity:0.45;cursor:not-allowed}
+input::placeholder,textarea::placeholder{color:#4F5466}
+@keyframes blobA{0%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:58% 42% 61% 39%/45% 55% 45% 55%}25%{transform:translate(-220px,120px) rotate(25deg) scale(1.25,0.85);border-radius:30% 70% 40% 60%/65% 30% 70% 35%}50%{transform:translate(-380px,320px) rotate(50deg) scale(0.9,1.2);border-radius:70% 30% 65% 35%/35% 70% 30% 65%}75%{transform:translate(-160px,420px) rotate(20deg) scale(1.15);border-radius:45% 55% 30% 70%/60% 40% 60% 40%}100%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:58% 42% 61% 39%/45% 55% 45% 55%}}
+@keyframes blobB{0%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:45% 55% 52% 48%/55% 45% 55% 45%}25%{transform:translate(260px,-180px) rotate(-30deg) scale(0.85,1.3);border-radius:70% 30% 35% 65%/40% 70% 30% 60%}50%{transform:translate(480px,-80px) rotate(-55deg) scale(1.3,0.9);border-radius:35% 65% 70% 30%/65% 35% 65% 35%}75%{transform:translate(220px,180px) rotate(-15deg) scale(1.1);border-radius:60% 40% 30% 70%/30% 60% 40% 70%}100%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:45% 55% 52% 48%/55% 45% 55% 45%}}
+@keyframes blobC{0%{transform:translate(0,0) scale(1) rotate(0deg);border-radius:50% 50% 40% 60%/55% 40% 60% 45%}25%{transform:translate(-200px,-260px) scale(1.3,0.8) rotate(35deg);border-radius:30% 70% 60% 40%/70% 30% 70% 30%}50%{transform:translate(-420px,-380px) scale(0.85,1.25) rotate(70deg);border-radius:65% 35% 30% 70%/40% 65% 35% 60%}75%{transform:translate(-240px,-120px) scale(1.2) rotate(30deg);border-radius:40% 60% 70% 30%/60% 40% 60% 40%}100%{transform:translate(0,0) scale(1) rotate(0deg);border-radius:50% 50% 40% 60%/55% 40% 60% 45%}}
+@keyframes toastIn{from{opacity:0;transform:translate(-50%,16px)}to{opacity:1;transform:translate(-50%,0)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-3deg) scale(1.02)}75%{transform:rotate(3deg) scale(1.02)}}
+@keyframes floatIn{from{opacity:0;transform:translateY(-10px) scale(0.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes slideIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}@keyframes ringPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+@media (prefers-reduced-motion: reduce){[data-blob]{animation:none !important}[data-reveal],[data-word],[data-mark]{transition:none !important}[data-anim]{animation:none !important}}
+</style>
+</helmet>
+
+<div style="position:relative;min-height:100vh;overflow:hidden;">
+  <div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none;z-index:0;">
+    <div data-blob="1" style="position:absolute;top:-120px;right:-140px;width:380px;height:350px;background:#A6E2E4;opacity:0.3;animation:blobA 38s ease-in-out infinite;"></div>
+    <div data-blob="2" style="position:absolute;top:36%;left:-180px;width:400px;height:370px;background:#50BDC6;opacity:0.18;animation:blobB 46s ease-in-out infinite;"></div>
+    <div data-blob="3" style="position:absolute;bottom:-100px;right:-140px;width:340px;height:320px;background:#A6E2E4;opacity:0.25;animation:blobC 42s ease-in-out infinite;"></div>
+  </div>
+
+  <main data-screen-label="Hack 9" style="position:relative;z-index:1;max-width:760px;margin:0 auto;padding:28px 24px 120px;display:flex;flex-direction:column;gap:80px;">
+
+    
+    <header style="display:flex;flex-direction:column;gap:24px;">
+      <div data-reveal="1" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:24px;">
+        <a href="./Uebersicht.dc.html" aria-label="House of Future Skills, zur Übersicht" style="display:inline-flex;align-items:center;min-height:44px;text-decoration:none;"><img src="./assets/logo-hofs.svg" alt="House of Future Skills" style="height:40px;width:auto;display:block;"></a>
+        <span style="font-size:15px;font-weight:600;color:#4F5466;">Happy Meeting · Hack 9 von 13</span>
+      </div>
+      <h2 data-reveal="1" data-headline="1" style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(32px,7vw,40px);line-height:1.15;letter-spacing:-0.01em;text-wrap:pretty;">Wie lange dauert ein Meeting, das für 60 Minuten <span data-mark="1" style="background-image:linear-gradient(#FECC32,#FECC32);background-repeat:no-repeat;background-position:0 92%;background-size:100% 52%;border-radius:0.35em 0.15em 0.45em 0.2em / 0.3em 0.5em 0.25em 0.45em;padding:0 0.14em;margin:0 -0.06em;-webkit-box-decoration-break:clone;box-decoration-break:clone;">angesetzt ist?</span></h2>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.5;color:#1C2236;max-width:560px;text-wrap:pretty;">Richtig, es dauert mindestens 60 Minuten, meistens sogar länger. Das ist Parkinson’s Law. Hier ist das Gegenmittel.</p>
+    </header>
+
+    <section style="display:grid;grid-template-columns:minmax(0,1fr);gap:20px;">
+      <h3 data-reveal="1" style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Der Hack in Kürze</h3>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.6;text-wrap:pretty;max-width:620px;">Timeboxing heisst: Jeder Agendapunkt bekommt eine feste Zeitspanne, und die gilt. Ist sie um, entscheidet ihr bewusst: abschliessen, parken oder verlängern. Eine Person behält dabei die Uhr im Blick.</p>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.6;text-wrap:pretty;max-width:620px;">Warum das gut ist: Eine klare Grenze schärft den Fokus. <strong style="font-weight:600;">Das Meeting wird strukturierter, fokussierter und produktiver.</strong></p>
+    </section>
+    
+
+
+    <section style="display:flex;flex-direction:column;gap:20px;">
+      <h3 data-reveal="1" style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Und so einfach geht’s</h3>
+      <p data-reveal="1" style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Jeder Agendapunkt bekommt seine eigene Zeit.</p>
+      <p data-reveal="1" style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Bleibt die Frage, wie viel Zeit. So schätzt du gut:</p>
+      <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;">
+        <li data-reveal="1" style="display:flex;flex-direction:column;gap:4px;padding:16px 18px;border-radius:14px;border:2px solid #F3F3F3;background:#FFFFFF;"><strong style="font-size:17px;font-weight:600;line-height:1.3;">Denke vom Ergebnis her.</strong><span style="font-size:16px;line-height:1.55;color:#1C2236;text-wrap:pretty;">Was soll am Ende des Punkts stehen? Informieren braucht wenig Zeit, diskutieren mehr, entscheiden am meisten.</span></li>
+        <li data-reveal="1" style="display:flex;flex-direction:column;gap:4px;padding:16px 18px;border-radius:14px;border:2px solid #F3F3F3;background:#FFFFFF;"><strong style="font-size:17px;font-weight:600;line-height:1.3;">Nutze deine Erfahrung.</strong><span style="font-size:16px;line-height:1.55;color:#1C2236;text-wrap:pretty;">Wie lange hat ein ähnlicher Punkt beim letzten Mal gedauert? Nimm diese Zahl und runde ab.</span></li>
+        <li data-reveal="1" style="display:flex;flex-direction:column;gap:4px;padding:16px 18px;border-radius:14px;border:2px solid #F3F3F3;background:#FFFFFF;"><strong style="font-size:17px;font-weight:600;line-height:1.3;">Lasse Luft.</strong><span style="font-size:16px;line-height:1.55;color:#1C2236;text-wrap:pretty;">Verplane nicht die ganze Meetingzeit. Dauert das Meeting länger als 45 Minuten, gehört eine kurze Pause dazu.</span></li>
+        <li data-reveal="1" style="display:flex;flex-direction:column;gap:4px;padding:16px 18px;border-radius:14px;border:2px solid #F3F3F3;background:#FFFFFF;"><strong style="font-size:17px;font-weight:600;line-height:1.3;">Der Check-out ist kein Puffer.</strong><span style="font-size:16px;line-height:1.55;color:#1C2236;text-wrap:pretty;">Wird die Zeit knapp, kürzt ihr einen Agendapunkt, nicht den <a href="./Hack%2013%20Check-out.dc.html">Check-out</a>. Dort leert ihr auch den <a href="./Hack%2010%20Parkplatz.dc.html">Parkplatz</a>: Jedes geparkte Thema bekommt einen nächsten Schritt.</span></li>
+      </ul>
+    </section>
+
+    <section style="display:flex;flex-direction:column;gap:20px;">
+      <h3 data-reveal="1" style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Warum das funktioniert</h3>
+      <p data-reveal="1" style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Eine feste Zeit klingt banal. Dahinter stecken sechs Effekte, die erklären, warum Meetings ausufern und wir uns so schwer von Diskussionen lösen. Wer sie kennt, timeboxt nicht mehr aus Pflicht, sondern aus Überzeugung.</p>
+
+      <div data-why-grid="1" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;">
+        <div data-reveal="1" data-why-item="1" onMouseEnter="{{ whyCards_0.enter }}" onMouseLeave="{{ whyCards_0.leave }}" style="position:relative;z-index:{{ whyCards_0.z }};">
+          <button type="button" onClick="{{ whyCards_0.tap }}" onFocus="{{ whyCards_0.enter }}" onBlur="{{ whyCards_0.leave }}" aria-expanded="{{ whyCards_0.isOpen }}" style="display:flex;flex-direction:column;justify-content:flex-end;gap:10px;width:100%;min-height:112px;padding:14px;border-radius:18px;border:2px solid {{ whyCards_0.ring }};background:#F9CBC6;color:#1C2236;text-align:left;cursor:pointer;font-family:inherit;transform:{{ whyCards_0.lift }};box-shadow:{{ whyCards_0.shadow }};transition:transform 0.4s cubic-bezier(.2,.9,.25,1),box-shadow 0.4s ease;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">
+            <span style="font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:22px;line-height:1.15;text-wrap:pretty;">Pomodoro</span>
+          </button>
+          <sc-if value="{{ whyCards_0.isOpen }}" hint-placeholder-val="{{ false }}"><div style="position:absolute;top:100%;left:{{ whyCards_0.popLeft }};width:{{ whyCards_0.popWidth }};padding-top:8px;"><div data-anim="1" style="padding:18px 20px;border-radius:18px;background:#F9CBC6;color:#1C2236;border:2px solid #FFFFFF;box-shadow:0 22px 48px rgba(28,34,54,0.16),0 4px 10px rgba(28,34,54,0.06);animation:floatIn 0.45s cubic-bezier(.2,.9,.25,1) both;"><p style="margin:0;font-size:16px;line-height:1.55;text-wrap:pretty;">Die Arbeit wird in Abschnitte von 25 Minuten geteilt, getrennt durch kurze Pausen. Francesco Cirillo hat in den 80ern herausgefunden: kurze Intervalle höchster Konzentration mit kleinen Pausen verbessern die mentale Agilität und minimieren Ablenkungen. Der Name kommt vom tomatenförmigen Küchentimer. Eine digitale Version gibt es auf <a href="https://pomofocus.io" target="_blank" rel="noopener">pomofocus.io</a>.</p></div></div></sc-if>
+        </div>
+        <div data-reveal="1" data-why-item="1" onMouseEnter="{{ whyCards_1.enter }}" onMouseLeave="{{ whyCards_1.leave }}" style="position:relative;z-index:{{ whyCards_1.z }};">
+          <button type="button" onClick="{{ whyCards_1.tap }}" onFocus="{{ whyCards_1.enter }}" onBlur="{{ whyCards_1.leave }}" aria-expanded="{{ whyCards_1.isOpen }}" style="display:flex;flex-direction:column;justify-content:flex-end;gap:10px;width:100%;min-height:112px;padding:14px;border-radius:18px;border:2px solid {{ whyCards_1.ring }};background:#CEDFF8;color:#1C2236;text-align:left;cursor:pointer;font-family:inherit;transform:{{ whyCards_1.lift }};box-shadow:{{ whyCards_1.shadow }};transition:transform 0.4s cubic-bezier(.2,.9,.25,1),box-shadow 0.4s ease;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">
+            <span style="font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:22px;line-height:1.15;text-wrap:pretty;">Parkinson’s Law</span>
+          </button>
+          <sc-if value="{{ whyCards_1.isOpen }}" hint-placeholder-val="{{ false }}"><div style="position:absolute;top:100%;left:{{ whyCards_1.popLeft }};width:{{ whyCards_1.popWidth }};padding-top:8px;"><div data-anim="1" style="padding:18px 20px;border-radius:18px;background:#CEDFF8;color:#1C2236;border:2px solid #FFFFFF;box-shadow:0 22px 48px rgba(28,34,54,0.16),0 4px 10px rgba(28,34,54,0.06);animation:floatIn 0.45s cubic-bezier(.2,.9,.25,1) both;"><p style="margin:0;font-size:16px;line-height:1.55;text-wrap:pretty;">Arbeit dehnt sich so aus, dass sie die Zeit füllt, die für sie zur Verfügung steht. Ein Meeting dauert immer mindestens so lange, wie es angesetzt wurde. Timeboxing ist das Werkzeug dagegen.</p></div></div></sc-if>
+        </div>
+        <div data-reveal="1" data-why-item="1" onMouseEnter="{{ whyCards_2.enter }}" onMouseLeave="{{ whyCards_2.leave }}" style="position:relative;z-index:{{ whyCards_2.z }};">
+          <button type="button" onClick="{{ whyCards_2.tap }}" onFocus="{{ whyCards_2.enter }}" onBlur="{{ whyCards_2.leave }}" aria-expanded="{{ whyCards_2.isOpen }}" style="display:flex;flex-direction:column;justify-content:flex-end;gap:10px;width:100%;min-height:112px;padding:14px;border-radius:18px;border:2px solid {{ whyCards_2.ring }};background:#D3F1F2;color:#1C2236;text-align:left;cursor:pointer;font-family:inherit;transform:{{ whyCards_2.lift }};box-shadow:{{ whyCards_2.shadow }};transition:transform 0.4s cubic-bezier(.2,.9,.25,1),box-shadow 0.4s ease;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">
+            <span style="font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:22px;line-height:1.15;text-wrap:pretty;">Pareto</span>
+          </button>
+          <sc-if value="{{ whyCards_2.isOpen }}" hint-placeholder-val="{{ false }}"><div style="position:absolute;top:100%;left:{{ whyCards_2.popLeft }};width:{{ whyCards_2.popWidth }};padding-top:8px;"><div data-anim="1" style="padding:18px 20px;border-radius:18px;background:#D3F1F2;color:#1C2236;border:2px solid #FFFFFF;box-shadow:0 22px 48px rgba(28,34,54,0.16),0 4px 10px rgba(28,34,54,0.06);animation:floatIn 0.45s cubic-bezier(.2,.9,.25,1) both;"><p style="margin:0;font-size:16px;line-height:1.55;text-wrap:pretty;">80 Prozent des Ergebnisses entstehen mit 20 Prozent des Aufwands. Als Zeitwächter:in trainierst du, herauszuhören, wann der Fortschritt einer Diskussion merklich abnimmt. Dann habt ihr die 20 Prozent gerade überschritten.</p></div></div></sc-if>
+        </div>
+        <div data-reveal="1" data-why-item="1" onMouseEnter="{{ whyCards_3.enter }}" onMouseLeave="{{ whyCards_3.leave }}" style="position:relative;z-index:{{ whyCards_3.z }};">
+          <button type="button" onClick="{{ whyCards_3.tap }}" onFocus="{{ whyCards_3.enter }}" onBlur="{{ whyCards_3.leave }}" aria-expanded="{{ whyCards_3.isOpen }}" style="display:flex;flex-direction:column;justify-content:flex-end;gap:10px;width:100%;min-height:112px;padding:14px;border-radius:18px;border:2px solid {{ whyCards_3.ring }};background:#FFE699;color:#1C2236;text-align:left;cursor:pointer;font-family:inherit;transform:{{ whyCards_3.lift }};box-shadow:{{ whyCards_3.shadow }};transition:transform 0.4s cubic-bezier(.2,.9,.25,1),box-shadow 0.4s ease;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">
+            <span style="font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:22px;line-height:1.15;text-wrap:pretty;">Ikea-Effekt</span>
+          </button>
+          <sc-if value="{{ whyCards_3.isOpen }}" hint-placeholder-val="{{ false }}"><div style="position:absolute;top:100%;left:{{ whyCards_3.popLeft }};width:{{ whyCards_3.popWidth }};padding-top:8px;"><div data-anim="1" style="padding:18px 20px;border-radius:18px;background:#FFE699;color:#1C2236;border:2px solid #FFFFFF;box-shadow:0 22px 48px rgba(28,34,54,0.16),0 4px 10px rgba(28,34,54,0.06);animation:floatIn 0.45s cubic-bezier(.2,.9,.25,1) both;"><p style="margin:0;font-size:16px;line-height:1.55;text-wrap:pretty;">Wir schätzen Dinge, in die wir selbst Zeit investiert haben, unverhältnismässig hoch. So hoch, dass wir uns nur ungern von Projekten lösen, selbst wenn sie zum Scheitern verurteilt sind. Timeboxing schafft emotionalen Abstand.</p></div></div></sc-if>
+        </div>
+        <div data-reveal="1" data-why-item="1" onMouseEnter="{{ whyCards_5.enter }}" onMouseLeave="{{ whyCards_5.leave }}" style="position:relative;z-index:{{ whyCards_5.z }};">
+          <button type="button" onClick="{{ whyCards_5.tap }}" onFocus="{{ whyCards_5.enter }}" onBlur="{{ whyCards_5.leave }}" aria-expanded="{{ whyCards_5.isOpen }}" style="display:flex;flex-direction:column;justify-content:flex-end;gap:10px;width:100%;min-height:112px;padding:14px;border-radius:18px;border:2px solid {{ whyCards_5.ring }};background:#FFF6DC;color:#1C2236;text-align:left;cursor:pointer;font-family:inherit;transform:{{ whyCards_5.lift }};box-shadow:{{ whyCards_5.shadow }};transition:transform 0.4s cubic-bezier(.2,.9,.25,1),box-shadow 0.4s ease;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">
+            <span style="font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:22px;line-height:1.15;text-wrap:pretty;">Anspannung und Loslassen</span>
+          </button>
+          <sc-if value="{{ whyCards_5.isOpen }}" hint-placeholder-val="{{ false }}"><div style="position:absolute;top:100%;left:{{ whyCards_5.popLeft }};width:{{ whyCards_5.popWidth }};padding-top:8px;"><div data-anim="1" style="padding:18px 20px;border-radius:18px;background:#FFF6DC;color:#1C2236;border:2px solid #FFFFFF;box-shadow:0 22px 48px rgba(28,34,54,0.16),0 4px 10px rgba(28,34,54,0.06);animation:floatIn 0.45s cubic-bezier(.2,.9,.25,1) both;"><p style="margin:0;font-size:16px;line-height:1.55;text-wrap:pretty;">Eine Timebox baut kurz Spannung auf: Alle wissen, jetzt zählt es. Läuft sie ab, dürft ihr loslassen. Dieser Wechsel aus Anspannung und Entspannung tut gut. Er hält die Energie hoch und schenkt euch nach jedem Punkt ein kleines Erfolgserlebnis.</p></div></div></sc-if>
+        </div>
+        <div data-reveal="1" data-why-item="1" onMouseEnter="{{ whyCards_4.enter }}" onMouseLeave="{{ whyCards_4.leave }}" style="position:relative;z-index:{{ whyCards_4.z }};">
+          <button type="button" onClick="{{ whyCards_4.tap }}" onFocus="{{ whyCards_4.enter }}" onBlur="{{ whyCards_4.leave }}" aria-expanded="{{ whyCards_4.isOpen }}" style="display:flex;flex-direction:column;justify-content:flex-end;gap:10px;width:100%;min-height:112px;padding:14px;border-radius:18px;border:2px solid {{ whyCards_4.ring }};background:#A6E2E4;color:#1C2236;text-align:left;cursor:pointer;font-family:inherit;transform:{{ whyCards_4.lift }};box-shadow:{{ whyCards_4.shadow }};transition:transform 0.4s cubic-bezier(.2,.9,.25,1),box-shadow 0.4s ease;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">
+            <span style="font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:22px;line-height:1.15;text-wrap:pretty;">Pausen</span>
+          </button>
+          <sc-if value="{{ whyCards_4.isOpen }}" hint-placeholder-val="{{ false }}"><div style="position:absolute;top:100%;left:{{ whyCards_4.popLeft }};width:{{ whyCards_4.popWidth }};padding-top:8px;"><div data-anim="1" style="padding:18px 20px;border-radius:18px;background:#A6E2E4;color:#1C2236;border:2px solid #FFFFFF;box-shadow:0 22px 48px rgba(28,34,54,0.16),0 4px 10px rgba(28,34,54,0.06);animation:floatIn 0.45s cubic-bezier(.2,.9,.25,1) both;"><p style="margin:0;font-size:16px;line-height:1.55;text-wrap:pretty;">Kurze Pausen sind die produktivsten fünf Minuten in jedem Meeting. Wo Chefinnen und Chefs nur untätige Mitarbeitende sehen, sehen Neurologinnen und Neurologen hochaktive Gehirne: Das Besprochene wird verarbeitet, neue Verbindungen bilden sich, neue Ideen entstehen.</p></div></div></sc-if>
+        </div></div>
+    </section>
+
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:24px;padding:40px 36px;border-radius:14px;background:#FFF6DC;border:2px solid #FECC32;">
+  
+  <h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Reflexion</h3>
+  <p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Welcher Agendapunkt sprengt bei euch regelmässig die Zeit? Und was machst du beim nächsten Mal anders?</p>
+  <label style="display:flex;flex-direction:column;gap:8px;"><span style="font-size:15px;font-weight:600;color:#4F5466;">Dein Learning</span><textarea value="{{ note }}" onChange="{{ setNote }}" rows="3" placeholder="Schreibe hier dein Learning …" aria-label="Dein Learning" style="width:100%;padding:14px 16px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.5;color:#1C2236;outline:none;resize:vertical;font-family:inherit;" style-focus="border-color:#50BDC6"></textarea></label>
+  <p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-style:italic;font-size:22px;line-height:1.4;color:#1C2236;">«Setze kürzere Meetings an.»</p></section>
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:16px;padding:36px;border-radius:14px;background:#1C2236;color:#FFFFFF;">
+      <h3 style="margin:0;font-size:15px;font-weight:600;color:#CEDFF8;">Fange jetzt an</h3>
+      <p style="margin:0;font-size:20px;line-height:1.5;color:#FFFFFF;text-wrap:pretty;max-width:560px;">Gib im nächsten Meeting jedem Agendapunkt eine feste Zeit. Und setze das Meeting kürzer an, als du denkst. Dann arbeitet Parkinson’s Law für dich.</p>
+    </section>
+    <div style="display:flex;justify-content:flex-end;"><button type="button" onClick="{{ reset }}" style="background:none;border:none;padding:8px 0;min-height:44px;font-size:15px;color:#4F5466;cursor:pointer;text-decoration:underline;font-family:inherit;">Zurücksetzen</button></div>
+  </main>
+
+  <sc-if value="{{ toastVisible }}" hint-placeholder-val="{{ false }}">
+    <div role="status" data-om-ignore="true" style="position:fixed;left:50%;bottom:32px;transform:translateX(-50%);z-index:50;padding:14px 22px;border-radius:99px;background:#1C2236;color:#FFFFFF;font-size:16px;font-weight:600;box-shadow:0 12px 32px rgba(28,34,54,0.25);animation:toastIn 0.35s cubic-bezier(.2,.8,.2,1);max-width:calc(100vw - 32px);text-align:center;line-height:1.35;">{{ toastText }}</div>
+  </sc-if>
+  <canvas ref="{{ canvasRef }}" aria-hidden="true" data-om-ignore="true" inert="" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40;"></canvas>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{}">
+const KEY = 'hof-hack9'; const PERSIST = ['items', 'parked', 'history', 'note', 'planCopied'];
+const uid = () => Math.random().toString(36).slice(2, 9);
+const WHY = [
+  { id: 'pomodoro', title: 'Pomodoro', text: 'Die Arbeit wird in Abschnitte von 25 Minuten geteilt, getrennt durch kurze Pausen. Francesco Cirillo hat in den 80ern herausgefunden: kurze Intervalle höchster Konzentration mit kleinen Pausen verbessern die mentale Agilität und minimieren Ablenkungen. Der Name kommt vom tomatenförmigen Küchentimer.' },
+  { id: 'parkinson', title: 'Parkinson’s Law', text: 'Arbeit dehnt sich so aus, dass sie die Zeit füllt, die für sie zur Verfügung steht. Ein Meeting dauert immer mindestens so lange, wie es angesetzt wurde. Timeboxing ist das Werkzeug dagegen.' },
+  { id: 'pareto', title: 'Pareto', text: '80 Prozent des Ergebnisses entstehen mit 20 Prozent des Aufwands. Als Zeitwächter:in trainierst du, herauszuhören, wann der Fortschritt einer Diskussion merklich abnimmt. Dann habt ihr die 20 Prozent gerade überschritten.' },
+  { id: 'ikea', title: 'Ikea-Effekt', text: 'Wir schätzen Dinge, in die wir selbst Zeit investiert haben, unverhältnismässig hoch. So hoch, dass wir uns nur ungern von Projekten lösen, selbst wenn sie zum Scheitern verurteilt sind. Timeboxing schafft emotionalen Abstand.' },
+  { id: 'pausen', title: 'Pausen', text: '' },
+  { id: 'spannung', title: 'Anspannung und Loslassen', text: '' },
+];
+const C = 2 * Math.PI * 116;
+class Component extends DCLogic {
+  state = { items: [], phase: 'prep', cur: 0, remaining: 0, actual: {}, ext: {}, parked: [], parkText: '', parkOpen: false, history: [], note: '', why: null };
+
+  canvasRef = React.createRef();
+  componentDidMount() { import('./hack-shared.js').then((HM) => { this.HM = HM; HM.boot(this, KEY, PERSIST); document.documentElement.lang = 'de-CH'; HM.drawMarks && HM.drawMarks(); this.onBoot && this.onBoot(); }); }
+  componentDidUpdate() { this.reveal && this.reveal(); }
+  componentWillUnmount() { clearInterval(this._iv); clearTimeout(this._tt); }
+  save(p, cb) { this.setState(p, cb); }
+  toast() {} burstEl() {} rain() {} copy() {}
+  tg(on) { return { on: !!on, bg: on ? '#50BDC6' : '#CEDFF8', knob: on ? 'translateX(22px)' : 'translateX(0)' }; }
+  chips(options, selected, pick, tone) {
+    const on = tone === 'yel' ? { bg: '#FECC32', border: '#FECC32' } : tone === 'ora' ? { bg: '#F3978E', border: '#EF774E' } : { bg: '#A6E2E4', border: '#50BDC6' };
+    return options.map((o) => { const obj = typeof o === 'object' ? o : { value: o, label: o }; const sel = Array.isArray(selected) ? selected.includes(obj.value) : selected === obj.value;
+      return { title: '', ...obj, sel, bg: sel ? on.bg : '#FFFFFF', border: sel ? on.border : '#CEDFF8', pick: () => pick(obj.value) }; });
+  }
+  acc(list, openId, doneMap, toggleOpen) {
+    return list.map((it, i) => { const d = !!(doneMap && doneMap[it.id]), isOpen = openId === it.id; return { ...it, num: it.num || ('0' + (i + 1)), done: d, isOpen,
+      bg: d ? '#A6E2E4' : '#FFFFFF', border: d ? '#50BDC6' : isOpen ? '#CEDFF8' : '#F3F3F3', shadow: isOpen ? '0 16px 40px rgba(28,34,54,0.10)' : 'none',
+      checkBg: d ? '#50BDC6' : 'transparent', checkBorder: d ? '#50BDC6' : '#CEDFF8', mark: d ? '✓' : '',
+      chevron: isOpen ? 'rotate(225deg) translate(-2px,-2px)' : 'rotate(45deg) translate(-2px,-2px)', rows: isOpen ? '1fr' : '0fr',
+      open: () => toggleOpen(isOpen ? null : it.id) }; });
+  }
+  common() { return { toastVisible: !!this.state.toast, toastText: this.state.toast || '', canvasRef: this.canvasRef, note: this.state.note || '', setNote: (e) => this.save({ note: e.target.value }) }; }
+  ev(key, transform) { return (e) => { const v = transform ? transform(e.target.value) : e.target.value; this.save({ [key]: v }); }; }
+  move(list, from, to) { const a = list.slice(); const [it] = a.splice(from, 1); a.splice(to, 0, it); return a; }
+  dragProps(listKey, idx) { return {
+    dragStart: (e) => { this._drag = idx; try { e.dataTransfer.effectAllowed = 'move'; e.dataTransfer.setData('text/plain', String(idx)); } catch (x) {} },
+    dragOver: (e) => { e.preventDefault(); },
+    drop: (e) => { e.preventDefault(); const from = this._drag; if (from == null || from === idx) return; this.save({ [listKey]: this.move(this.state[listKey], from, idx) }); this._drag = null; },
+    up: () => { if (idx > 0) this.save({ [listKey]: this.move(this.state[listKey], idx, idx - 1) }); },
+    down: () => { const l = this.state[listKey]; if (idx < l.length - 1) this.save({ [listKey]: this.move(this.state[listKey], idx, idx + 1) }); },
+  }; }
+
+  pauseLen() { return this.props.pauseLength ?? 5; }
+  valid() { return this.state.items.filter((i) => (parseInt(i.min, 10) || 0) > 0); }
+  start() {
+    const items = this.valid(); if (!items.length) return;
+    this.save({ items: this.state.items.filter((i) => (parseInt(i.min, 10) || 0) > 0) });
+    this.setState({ phase: 'run', cur: 0, remaining: parseInt(items[0].min, 10) * 60, actual: {}, ext: {}, parkOpen: false });
+    this.toast(items[0].pause ? 'Gehirn arbeitet. Ihr nicht.' : 'Box auf. Los.');
+    clearInterval(this._iv); this._iv = setInterval(() => this.tick(), 1000);
+    try { navigator.wakeLock && navigator.wakeLock.request('screen').then((l) => { this._lock = l; }).catch(() => {}); } catch (e) {}
+  }
+  tick() {
+    const s = this.state, it = s.items[s.cur]; if (!it) return;
+    const remaining = s.remaining - 1, actual = { ...s.actual, [it.id]: (s.actual[it.id] || 0) + 1 };
+    if (remaining === 0 && (this.props.sound ?? false) && this.HM) this.HM.beep();
+    this.setState({ remaining, actual });
+  }
+  next() {
+    const s = this.state, it = s.items[s.cur];
+    if (s.remaining >= 0 && !it.pause) this.toast('In der Box geblieben.');
+    const n = s.cur + 1;
+    if (n >= s.items.length) { this.finish(); return; }
+    const nx = s.items[n];
+    this.setState({ cur: n, remaining: parseInt(nx.min, 10) * 60, parkOpen: false });
+    if (nx.pause) this.toast('Gehirn arbeitet. Ihr nicht.');
+  }
+  finish() {
+    clearInterval(this._iv); this._iv = null; try { this._lock && this._lock.release(); } catch (e) {}
+    const s = this.state, planned = this.planned(), actual = Math.round(Object.values(s.actual).reduce((a, b) => a + b, 0) / 60);
+    const h = [{ date: this.HM ? this.HM.fmtDate(this.HM.today()) : '', n: s.items.filter((i) => !i.pause).length, planned, actual }, ...s.history].slice(0, 5);
+    this.save({ history: h }); this.setState({ phase: 'done' }); this.toast('Ausgeboxt.'); this.rain();
+  }
+  planned() { return this.state.items.reduce((a, i) => a + (parseInt(i.min, 10) || 0), 0); }
+  park() { const t = this.state.parkText.trim(); if (!t) return; this.save({ parked: [...this.state.parked, { text: t, time: this.HM ? this.HM.nowTime() : '' }], parkText: '' }); }
+  renderVals0() {
+    const s = this.state, it = s.items[s.cur], total = it ? parseInt(it.min, 10) * 60 : 1, frac = it ? Math.max(0, Math.min(1, s.remaining / total)) : 1, used = 1 - frac;
+    const over = s.remaining <= 0, pareto = !over && used >= 0.8 && !(it && it.pause) && (this.props.paretoHint ?? true);
+    const ringColor = it && it.pause ? '#FECC32' : over ? '#EF774E' : used >= 0.8 ? '#FECC32' : '#50BDC6';
+    let run = 0, pauseHint = false; s.items.forEach((i) => { if (i.pause) run = 0; else { run += parseInt(i.min, 10) || 0; if (run > 45) pauseHint = true; } });
+    const upd = (id, k, v) => this.save({ items: s.items.map((i) => i.id === id ? { ...i, [k]: v } : i) });
+    const evalRows = s.items.map((i) => { const p = parseInt(i.min, 10) || 0, a = Math.round((s.actual[i.id] || 0) / 60), d = a - p; return { title: i.title || (i.pause ? 'Pause' : 'Punkt'), planned: p, actual: a, diff: (d > 0 ? '+' : '') + d, color: d > 0 ? '#EF774E' : d < 0 ? '#50BDC6' : '#1C2236' }; });
+    const totalDiff = evalRows.reduce((x, r) => x + (r.actual - r.planned), 0);
+    return { ...this.common(), pauseLen: this.pauseLen(), planned: this.planned(), pauseHint, cantStart: !this.valid().length,
+      rows: s.items.map((i, idx) => ({ ...i, ...this.dragProps('items', idx), ph: i.pause ? 'Pause' : 'Zum Beispiel: Entscheidung Budget', bg: i.pause ? '#FFF6DC' : '#FFFFFF', border: i.pause ? '#FECC32' : '#F3F3F3', setTitle: (e) => upd(i.id, 'title', e.target.value), setMin: (e) => upd(i.id, 'min', e.target.value), remove: () => this.save({ items: s.items.filter((x) => x.id !== i.id) }) })),
+      addItem: () => this.save({ items: [...s.items, { id: uid(), title: '', min: '', pause: false }] }), addPause: () => this.save({ items: [...s.items, { id: uid(), title: 'Pause', min: String(this.pauseLen()), pause: true }] }),
+      start: () => this.start(), running: s.phase === 'run', finished: s.phase === 'done', curIndex: s.cur + 1, total: s.items.length,
+      ringColor, ringC: C, ringOffset: C * (1 - frac), ringAnim: over && s.phase === 'run' ? 'ringPulse 1.2s ease-in-out infinite' : 'none', remainingText: this.HM ? this.HM.mmss(s.remaining) : '', boxTotal: it ? it.min : '',
+      curTitle: it ? (it.pause ? 'Pause' : it.title || 'Punkt ' + (s.cur + 1)) : '', nextLabel: s.items[s.cur + 1] ? 'Danach: ' + (s.items[s.cur + 1].pause ? 'Pause' : s.items[s.cur + 1].title || 'Punkt ' + (s.cur + 2)) : 'Danach: Ende',
+      hintVisible: (it && it.pause) || over || pareto, hintText: it && it.pause ? 'Pause. Die produktivsten fünf Minuten in jedem Meeting.' : over ? 'Zeit ist um. Parken oder bewusst verlängern?' : '80 % der Zeit sind um. Wird der Fortschritt kleiner? Dann seid ihr am Pareto-Punkt.',
+      exit: () => { clearInterval(this._iv); this._iv = null; try { this._lock && this._lock.release(); } catch (e) {} this.setState({ phase: 'prep', cur: 0, actual: {}, ext: {}, parkOpen: false }); },
+      copyPlan: () => { const v = this.valid(); if (!v.length) return; this.copy('Zeitplan\n' + v.map((i, n) => (n + 1) + '. ' + (i.pause ? 'Pause' : i.title || 'Punkt ' + (n + 1)) + ' (' + i.min + ' Min.)').join('\n') + '\nTotal: ' + this.planned() + ' Minuten', 'Zeitplan kopiert.'); if (!this.state.planCopied) { this.save({ planCopied: true }); this.rain(); } },
+      planCopied: !!s.planCopied,
+      next: () => this.next(), nextBtn: s.cur >= s.items.length - 1 ? 'Meeting beenden' : 'Weiter', extend: () => this.setState({ remaining: s.remaining + 120, ext: { ...s.ext, [it.id]: (s.ext[it.id] || 0) + 1 } }),
+      toggleParkInput: () => this.setState({ parkOpen: !s.parkOpen }), parkOpen: s.parkOpen, parkText: s.parkText, setParkText: (e) => this.setState({ parkText: e.target.value }), parkKey: (e) => { if (e.key === 'Enter') this.park(); }, park: () => this.park(),
+      hasParked: s.parked.length > 0, parked: s.parked, copyParked: () => this.copy(s.parked.map((p) => '• ' + p.text + (p.time ? ' (' + p.time + ')' : '')).join('\n'), 'Parkplatz kopiert.'),
+      evalRows, resultSentence: totalDiff < 0 ? 'Ihr habt ' + (-totalDiff) + ' Minuten früher aufgehört als geplant.' : totalDiff > 0 ? 'Ihr habt ' + totalDiff + ' Minuten länger gebraucht als geplant.' : 'Auf die Minute. Respekt.',
+      ikea: s.items.filter((i) => (s.ext[i.id] || 0) > 2).map((i) => ({ text: 'Du hast ' + (i.title || 'einen Punkt') + ' ' + (s.ext[i.id] === 3 ? 'dreimal' : s.ext[i.id] + '-mal') + ' verlängert. Ikea-Effekt? Was ihr schon investiert habt, ist kein Grund weiterzumachen.' })),
+      whyCards: this.acc(WHY, s.why, null, (id) => this.setState({ why: id })), hasHistory: s.history.length > 0, history: s.history,
+      reset: () => { clearInterval(this._iv); this._iv = null; this.save({ parked: [], phase: 'prep', cur: 0, actual: {}, ext: {}, parkOpen: false, items: [], note: '', planCopied: false }); } };
+  }
+  renderVals() { const v = this.renderVals0(); for (const k of ["whyCards"]) { (v[k] || []).forEach((it, i) => { v[k + '_' + i] = { _ok: true, ...it }; }); }
+    (v.whyCards || []).forEach((it, i) => { const o = v['whyCards_' + i], open = this.state.why === it.id;
+      o.isOpen = open; o.z = open ? 5 : 1; o.ring = 'transparent'; o.lift = open ? 'translateY(-6px)' : 'none'; o.shadow = open ? '0 14px 28px rgba(28,34,54,0.14)' : '0 0 0 rgba(28,34,54,0)'; o.popLeft = open ? (this.state.whyLeft || '0px') : '0px'; o.popWidth = open ? (this.state.whyWidth || '100%') : '100%';
+      o.enter = (e) => { const wrap = e.currentTarget.closest('[data-why-item]'), grid = e.currentTarget.closest('[data-why-grid]'); let left = '0px', width = '100%';
+        if (wrap && grid) { const a = wrap.getBoundingClientRect(), g = grid.getBoundingClientRect(); left = (g.left - a.left) + 'px'; width = g.width + 'px'; }
+        this._enterAt = Date.now(); this.setState({ why: it.id, whyLeft: left, whyWidth: width }); };
+      o.leave = () => this.setState((st) => (st.why === it.id ? { why: null } : null));
+      o.tap = () => { if (Date.now() - (this._enterAt || 0) < 400) return; this.setState({ why: open ? null : it.id }); }; });
+    return v; }
+}
+</script>
+</body>
+</html>

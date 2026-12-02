@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Hack 6 · Klare Rollenverteilung · House of Future Skills</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;padding:0;background:#FFFFFF;color:#1C2236;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#1C2236;text-decoration:underline;text-decoration-color:#FECC32;text-decoration-thickness:2px}
+a:hover{color:#EF774E}
+textarea,button,input{font-family:inherit}
+button:disabled{opacity:0.45;cursor:not-allowed}
+input::placeholder,textarea::placeholder{color:#4F5466}
+@keyframes blobA{0%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:58% 42% 61% 39%/45% 55% 45% 55%}25%{transform:translate(-220px,120px) rotate(25deg) scale(1.25,0.85);border-radius:30% 70% 40% 60%/65% 30% 70% 35%}50%{transform:translate(-380px,320px) rotate(50deg) scale(0.9,1.2);border-radius:70% 30% 65% 35%/35% 70% 30% 65%}75%{transform:translate(-160px,420px) rotate(20deg) scale(1.15);border-radius:45% 55% 30% 70%/60% 40% 60% 40%}100%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:58% 42% 61% 39%/45% 55% 45% 55%}}
+@keyframes blobB{0%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:45% 55% 52% 48%/55% 45% 55% 45%}25%{transform:translate(260px,-180px) rotate(-30deg) scale(0.85,1.3);border-radius:70% 30% 35% 65%/40% 70% 30% 60%}50%{transform:translate(480px,-80px) rotate(-55deg) scale(1.3,0.9);border-radius:35% 65% 70% 30%/65% 35% 65% 35%}75%{transform:translate(220px,180px) rotate(-15deg) scale(1.1);border-radius:60% 40% 30% 70%/30% 60% 40% 70%}100%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:45% 55% 52% 48%/55% 45% 55% 45%}}
+@keyframes blobC{0%{transform:translate(0,0) scale(1) rotate(0deg);border-radius:50% 50% 40% 60%/55% 40% 60% 45%}25%{transform:translate(-200px,-260px) scale(1.3,0.8) rotate(35deg);border-radius:30% 70% 60% 40%/70% 30% 70% 30%}50%{transform:translate(-420px,-380px) scale(0.85,1.25) rotate(70deg);border-radius:65% 35% 30% 70%/40% 65% 35% 60%}75%{transform:translate(-240px,-120px) scale(1.2) rotate(30deg);border-radius:40% 60% 70% 30%/60% 40% 60% 40%}100%{transform:translate(0,0) scale(1) rotate(0deg);border-radius:50% 50% 40% 60%/55% 40% 60% 45%}}
+@keyframes toastIn{from{opacity:0;transform:translate(-50%,16px)}to{opacity:1;transform:translate(-50%,0)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-3deg) scale(1.02)}75%{transform:rotate(3deg) scale(1.02)}}
+
+@media (prefers-reduced-motion: reduce){[data-blob]{animation:none !important}[data-reveal],[data-word],[data-mark]{transition:none !important}[data-anim]{animation:none !important}}
+</style>
+</helmet>
+
+<div style="position:relative;min-height:100vh;overflow:hidden;">
+  <div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none;z-index:0;">
+    <div data-blob="1" style="position:absolute;top:-120px;right:-140px;width:380px;height:350px;background:#FECC32;opacity:0.3;animation:blobA 38s ease-in-out infinite;"></div>
+    <div data-blob="2" style="position:absolute;top:36%;left:-180px;width:400px;height:370px;background:#FFF6DC;opacity:0.5;animation:blobB 46s ease-in-out infinite;"></div>
+    <div data-blob="3" style="position:absolute;bottom:-100px;right:-140px;width:340px;height:320px;background:#FECC32;opacity:0.25;animation:blobC 42s ease-in-out infinite;"></div>
+  </div>
+
+  <main data-screen-label="Hack 6" style="position:relative;z-index:1;max-width:760px;margin:0 auto;padding:28px 24px 120px;display:flex;flex-direction:column;gap:80px;">
+    <header style="display:flex;flex-direction:column;gap:24px;">
+      <div data-reveal="1" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:24px;">
+        <a href="./Uebersicht.dc.html" aria-label="House of Future Skills, zur Übersicht" style="display:inline-flex;align-items:center;min-height:44px;text-decoration:none;"><img src="./assets/logo-hofs.svg" alt="House of Future Skills" style="height:40px;width:auto;display:block;"></a>
+        <span style="font-size:15px;font-weight:600;color:#4F5466;">Happy Meeting · Hack 6 von 13</span>
+      </div>
+      <h2 data-reveal="1" data-headline="1" style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(32px,7vw,40px);line-height:1.15;letter-spacing:-0.01em;text-wrap:pretty;">Wer hatte in eurem letzten Meeting die Zeit <span data-mark="1" style="background-image:linear-gradient(#FECC32,#FECC32);background-repeat:no-repeat;background-position:0 92%;background-size:100% 52%;border-radius:0.35em 0.15em 0.45em 0.2em / 0.3em 0.5em 0.25em 0.45em;padding:0 0.14em;margin:0 -0.06em;-webkit-box-decoration-break:clone;box-decoration-break:clone;">im Blick?</span></h2>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.5;color:#1C2236;max-width:560px;text-wrap:pretty;">Niemand? Dann lief der Film ohne Regie. Leider nicht für die Teilnehmenden.</p>
+    </header>
+
+    <section style="display:grid;grid-template-columns:minmax(0,1fr);gap:20px;">
+      <h3 data-reveal="1" style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Der Hack in Kürze</h3>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.6;text-wrap:pretty;max-width:620px;">Ohne klare Rollen wird jedes Meeting zur Improvisation. Mit klaren Rollen wird es ein Film, in dem <strong style="font-weight:600;">alle wissen, was zu tun ist</strong>. Und Action!</p>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.6;text-wrap:pretty;max-width:620px;">Hier besetzt du die Rollen für dein nächstes Meeting. Und du übst den Satz, mit dem du die Rolle wechselst, wenn du selbst etwas beitragen willst.</p>
+    </section>
+
+
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:20px;">
+      <h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">1. Das Meeting</h3>
+      <div style="display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:14px;">
+        <label style="display:flex;flex-direction:column;gap:8px;"><span style="font-size:15px;font-weight:600;color:#4F5466;">Titel</span><input type="text" value="{{ title }}" onChange="{{ setTitle }}" placeholder="Welches Meeting?" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6"></label>
+        <label style="display:flex;flex-direction:column;gap:8px;"><span style="font-size:15px;font-weight:600;color:#4F5466;">Teilnehmende</span><input type="number" min="1" value="{{ count }}" onChange="{{ setCount }}" placeholder="8" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6"></label>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px;"></div>
+    </section>
+
+    <section style="display:flex;flex-direction:column;gap:20px;">
+      <div data-reveal="1" style="display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;">
+        <h3 style="margin:0;font-size:25px;font-weight:600;line-height:1.2;">2. Das Casting</h3>
+        <span style="font-size:15px;color:#4F5466;font-weight:600;">{{ filledCount }} von 7 Rollen besetzt</span>
+      </div>
+      <sc-if value="{{ smallHint }}" hint-placeholder-val="{{ false }}"><p data-reveal="1" style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;text-wrap:pretty;font-size:15px;">Kleine Runde. Eine Person darf mehrere Rollen tragen. Moderation plus Fokus, Zeit plus Protokoll funktionieren gut.</p></sc-if>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;align-items:start;"><sc-if value="{{ roles_0._ok }}" hint-placeholder-val="{{ true }}"><div data-reveal="1" style="display:flex;flex-direction:column;gap:14px;padding:22px;border-radius:14px;border:2px solid #F3F3F3;background:#FFFFFF;background:{{ roles_0.bg }};border-color:{{ roles_0.border }};transition:background 0.35s,border-color 0.35s;">
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+    <h4 style="margin:0;font-size:18px;font-weight:600;line-height:1.25;">Organisator:in</h4>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;">
+      <sc-if value="{{ roles_0.pflicht }}" hint-placeholder-val="{{ false }}"><span title="Je länger die Agenda, desto wichtiger die Zeitwächter:in." style="display:inline-flex;align-items:center;padding:4px 10px;border-radius:99px;font-size:15px;font-weight:600;white-space:nowrap;background:#FECC32;color:#1C2236;cursor:help;">Pflicht</span></sc-if>
+      <sc-if value="{{ roles_0.multi }}" hint-placeholder-val="{{ false }}"><span title="{{ roles_0.multiTip }}" style="display:inline-flex;align-items:center;padding:4px 10px;border-radius:99px;font-size:15px;font-weight:600;white-space:nowrap;background:{{ roles_0.multiBg }};color:#1C2236;">{{ roles_0.multiLabel }}</span></sc-if>
+    </div>
+  </div>
+  <p style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;text-wrap:pretty;font-size:15px;color:#1C2236;">Die Produzentin. Lädt ein, koordiniert die Agenda, sorgt für Materialien und Verantwortliche. Von weit vor dem Meeting bis zu dessen Ende.</p>
+  <sc-if value="{{ roles_0.hasInput }}" hint-placeholder-val="{{ true }}"><input type="text" value="{{ roles_0.name }}" onChange="{{ roles_0.set }}" onBlur="{{ roles_0.blur }}" placeholder="Wer?" aria-label="Name" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6"></sc-if>
+  <sc-if value="{{ roles_0.noInput }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;text-wrap:pretty;font-weight:600;">Alle anderen. Und die spielen keine Nebenrolle.</p></sc-if>
+</div></sc-if><sc-if value="{{ roles_1._ok }}" hint-placeholder-val="{{ true }}"><div data-reveal="1" style="display:flex;flex-direction:column;gap:14px;padding:22px;border-radius:14px;border:2px solid #F3F3F3;background:#FFFFFF;background:{{ roles_1.bg }};border-color:{{ roles_1.border }};transition:background 0.35s,border-color 0.35s;">
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+    <h4 style="margin:0;font-size:18px;font-weight:600;line-height:1.25;">Moderator:in</h4>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;">
+      <sc-if value="{{ roles_1.pflicht }}" hint-placeholder-val="{{ false }}"><span title="Je länger die Agenda, desto wichtiger die Zeitwächter:in." style="display:inline-flex;align-items:center;padding:4px 10px;border-radius:99px;font-size:15px;font-weight:600;white-space:nowrap;background:#FECC32;color:#1C2236;cursor:help;">Pflicht</span></sc-if>
+      <sc-if value="{{ roles_1.multi }}" hint-placeholder-val="{{ false }}"><span title="{{ roles_1.multiTip }}" style="display:inline-flex;align-items:center;padding:4px 10px;border-radius:99px;font-size:15px;font-weight:600;white-space:nowrap;background:{{ roles_1.multiBg }};color:#1C2236;">{{ roles_1.multiLabel }}</span></sc-if>
+    </div>
+  </div>
+  <p style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;text-wrap:pretty;font-size:15px;color:#1C2236;">Mässigen, leiten, lenken. Führt die Regie, hält die Agenda ein, bringt alle zu Wort und wieder zur Ruhe. Darf sogar der Chefin oder dem Chef das Wort verbieten.</p>
+  <sc-if value="{{ roles_1.hasInput }}" hint-placeholder-val="{{ true }}"><input type="text" value="{{ roles_1.name }}" onChange="{{ roles_1.set }}" onBlur="{{ roles_1.blur }}" placeholder="Wer?" aria-label="Name" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6"></sc-if>
+  <sc-if value="{{ roles_1.noInput }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;text-wrap:pretty;font-weight:600;">Alle anderen. Und die spielen keine Nebenrolle.</p></sc-if>
+</div></sc-if><sc-if value="{{ roles_2._ok }}" hint-placeholder-val="{{ true }}"><div data-reveal="1" style="display:flex;flex-direction:column;gap:14px;padding:22px;border-radius:14px;border:2px solid #F3F3F3;background:#FFFFFF;background:{{ roles_2.bg }};border-color:{{ roles_2.border }};transition:background 0.35s,border-color 0.35s;">
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+    <h4 style="margin:0;font-size:18px;font-weight:600;line-height:1.25;">Co-Moderator:in</h4>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;">
+      <sc-if value="{{ roles_2.pflicht }}" hint-placeholder-val="{{ false }}"><span title="Je länger die Agenda, desto wichtiger die Zeitwächter:in." style="display:inline-flex;align-items:center;padding:4px 10px;border-radius:99px;font-size:15px;font-weight:600;white-space:nowrap;background:#FECC32;color:#1C2236;cursor:help;">Pflicht</span></sc-if>
+      <sc-if value="{{ roles_2.multi }}" hint-placeholder-val="{{ false }}"><span title="{{ roles_2.multiTip }}" style="display:inline-flex;align-items:center;padding:4px 10px;border-radius:99px;font-size:15px;font-weight:600;white-space:nowrap;background:{{ roles_2.multiBg }};color:#1C2236;">{{ roles_2.multiLabel }}</span></sc-if>
+    </div>
+  </div>
+  <p style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;text-wrap:pretty;font-size:15px;color:#1C2236;">Für grosse Meetings oder komplexe Themen. Übernimmt Themen, gibt frischen Input oder nimmt bewusst die Gegenperspektive ein.</p>
+  <sc-if value="{{ roles_2.hasInput }}" hint-placeholder-val="{{ true }}"><input type="text" value="{{ roles_2.name }}" onChange="{{ roles_2.set }}" onBlur="{{ roles_2.blur }}" placeholder="Wer?" aria-label="Name" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6"></sc-if>
+  <sc-if value="{{ roles_2.noInput }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;text-wrap:pretty;font-weight:600;">Alle anderen. Und die spielen keine Nebenrolle.</p></sc-if>
+</div></sc-if><sc-if value="{{ roles_3._ok }}" hint-placeholder-val="{{ true }}"><div data-reveal="1" style="display:flex;flex-direction:column;gap:14px;padding:22px;border-radius:14px;border:2px solid #F3F3F3;background:#FFFFFF;background:{{ roles_3.bg }};border-color:{{ roles_3.border }};transition:background 0.35s,border-color 0.35s;">
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+    <h4 style="margin:0;font-size:18px;font-weight:600;line-height:1.25;">Fokus-Keeper:in</h4>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;">
+      <sc-if value="{{ roles_3.pflicht }}" hint-placeholder-val="{{ false }}"><span title="Je länger die Agenda, desto wichtiger die Zeitwächter:in." style="display:inline-flex;align-items:center;padding:4px 10px;border-radius:99px;font-size:15px;font-weight:600;white-space:nowrap;background:#FECC32;color:#1C2236;cursor:help;">Pflicht</span></sc-if>
+      <sc-if value="{{ roles_3.multi }}" hint-placeholder-val="{{ false }}"><span title="{{ roles_3.multiTip }}" style="display:inline-flex;align-items:center;padding:4px 10px;border-radius:99px;font-size:15px;font-weight:600;white-space:nowrap;background:{{ roles_3.multiBg }};color:#1C2236;">{{ roles_3.multiLabel }}</span></sc-if>
+    </div>
+  </div>
+  <p style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;text-wrap:pretty;font-size:15px;color:#1C2236;">Hält Meeting und Agenda auf Kurs und duldet keine Abweichung. Achtet darauf, dass niemand übergangen wird. Richtig nervig wichtig.</p>
+  <sc-if value="{{ roles_3.hasInput }}" hint-placeholder-val="{{ true }}"><input type="text" value="{{ roles_3.name }}" onChange="{{ roles_3.set }}" onBlur="{{ roles_3.blur }}" placeholder="Wer?" aria-label="Name" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6"></sc-if>
+  <sc-if value="{{ roles_3.noInput }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;text-wrap:pretty;font-weight:600;">Alle anderen. Und die spielen keine Nebenrolle.</p></sc-if>
+</div></sc-if><sc-if value="{{ roles_4._ok }}" hint-placeholder-val="{{ true }}"><div data-reveal="1" style="display:flex;flex-direction:column;gap:14px;padding:22px;border-radius:14px;border:2px solid #F3F3F3;background:#FFFFFF;background:{{ roles_4.bg }};border-color:{{ roles_4.border }};transition:background 0.35s,border-color 0.35s;">
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+    <h4 style="margin:0;font-size:18px;font-weight:600;line-height:1.25;">Zeitwächter:in</h4>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;">
+      <sc-if value="{{ roles_4.pflicht }}" hint-placeholder-val="{{ false }}"><span title="Je länger die Agenda, desto wichtiger die Zeitwächter:in." style="display:inline-flex;align-items:center;padding:4px 10px;border-radius:99px;font-size:15px;font-weight:600;white-space:nowrap;background:#FECC32;color:#1C2236;cursor:help;">Pflicht</span></sc-if>
+      <sc-if value="{{ roles_4.multi }}" hint-placeholder-val="{{ false }}"><span title="{{ roles_4.multiTip }}" style="display:inline-flex;align-items:center;padding:4px 10px;border-radius:99px;font-size:15px;font-weight:600;white-space:nowrap;background:{{ roles_4.multiBg }};color:#1C2236;">{{ roles_4.multiLabel }}</span></sc-if>
+    </div>
+  </div>
+  <p style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;text-wrap:pretty;font-size:15px;color:#1C2236;">Sorgt dafür, dass Diskussionen im Zeitrahmen bleiben und für alle Punkte Zeit bleibt. Je länger die Agenda, desto wichtiger.</p>
+  <sc-if value="{{ roles_4.hasInput }}" hint-placeholder-val="{{ true }}"><input type="text" value="{{ roles_4.name }}" onChange="{{ roles_4.set }}" onBlur="{{ roles_4.blur }}" placeholder="Wer?" aria-label="Name" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6"></sc-if>
+  <sc-if value="{{ roles_4.noInput }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;text-wrap:pretty;font-weight:600;">Alle anderen. Und die spielen keine Nebenrolle.</p></sc-if>
+</div></sc-if><sc-if value="{{ roles_5._ok }}" hint-placeholder-val="{{ true }}"><div data-reveal="1" style="display:flex;flex-direction:column;gap:14px;padding:22px;border-radius:14px;border:2px solid #F3F3F3;background:#FFFFFF;background:{{ roles_5.bg }};border-color:{{ roles_5.border }};transition:background 0.35s,border-color 0.35s;">
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+    <h4 style="margin:0;font-size:18px;font-weight:600;line-height:1.25;">Protokollant:in</h4>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;">
+      <sc-if value="{{ roles_5.pflicht }}" hint-placeholder-val="{{ false }}"><span title="Je länger die Agenda, desto wichtiger die Zeitwächter:in." style="display:inline-flex;align-items:center;padding:4px 10px;border-radius:99px;font-size:15px;font-weight:600;white-space:nowrap;background:#FECC32;color:#1C2236;cursor:help;">Pflicht</span></sc-if>
+      <sc-if value="{{ roles_5.multi }}" hint-placeholder-val="{{ false }}"><span title="{{ roles_5.multiTip }}" style="display:inline-flex;align-items:center;padding:4px 10px;border-radius:99px;font-size:15px;font-weight:600;white-space:nowrap;background:{{ roles_5.multiBg }};color:#1C2236;">{{ roles_5.multiLabel }}</span></sc-if>
+    </div>
+  </div>
+  <p style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;text-wrap:pretty;font-size:15px;color:#1C2236;">Schreibt das Drehbuch, während es gespielt wird: Entscheidungen, Aufgaben, wer bis wann. Siehe <a href="./Hack%2011%20Protokoll.dc.html">Hack 11</a>.</p>
+  <sc-if value="{{ roles_5.hasInput }}" hint-placeholder-val="{{ true }}"><input type="text" value="{{ roles_5.name }}" onChange="{{ roles_5.set }}" onBlur="{{ roles_5.blur }}" placeholder="Wer?" aria-label="Name" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6"></sc-if>
+  <sc-if value="{{ roles_5.noInput }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;text-wrap:pretty;font-weight:600;">Alle anderen. Und die spielen keine Nebenrolle.</p></sc-if>
+</div></sc-if><sc-if value="{{ roles_6._ok }}" hint-placeholder-val="{{ true }}"><div data-reveal="1" style="display:flex;flex-direction:column;gap:14px;padding:22px;border-radius:14px;border:2px solid #F3F3F3;background:#FFFFFF;background:{{ roles_6.bg }};border-color:{{ roles_6.border }};transition:background 0.35s,border-color 0.35s;">
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+    <h4 style="margin:0;font-size:18px;font-weight:600;line-height:1.25;">Parkplatzwächter:in</h4>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;">
+      <sc-if value="{{ roles_6.pflicht }}" hint-placeholder-val="{{ false }}"><span title="Je länger die Agenda, desto wichtiger die Zeitwächter:in." style="display:inline-flex;align-items:center;padding:4px 10px;border-radius:99px;font-size:15px;font-weight:600;white-space:nowrap;background:#FECC32;color:#1C2236;cursor:help;">Pflicht</span></sc-if>
+      <sc-if value="{{ roles_6.multi }}" hint-placeholder-val="{{ false }}"><span title="{{ roles_6.multiTip }}" style="display:inline-flex;align-items:center;padding:4px 10px;border-radius:99px;font-size:15px;font-weight:600;white-space:nowrap;background:{{ roles_6.multiBg }};color:#1C2236;">{{ roles_6.multiLabel }}</span></sc-if>
+    </div>
+  </div>
+  <p style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;text-wrap:pretty;font-size:15px;color:#1C2236;">Hütet den Parkplatz für alles, was nicht zur Agenda gehört. Online auch den Chat. Siehe <a href="./Hack%2010%20Parkplatz.dc.html">Hack 10</a>.</p>
+  <sc-if value="{{ roles_6.hasInput }}" hint-placeholder-val="{{ true }}"><input type="text" value="{{ roles_6.name }}" onChange="{{ roles_6.set }}" onBlur="{{ roles_6.blur }}" placeholder="Wer?" aria-label="Name" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6"></sc-if>
+  <sc-if value="{{ roles_6.noInput }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;text-wrap:pretty;font-weight:600;">Alle anderen. Und die spielen keine Nebenrolle.</p></sc-if>
+</div></sc-if><sc-if value="{{ roles_7._ok }}" hint-placeholder-val="{{ true }}"><div data-reveal="1" style="display:flex;flex-direction:column;gap:14px;padding:22px;border-radius:14px;border:2px solid #F3F3F3;background:#FFFFFF;background:{{ roles_7.bg }};border-color:{{ roles_7.border }};transition:background 0.35s,border-color 0.35s;">
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+    <h4 style="margin:0;font-size:18px;font-weight:600;line-height:1.25;">Teilnehmer:in</h4>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;">
+      <sc-if value="{{ roles_7.pflicht }}" hint-placeholder-val="{{ false }}"><span title="Je länger die Agenda, desto wichtiger die Zeitwächter:in." style="display:inline-flex;align-items:center;padding:4px 10px;border-radius:99px;font-size:15px;font-weight:600;white-space:nowrap;background:#FECC32;color:#1C2236;cursor:help;">Pflicht</span></sc-if>
+      <sc-if value="{{ roles_7.multi }}" hint-placeholder-val="{{ false }}"><span title="{{ roles_7.multiTip }}" style="display:inline-flex;align-items:center;padding:4px 10px;border-radius:99px;font-size:15px;font-weight:600;white-space:nowrap;background:{{ roles_7.multiBg }};color:#1C2236;">{{ roles_7.multiLabel }}</span></sc-if>
+    </div>
+  </div>
+  <p style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;text-wrap:pretty;font-size:15px;color:#1C2236;">Alle anderen. Und die spielen keine Nebenrolle: Fragen stellen, Informationen teilen, mitentscheiden.</p>
+  <sc-if value="{{ roles_7.hasInput }}" hint-placeholder-val="{{ true }}"><input type="text" value="{{ roles_7.name }}" onChange="{{ roles_7.set }}" onBlur="{{ roles_7.blur }}" placeholder="Wer?" aria-label="Name" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6"></sc-if>
+</div></sc-if></div>
+    </section>
+
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:20px;">
+      <h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">3. Die Absprache</h3>
+      <p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Rollen verteilt man nicht über die Köpfe hinweg. Sprich sie vor dem Meeting mit allen ab. So wissen alle, was auf sie zukommt, und sind top vorbereitet.</p>
+    </section>
+
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:16px;padding:36px;border-radius:14px;background:#1C2236;color:#FFFFFF;"><h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;color:#CEDFF8;">Eure Besetzungsliste</h3>
+      <p style="margin:0;font-size:17px;line-height:1.6;color:#FFFFFF;max-width:620px;text-wrap:pretty;">Schicke die Liste vor dem Meeting an alle. Wer seine Rolle kennt, spielt sie besser.</p>
+      <pre style="margin:0;white-space:pre-wrap;font-family:inherit;font-size:16px;line-height:1.65;color:#FFFFFF;">{{ listText }}</pre>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;"><button type="button" onClick="{{ copyList }}" data-copy="1" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;min-height:44px;border-radius:99px;border:none;background:#50BDC6;color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:transform 0.2s,background 0.3s,opacity 0.3s;" style-hover="transform:translateY(-2px)">Fürs Team kopieren</button><span style="font-size:15px;line-height:1.5;color:#CEDFF8;">In die Einladung oder in den Team-Chat.</span></div></section>
+
+    <sc-if value="{{ showSwitch }}" hint-placeholder-val="{{ true }}"><section data-reveal="1" style="display:flex;flex-direction:column;gap:20px;">
+      <h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Extra-Tipp: Der Rollenwechsel</h3>
+      <div style="display:flex;flex-direction:column;gap:14px;padding:22px;border-radius:14px;border:2px solid #F3F3F3;background:#FFFFFF;gap:18px;background:{{ switchBg }};border-color:{{ switchBorder }};transition:background 0.35s,border-color 0.35s;">
+        <p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Als Moderator:in musst du nicht neutral wie die Schweiz sein. Aber du musst deinen Wechsel deutlich sagen. Übe die zwei Sätze laut:</p>
+        <p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-style:italic;font-size:22px;line-height:1.4;color:#1C2236;font-style:normal;">«Ich wechsle jetzt in die Rolle als <span style="">{{ fachrolleLabel }}</span> und kann sagen, dass …»</p>
+        <p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-style:italic;font-size:22px;line-height:1.4;color:#1C2236;font-style:normal;">«Und jetzt wechsle ich zurück in die Moderation.»</p>
+        
+        <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+          
+          
+        </div>
+      </div></section></sc-if>
+
+    
+
+    <sc-if value="{{ copied }}" hint-placeholder-val="{{ false }}"><section data-reveal="1" style="display:flex;flex-direction:column;gap:24px;padding:40px 36px;border-radius:14px;background:#FFF6DC;border:2px solid #FECC32;">
+  
+  <p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Welche Rolle hattest du selbst noch nie? Und wann probierst du sie aus?</p>
+  <textarea value="{{ note }}" onChange="{{ setNote }}" rows="3" placeholder="Dein Satz" aria-label="Dein Satz" style="width:100%;padding:14px 16px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.5;color:#1C2236;outline:none;resize:vertical;font-family:inherit;" style-focus="border-color:#50BDC6"></textarea>
+  <p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-style:italic;font-size:22px;line-height:1.4;color:#1C2236;">«Je besser der Fokus, desto besser das Ergebnis.»</p></section></sc-if>
+    <div style="display:flex;justify-content:flex-end;"><button type="button" onClick="{{ clear }}" style="background:none;border:none;padding:8px 0;min-height:44px;font-size:15px;color:#4F5466;cursor:pointer;text-decoration:underline;font-family:inherit;">Zurücksetzen</button></div>
+  </main>
+
+  <sc-if value="{{ toastVisible }}" hint-placeholder-val="{{ false }}">
+    <div role="status" data-om-ignore="true" style="position:fixed;left:50%;bottom:32px;transform:translateX(-50%);z-index:50;padding:14px 22px;border-radius:99px;background:#1C2236;color:#FFFFFF;font-size:16px;font-weight:600;box-shadow:0 12px 32px rgba(28,34,54,0.25);animation:toastIn 0.35s cubic-bezier(.2,.8,.2,1);max-width:calc(100vw - 32px);text-align:center;line-height:1.35;">{{ toastText }}</div>
+  </sc-if>
+  <canvas ref="{{ canvasRef }}" aria-hidden="true" data-om-ignore="true" inert="" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40;"></canvas>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;showSwitch&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Verhalten&quot;},&quot;smallHint&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Verhalten&quot;},&quot;confettiIntensity&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:1,&quot;min&quot;:0.3,&quot;max&quot;:2.5,&quot;step&quot;:0.1,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Verhalten&quot;}}">
+const KEY = 'hof-hack6'; const PERSIST = ['title', 'count', 'length', 'names', 'fachrolle', 'said', 'copied', 'note'];
+const ROLES = [
+  { id: 'org', title: 'Organisator:in', text: 'Die Produzentin. Lädt ein, koordiniert die Agenda, sorgt für Materialien und Verantwortliche. Von weit vor dem Meeting bis zu dessen Ende.' },
+  { id: 'mod', title: 'Moderator:in', text: 'Mässigen, leiten, lenken. Führt die Regie, hält die Agenda ein, bringt alle zu Wort und wieder zur Ruhe. Darf sogar der Chefin oder dem Chef das Wort verbieten.' },
+  { id: 'comod', title: 'Co-Moderator:in', text: 'Für grosse Meetings oder komplexe Themen. Übernimmt Themen, gibt frischen Input oder nimmt bewusst die Gegenperspektive ein.' },
+  { id: 'fokus', title: 'Fokus-Keeper:in', text: 'Hält Meeting und Agenda auf Kurs und duldet keine Abweichung. Achtet darauf, dass niemand übergangen wird. Richtig nervig wichtig.' },
+  { id: 'zeit', title: 'Zeitwächter:in', text: 'Sorgt dafür, dass Diskussionen im Zeitrahmen bleiben und für alle Punkte Zeit bleibt. Je länger die Agenda, desto wichtiger.' },
+  { id: 'proto', title: 'Protokollant:in', text: 'Schreibt das Drehbuch, während es gespielt wird: Entscheidungen, Aufgaben, wer bis wann. Siehe Hack 11.' },
+  { id: 'park', title: 'Parkplatzwächter:in', text: 'Hütet den Parkplatz für alles, was nicht zur Agenda gehört. Online auch den Chat. Siehe Hack 10.' },
+  { id: 'teil', title: 'Teilnehmer:in', text: 'Alle anderen. Und die spielen keine Nebenrolle: Fragen stellen, Informationen teilen, mitentscheiden.', noInput: true },
+];
+class Component extends DCLogic {
+  state = { title: '', count: '', length: null, names: {}, fachrolle: '', said: false, copied: false, note: '', open: null };
+
+  canvasRef = React.createRef();
+  componentDidMount() { import('./hack-shared.js').then((HM) => { this.HM = HM; HM.boot(this, KEY, PERSIST); document.documentElement.lang = 'de-CH'; HM.drawMarks && HM.drawMarks(); this.onBoot && this.onBoot(); }); }
+  componentDidUpdate() { this.reveal && this.reveal(); }
+  componentWillUnmount() { clearInterval(this._iv); clearTimeout(this._tt); }
+  save(p, cb) { this.setState(p, cb); }
+  toast() {} burstEl() {} rain() {} copy() {}
+  tg(on) { return { on: !!on, bg: on ? '#50BDC6' : '#CEDFF8', knob: on ? 'translateX(22px)' : 'translateX(0)' }; }
+  chips(options, selected, pick, tone) {
+    const on = tone === 'yel' ? { bg: '#FECC32', border: '#FECC32' } : tone === 'ora' ? { bg: '#F3978E', border: '#EF774E' } : { bg: '#A6E2E4', border: '#50BDC6' };
+    return options.map((o) => { const obj = typeof o === 'object' ? o : { value: o, label: o }; const sel = Array.isArray(selected) ? selected.includes(obj.value) : selected === obj.value;
+      return { title: '', ...obj, sel, bg: sel ? on.bg : '#FFFFFF', border: sel ? on.border : '#CEDFF8', pick: () => pick(obj.value) }; });
+  }
+  acc(list, openId, doneMap, toggleOpen) {
+    return list.map((it, i) => { const d = !!(doneMap && doneMap[it.id]), isOpen = openId === it.id; return { ...it, num: it.num || ('0' + (i + 1)), done: d, isOpen,
+      bg: d ? '#A6E2E4' : '#FFFFFF', border: d ? '#50BDC6' : isOpen ? '#CEDFF8' : '#F3F3F3', shadow: isOpen ? '0 16px 40px rgba(28,34,54,0.10)' : 'none',
+      checkBg: d ? '#50BDC6' : 'transparent', checkBorder: d ? '#50BDC6' : '#CEDFF8', mark: d ? '✓' : '',
+      chevron: isOpen ? 'rotate(225deg) translate(-2px,-2px)' : 'rotate(45deg) translate(-2px,-2px)', rows: isOpen ? '1fr' : '0fr',
+      open: () => toggleOpen(isOpen ? null : it.id) }; });
+  }
+  common() { return { toastVisible: !!this.state.toast, toastText: this.state.toast || '', canvasRef: this.canvasRef, note: this.state.note || '', setNote: (e) => this.save({ note: e.target.value }) }; }
+  ev(key, transform) { return (e) => { const v = transform ? transform(e.target.value) : e.target.value; this.save({ [key]: v }); }; }
+  move(list, from, to) { const a = list.slice(); const [it] = a.splice(from, 1); a.splice(to, 0, it); return a; }
+  dragProps(listKey, idx) { return {
+    dragStart: (e) => { this._drag = idx; try { e.dataTransfer.effectAllowed = 'move'; e.dataTransfer.setData('text/plain', String(idx)); } catch (x) {} },
+    dragOver: (e) => { e.preventDefault(); },
+    drop: (e) => { e.preventDefault(); const from = this._drag; if (from == null || from === idx) return; this.save({ [listKey]: this.move(this.state[listKey], from, idx) }); this._drag = null; },
+    up: () => { if (idx > 0) this.save({ [listKey]: this.move(this.state[listKey], idx, idx - 1) }); },
+    down: () => { const l = this.state[listKey]; if (idx < l.length - 1) this.save({ [listKey]: this.move(this.state[listKey], idx, idx + 1) }); },
+  }; }
+
+  filled() { return ROLES.filter((r) => !r.noInput && (this.state.names[r.id] || '').trim()); }
+  blurName(id) {
+    const v = (this.state.names[id] || '').trim(); if (!v) return;
+    if (this._toasted !== id) { this._toasted = id; if (this.filled().length === 7) { this.toast('Cast steht. Und Action!'); this.rain(); } else this.toast('Besetzt.'); }
+  }
+  listText() {
+    const s = this.state, L = ['Besetzung für: ' + (s.title.trim() || 'unser nächstes Meeting')];
+    ROLES.forEach((r) => { if (r.noInput) return; const n = (s.names[r.id] || '').trim(); if (n) L.push(r.title + ': ' + n); });
+    L.push('Teilnehmende: alle anderen, aktiv.', 'Rollen wechseln von Meeting zu Meeting. Es gibt über zehn Batmans.');
+    return L.join('\n');
+  }
+  renderVals0() {
+    const s = this.state, n = parseInt(s.count, 10);
+    const tally = {}; ROLES.forEach((r) => { const v = (s.names[r.id] || '').trim().toLowerCase(); if (v) tally[v] = (tally[v] || 0) + 1; });
+    return { ...this.common(), title: s.title, setTitle: this.ev('title'), count: s.count, setCount: this.ev('count'),
+      lengthChips: this.chips(['kurz', 'mittel', 'lang'], s.length, (v) => this.save({ length: s.length === v ? null : v }), 'yel'),
+      filledCount: this.filled().length, smallHint: (this.props.smallHint ?? true) && n > 0 && n <= 4,
+      roles: ROLES.map((r) => { const name = s.names[r.id] || '', k = name.trim().toLowerCase(), c = k ? tally[k] : 0, filled = !!k;
+        return { ...r, name, hasInput: !r.noInput, noInput: !!r.noInput, bg: filled ? '#A6E2E4' : '#FFFFFF', border: filled ? '#50BDC6' : '#F3F3F3',
+          pflicht: r.id === 'zeit' && s.length === 'lang', multi: c > 1, multiLabel: 'trägt ' + c + ' Rollen', multiBg: c >= 3 ? '#F3978E' : '#FFF6DC', multiTip: c >= 3 ? 'Viel für eine Person. Geht das wirklich?' : '',
+          set: (e) => this.save({ names: { ...s.names, [r.id]: e.target.value } }), blur: () => this.blurName(r.id) }; }),
+      showSwitch: this.props.showSwitch ?? true, fachrolle: s.fachrolle, setFachrolle: this.ev('fachrolle'), fachrolleLabel: s.fachrolle.trim() || '[Deine Fachrolle]',
+      switchBg: s.said ? '#A6E2E4' : '#FFFFFF', switchBorder: s.said ? '#50BDC6' : '#F3F3F3', said: () => { this.save({ said: true }); this.toast('Sauberer Wechsel.'); this.burstEl('[data-said]', 60); },
+      listText: this.listText(), copyList: () => this.copy(this.listText(), 'Ab ins Team.').then((ok) => { if (ok) { this.burstEl('[data-copy]'); this.save({ copied: true }); } }), copied: s.copied,
+      clear: () => this.save({ title: '', count: '', length: null, names: {}, said: false, copied: false, note: '' }) };
+  }
+  renderVals() { const v = this.renderVals0(); for (const k of ["lengthChips","roles"]) { (v[k] || []).forEach((it, i) => { v[k + '_' + i] = { _ok: true, ...it }; }); } return v; }
+}
+</script>
+</body>
+</html>

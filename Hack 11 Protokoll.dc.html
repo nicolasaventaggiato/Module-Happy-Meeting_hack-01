@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Hack 11 · Protokoll · v3</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;padding:0;background:#FFFFFF;color:#1C2236;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#1C2236;text-decoration:underline;text-decoration-color:#FECC32;text-decoration-thickness:2px}
+a:hover{color:#EF774E}
+textarea,button,input{font-family:inherit}
+button:disabled{opacity:0.45;cursor:not-allowed}
+input::placeholder,textarea::placeholder{color:#4F5466}
+@keyframes blobA{0%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:58% 42% 61% 39%/45% 55% 45% 55%}25%{transform:translate(-220px,120px) rotate(25deg) scale(1.25,0.85);border-radius:30% 70% 40% 60%/65% 30% 70% 35%}50%{transform:translate(-380px,320px) rotate(50deg) scale(0.9,1.2);border-radius:70% 30% 65% 35%/35% 70% 30% 65%}75%{transform:translate(-160px,420px) rotate(20deg) scale(1.15);border-radius:45% 55% 30% 70%/60% 40% 60% 40%}100%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:58% 42% 61% 39%/45% 55% 45% 55%}}
+@keyframes blobB{0%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:45% 55% 52% 48%/55% 45% 55% 45%}25%{transform:translate(260px,-180px) rotate(-30deg) scale(0.85,1.3);border-radius:70% 30% 35% 65%/40% 70% 30% 60%}50%{transform:translate(480px,-80px) rotate(-55deg) scale(1.3,0.9);border-radius:35% 65% 70% 30%/65% 35% 65% 35%}75%{transform:translate(220px,180px) rotate(-15deg) scale(1.1);border-radius:60% 40% 30% 70%/30% 60% 40% 70%}100%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:45% 55% 52% 48%/55% 45% 55% 45%}}
+@keyframes blobC{0%{transform:translate(0,0) scale(1) rotate(0deg);border-radius:50% 50% 40% 60%/55% 40% 60% 45%}25%{transform:translate(-200px,-260px) scale(1.3,0.8) rotate(35deg);border-radius:30% 70% 60% 40%/70% 30% 70% 30%}50%{transform:translate(-420px,-380px) scale(0.85,1.25) rotate(70deg);border-radius:65% 35% 30% 70%/40% 65% 35% 60%}75%{transform:translate(-240px,-120px) scale(1.2) rotate(30deg);border-radius:40% 60% 70% 30%/60% 40% 60% 40%}100%{transform:translate(0,0) scale(1) rotate(0deg);border-radius:50% 50% 40% 60%/55% 40% 60% 45%}}
+@keyframes toastIn{from{opacity:0;transform:translate(-50%,16px)}to{opacity:1;transform:translate(-50%,0)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-3deg) scale(1.02)}75%{transform:rotate(3deg) scale(1.02)}}
+
+@media (prefers-reduced-motion: reduce){[data-blob]{animation:none !important}[data-reveal],[data-word],[data-mark]{transition:none !important}[data-anim]{animation:none !important}}
+@keyframes floatIn{from{opacity:0;transform:translateY(-10px) scale(0.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+</style>
+</helmet>
+
+<div style="position:relative;min-height:100vh;overflow:hidden;">
+  <div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none;z-index:0;">
+    <div data-blob="1" style="position:absolute;top:-120px;right:-140px;width:380px;height:350px;background:#F3978E;opacity:0.3;animation:blobA 38s ease-in-out infinite;"></div>
+    <div data-blob="2" style="position:absolute;top:36%;left:-180px;width:400px;height:370px;background:#EF774E;opacity:0.18;animation:blobB 46s ease-in-out infinite;"></div>
+    <div data-blob="3" style="position:absolute;bottom:-100px;right:-140px;width:340px;height:320px;background:#F3978E;opacity:0.25;animation:blobC 42s ease-in-out infinite;"></div>
+  </div>
+
+  <main data-screen-label="Hack 11" style="position:relative;z-index:1;max-width:760px;margin:0 auto;padding:28px 24px 120px;display:flex;flex-direction:column;gap:80px;">
+
+    
+    <header style="display:flex;flex-direction:column;gap:24px;">
+      <div data-reveal="1" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:24px;">
+        <a href="./Uebersicht.dc.html" aria-label="House of Future Skills, zur Übersicht" style="display:inline-flex;align-items:center;min-height:44px;text-decoration:none;"><img src="./assets/logo-hofs.svg" alt="House of Future Skills" style="height:40px;width:auto;display:block;"></a>
+        <span style="font-size:15px;font-weight:600;color:#4F5466;">Happy Meeting · Hack 11 von 13</span>
+      </div>
+      <h2 data-reveal="1" data-headline="1" style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(32px,7vw,40px);line-height:1.15;letter-spacing:-0.01em;text-wrap:pretty;">Stell dir vor, es war Meeting und niemand <span data-mark="1" style="background-image:linear-gradient(#FECC32,#FECC32);background-repeat:no-repeat;background-position:0 92%;background-size:100% 52%;border-radius:0.35em 0.15em 0.45em 0.2em / 0.3em 0.5em 0.25em 0.45em;padding:0 0.14em;margin:0 -0.06em;-webkit-box-decoration-break:clone;box-decoration-break:clone;">erinnert sich,</span> was drin vorkam.</h2>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.5;color:#1C2236;max-width:560px;text-wrap:pretty;">Ein Protokoll verhindert genau das. Und mit dieser Vorlage ist es ganz einfach.</p>
+    </header>
+
+    <section style="display:grid;grid-template-columns:minmax(0,1fr);gap:20px;">
+      <h3 data-reveal="1" style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Der Hack in Kürze</h3>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.6;text-wrap:pretty;max-width:620px;">Ein Protokoll macht Ergebnisse und Entscheidungen für alle abrufbar. Besonders für die, die nicht dabei waren. Und es hilft, offene Themen im nächsten Meeting schneller wieder aufzunehmen.</p>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.6;text-wrap:pretty;max-width:620px;">Ein gutes Protokoll beantwortet drei Fragen: Was wurde entschieden? Wer macht was bis wann? Und wo finden es alle? <strong style="font-weight:600;">Mehr braucht es nicht.</strong></p>
+    </section>
+
+    <section style="display:flex;flex-direction:column;gap:20px;">
+      <h3 data-reveal="1" style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Was ein Protokoll leistet</h3>
+      <div data-reveal="1"><button type="button" role="switch" aria-checked="{{ sw.on }}" onClick="{{ sw.toggle }}" style="display:flex;align-items:center;gap:12px;min-height:48px;padding:0;border:none;background:none;color:#1C2236;cursor:pointer;font-size:17px;font-weight:600;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:4px"><span style="display:flex;align-items:center;width:56px;height:32px;padding:4px;border-radius:99px;background:{{ sw.bg }};transition:background 0.25s;flex:none;"><span style="width:24px;height:24px;border-radius:50%;background:#FFFFFF;transform:{{ sw.knob }};transition:transform 0.25s cubic-bezier(.2,.8,.2,1);"></span></span><span>Mit Protokoll</span></button></div>
+      <div data-reveal="1" style="display:flex;flex-direction:column;border-radius:14px;background:{{ sw.panel }};padding:6px 22px;transition:background 0.35s;">
+        <div style="display:flex;flex-direction:column;gap:4px;padding:16px 0;"><span style="font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:22px;line-height:1.25;text-wrap:pretty;">«Was haben wir entschieden?»</span><sc-if value="{{ sw.off }}" hint-placeholder-val="{{ true }}"><span style="font-size:16px;line-height:1.5;color:#4F5466;">Drei Leute, drei Erinnerungen.</span></sc-if><sc-if value="{{ sw.on }}" hint-placeholder-val="{{ false }}"><span style="font-size:16px;line-height:1.5;font-weight:600;color:#1C2236;">✓ Steht drin. Schwarz auf weiss.</span></sc-if></div>
+        <div style="display:flex;flex-direction:column;gap:4px;padding:16px 0;border-top:2px solid #FFFFFF;"><span style="font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:22px;line-height:1.25;text-wrap:pretty;">«Wer macht was jetzt?»</span><sc-if value="{{ sw.off }}" hint-placeholder-val="{{ true }}"><span style="font-size:16px;line-height:1.5;color:#4F5466;">Alle dachten, jemand anderes.</span></sc-if><sc-if value="{{ sw.on }}" hint-placeholder-val="{{ false }}"><span style="font-size:16px;line-height:1.5;font-weight:600;color:#1C2236;">✓ Name und Datum stehen daneben.</span></sc-if></div>
+        <div style="display:flex;flex-direction:column;gap:4px;padding:16px 0;border-top:2px solid #FFFFFF;"><span style="font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:22px;line-height:1.25;text-wrap:pretty;">«Ich war nicht dabei.»</span><sc-if value="{{ sw.off }}" hint-placeholder-val="{{ true }}"><span style="font-size:16px;line-height:1.5;color:#4F5466;">Pech gehabt.</span></sc-if><sc-if value="{{ sw.on }}" hint-placeholder-val="{{ false }}"><span style="font-size:16px;line-height:1.5;font-weight:600;color:#1C2236;">✓ Zwei Minuten lesen, dann bist du wieder auf dem neuesten Stand.</span></sc-if></div>
+        <div style="display:flex;flex-direction:column;gap:4px;padding:16px 0;border-top:2px solid #FFFFFF;"><span style="font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:22px;line-height:1.25;text-wrap:pretty;">«Wo waren wir stehen geblieben?»</span><sc-if value="{{ sw.off }}" hint-placeholder-val="{{ true }}"><span style="font-size:16px;line-height:1.5;color:#4F5466;">Wir fangen noch mal von vorne an.</span></sc-if><sc-if value="{{ sw.on }}" hint-placeholder-val="{{ false }}"><span style="font-size:16px;line-height:1.5;font-weight:600;color:#1C2236;">✓ Das nächste Meeting startet genau dort.</span></sc-if></div>
+      </div>
+    </section>
+    
+
+
+    <section style="display:flex;flex-direction:column;gap:36px;">
+      <h3 data-reveal="1" style="margin:0;font-size:25px;font-weight:600;line-height:1.2;">Das Protokoll</h3>
+      <p data-reveal="1" style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Schreibe live und für alle sichtbar mit. So stimmt, was drinsteht, und niemand muss nachträglich korrigieren.</p>
+
+      <div data-reveal="1" style="display:flex;flex-direction:column;gap:14px;"><div style="display:flex;align-items:center;gap:12px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:#FECC32;color:#1C2236;font-weight:600;font-size:15px;flex:none;">1</span><h4 style="margin:0;font-size:18px;font-weight:600;line-height:1.25;">Das Meeting</h4></div>
+        <label style="display:flex;flex-direction:column;gap:8px;"><span style="font-size:15px;font-weight:600;color:#4F5466;">Thema</span><input type="text" value="{{ topic }}" onChange="{{ setTopic }}" placeholder="Worum ging es?" style="padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;min-width:0;" style-focus="border-color:#50BDC6"></label>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;">
+          <label style="display:flex;flex-direction:column;gap:8px;flex:1 1 160px;"><span style="font-size:15px;font-weight:600;color:#4F5466;">Datum</span><input type="date" value="{{ date }}" onChange="{{ setDate }}" style="padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;min-width:0;" style-focus="border-color:#50BDC6"></label>
+          <label style="display:flex;flex-direction:column;gap:8px;flex:3 1 240px;"><span style="font-size:15px;font-weight:600;color:#4F5466;">Wer war dabei?</span><input type="text" value="{{ people }}" onChange="{{ setPeople }}" placeholder="Namen, mit Komma getrennt" style="padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;min-width:0;" style-focus="border-color:#50BDC6"></label>
+        </div>
+      </div>
+
+      <div data-reveal="1" style="display:flex;flex-direction:column;gap:14px;"><div style="display:flex;align-items:center;gap:12px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:#FECC32;color:#1C2236;font-weight:600;font-size:15px;flex:none;">2</span><h4 style="margin:0;font-size:18px;font-weight:600;line-height:1.25;">Was wurde entschieden?</h4></div>
+        <p style="margin:0;font-size:16px;line-height:1.55;color:#1C2236;max-width:620px;text-wrap:pretty;">Eine Zeile pro Entscheidung. Das Protokoll hält Ergebnisse fest, nicht den Verlauf.</p>
+        <div style="display:flex;flex-direction:column;gap:8px;"><sc-for list="{{ agendaRows }}" as="a" hint-placeholder-count="0"><div style="display:flex;gap:8px;align-items:center;"><input type="text" value="{{ a.decided }}" onChange="{{ a.setDecided }}" placeholder="Zum Beispiel: Wir starten am 1. März." aria-label="Entscheidung" style="flex:1;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;min-width:0;" style-focus="border-color:#50BDC6"><button type="button" onClick="{{ a.remove }}" aria-label="Löschen" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;border-radius:50%;border:none;background:#F3F3F3;color:#1C2236;font-size:20px;line-height:1;cursor:pointer;font-family:inherit;">×</button></div></sc-for></div>
+        <div><button type="button" onClick="{{ addAgenda }}" style="display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;min-height:48px;border-radius:99px;border:2px solid #CEDFF8;background:transparent;color:#1C2236;font-size:16px;font-weight:600;cursor:pointer;font-family:inherit;">+ Entscheidung</button></div>
+      </div>
+
+      <div data-reveal="1" style="display:flex;flex-direction:column;gap:14px;"><div style="display:flex;align-items:center;gap:12px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:#FECC32;color:#1C2236;font-weight:600;font-size:15px;flex:none;">3</span><h4 style="margin:0;font-size:18px;font-weight:600;line-height:1.25;">Wer macht was bis wann?</h4></div>
+        <p style="margin:0;font-size:16px;line-height:1.55;color:#1C2236;max-width:620px;text-wrap:pretty;">Jedes To-do braucht einen Namen und ein Datum. Ohne Timing macht es am Ende wieder niemand.</p>
+        <div style="display:flex;flex-direction:column;gap:12px;"><sc-for list="{{ todoRows }}" as="t" hint-placeholder-count="0"><div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+          <input type="text" value="{{ t.who }}" onChange="{{ t.setWho }}" placeholder="Wer" aria-label="Wer" style="flex:1 1 110px;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;min-width:0;" style-focus="border-color:#50BDC6">
+          <input type="text" value="{{ t.what }}" onChange="{{ t.setWhat }}" placeholder="Was" aria-label="Was" style="flex:3 1 180px;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;min-width:0;" style-focus="border-color:#50BDC6">
+          <div style="position:relative;display:flex;flex:1 1 150px;min-width:0;"><input type="date" value="{{ t.when }}" onChange="{{ t.setWhen }}" aria-label="Wann" onFocus="{{ t.whenFocus }}" onBlur="{{ t.whenBlur }}" onClick="{{ t.whenClick }}" style="flex:1;width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;min-width:0;" style-focus="border-color:#50BDC6"><sc-if value="{{ t.noWhen }}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="position:absolute;left:18px;right:52px;top:50%;transform:translateY(-50%);background:#FFFFFF;color:#757575;font-size:16px;line-height:1.6;pointer-events:none;">Wann</span></sc-if></div>
+          <button type="button" onClick="{{ t.remove }}" aria-label="Löschen" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;border-radius:50%;border:none;background:#F3F3F3;color:#1C2236;font-size:20px;line-height:1;cursor:pointer;font-family:inherit;">×</button>
+        </div></sc-for></div>
+        <div><button type="button" onClick="{{ addTodo }}" style="display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;min-height:48px;border-radius:99px;border:2px solid #CEDFF8;background:transparent;color:#1C2236;font-size:16px;font-weight:600;cursor:pointer;font-family:inherit;">+ To-do</button></div>
+      </div>
+
+      <div data-reveal="1" style="display:flex;flex-direction:column;gap:14px;"><div style="display:flex;align-items:center;gap:12px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:#FECC32;color:#1C2236;font-weight:600;font-size:15px;flex:none;">4</span><h4 style="margin:0;font-size:18px;font-weight:600;line-height:1.25;">Was ist offen geblieben?</h4></div>
+        <p style="margin:0;font-size:16px;line-height:1.55;color:#1C2236;max-width:620px;text-wrap:pretty;">Eine Zeile pro offenem Punkt. So nehmt ihr ihn im nächsten Meeting schneller wieder auf.</p>
+        <div style="display:flex;flex-direction:column;gap:8px;"><sc-for list="{{ openRows }}" as="a" hint-placeholder-count="0"><div style="display:flex;gap:8px;align-items:center;"><input type="text" value="{{ a.text }}" onChange="{{ a.set }}" placeholder="Zum Beispiel: Budget für Phase 2" aria-label="Offener Punkt" style="flex:1;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;min-width:0;" style-focus="border-color:#50BDC6"><button type="button" onClick="{{ a.remove }}" aria-label="Löschen" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;border-radius:50%;border:none;background:#F3F3F3;color:#1C2236;font-size:20px;line-height:1;cursor:pointer;font-family:inherit;">×</button></div></sc-for></div>
+        <div><button type="button" onClick="{{ addOpen }}" style="display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;min-height:48px;border-radius:99px;border:2px solid #CEDFF8;background:transparent;color:#1C2236;font-size:16px;font-weight:600;cursor:pointer;font-family:inherit;">+ Offener Punkt</button></div>
+      </div>
+
+      <div data-reveal="1" style="display:flex;flex-direction:column;gap:10px;">
+        <label style="display:flex;flex-direction:column;gap:8px;"><span style="font-size:15px;font-weight:600;color:#4F5466;">Wo liegt das Protokoll?</span><input type="text" value="{{ place }}" onChange="{{ setPlace }}" placeholder="Zum Beispiel: Teams › Projekt › Protokolle" style="padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;min-width:0;" style-focus="border-color:#50BDC6"></label>
+        <p style="margin:0;font-size:16px;line-height:1.55;color:#1C2236;max-width:620px;text-wrap:pretty;">Schicke es an alle. Auch an die, die nicht dabei waren.&nbsp;</p>
+      </div>
+    </section>
+
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:16px;padding:36px;border-radius:14px;background:#1C2236;color:#FFFFFF;"><h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;color:#CEDFF8;">Fertiges Protokoll</h3>
+      <pre style="margin:0;white-space:pre-wrap;font-family:inherit;font-size:16px;line-height:1.65;color:#FFFFFF;">{{ protocolText }}</pre>
+      <div><button type="button" onClick="{{ copyOne }}" data-copy="1" style="display:inline-flex;align-items:center;justify-content:center;padding:14px 26px;min-height:48px;border-radius:99px;border:none;background:#FECC32;color:#1C2236;font-size:16px;font-weight:600;cursor:pointer;font-family:inherit;transition:transform 0.2s;" style-hover="transform:translateY(-2px)">Protokoll kopieren</button></div></section>
+
+    <sc-if value="{{ copied }}" hint-placeholder-val="{{ false }}"><section data-reveal="1" style="display:flex;flex-direction:column;gap:12px;padding:22px 24px;border-radius:14px;background:#FFF6DC;border:2px solid #FECC32;">
+      <h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Reflexion</h3>
+      <p style="margin:0;font-size:17px;line-height:1.5;color:#1C2236;max-width:620px;text-wrap:pretty;">Wer hätte dieses Protokoll gebraucht, war aber nicht im Meeting?</p>
+      
+    </section></sc-if>
+    <sc-if value="{{ showAiNote }}" hint-placeholder-val="{{ true }}"><section data-reveal="1" style="display:flex;flex-direction:column;gap:16px;padding:36px;border-radius:14px;background:#FFFFFF;border:2px solid #1C2236;">
+      <h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Eine Sache noch</h3>
+      <p style="margin:0;font-size:20px;line-height:1.5;color:#1C2236;text-wrap:pretty;max-width:560px;">Profis lassen heute eine KI protokollieren (sofern es die Regeln erlauben). Auch die Autoren haben im Buch <a href="https://www.happymeeting.com">«Happy Meeting»</a> das ganze Kapitel 11 so geschrieben.</p>
+    </section></sc-if>
+    <div style="display:flex;justify-content:flex-end;"><button type="button" onClick="{{ clear }}" style="background:none;border:none;padding:8px 0;min-height:44px;font-size:15px;color:#4F5466;cursor:pointer;text-decoration:underline;font-family:inherit;">Zurücksetzen</button></div>
+  </main>
+
+  <sc-if value="{{ toastVisible }}" hint-placeholder-val="{{ false }}">
+    <div role="status" data-om-ignore="true" style="position:fixed;left:50%;bottom:32px;transform:translateX(-50%);z-index:50;padding:14px 22px;border-radius:99px;background:#1C2236;color:#FFFFFF;font-size:16px;font-weight:600;box-shadow:0 12px 32px rgba(28,34,54,0.25);animation:toastIn 0.35s cubic-bezier(.2,.8,.2,1);max-width:calc(100vw - 32px);text-align:center;line-height:1.35;">{{ toastText }}</div>
+  </sc-if>
+  <canvas ref="{{ canvasRef }}" aria-hidden="true" data-om-ignore="true" inert="" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40;"></canvas>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;defaultFormat&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;Text&quot;,&quot;options&quot;:[&quot;Text&quot;,&quot;Markdown&quot;],&quot;tsType&quot;:&quot;'Text' | 'Markdown'&quot;,&quot;section&quot;:&quot;Verhalten&quot;},&quot;showAiNote&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Verhalten&quot;},&quot;confettiIntensity&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:1,&quot;min&quot;:0.3,&quot;max&quot;:2.5,&quot;step&quot;:0.1,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Verhalten&quot;}}">
+const KEY = 'hof-hack11-v3'; const PERSIST = ['date', 'time', 'people', 'writer', 'topic', 'goal', 'agenda', 'todos', 'confirmed', 'place', 'to', 'absent', 'copied', 'timingToasted', 'note', 'open'];
+const uid = () => Math.random().toString(36).slice(2, 9);
+class Component extends DCLogic {
+  state = { open: [], date: '', time: '', people: '', writer: '', topic: '', goal: '', agenda: [], todos: [], confirmed: {}, place: '', to: '', absent: false, copied: false, timingToasted: false };
+
+  canvasRef = React.createRef();
+  componentDidMount() { import('./hack-shared.js').then((HM) => { this.HM = HM; HM.boot(this, KEY, PERSIST); document.documentElement.lang = 'de-CH'; HM.drawMarks && HM.drawMarks(); this.onBoot && this.onBoot(); }); }
+  componentDidUpdate() { this.reveal && this.reveal(); }
+  componentWillUnmount() { clearInterval(this._iv); clearTimeout(this._tt); }
+  save(p, cb) { this.setState(p, cb); }
+  toast() {} burstEl() {} rain() {} copy() {}
+  tg(on) { return { on: !!on, bg: on ? '#50BDC6' : '#CEDFF8', knob: on ? 'translateX(22px)' : 'translateX(0)' }; }
+  chips(options, selected, pick, tone) {
+    const on = tone === 'yel' ? { bg: '#FECC32', border: '#FECC32' } : tone === 'ora' ? { bg: '#F3978E', border: '#EF774E' } : { bg: '#A6E2E4', border: '#50BDC6' };
+    return options.map((o) => { const obj = typeof o === 'object' ? o : { value: o, label: o }; const sel = Array.isArray(selected) ? selected.includes(obj.value) : selected === obj.value;
+      return { title: '', ...obj, sel, bg: sel ? on.bg : '#FFFFFF', border: sel ? on.border : '#CEDFF8', pick: () => pick(obj.value) }; });
+  }
+  acc(list, openId, doneMap, toggleOpen) {
+    return list.map((it, i) => { const d = !!(doneMap && doneMap[it.id]), isOpen = openId === it.id; return { ...it, num: it.num || ('0' + (i + 1)), done: d, isOpen,
+      bg: d ? '#A6E2E4' : '#FFFFFF', border: d ? '#50BDC6' : isOpen ? '#CEDFF8' : '#F3F3F3', shadow: isOpen ? '0 16px 40px rgba(28,34,54,0.10)' : 'none',
+      checkBg: d ? '#50BDC6' : 'transparent', checkBorder: d ? '#50BDC6' : '#CEDFF8', mark: d ? '✓' : '',
+      chevron: isOpen ? 'rotate(225deg) translate(-2px,-2px)' : 'rotate(45deg) translate(-2px,-2px)', rows: isOpen ? '1fr' : '0fr',
+      open: () => toggleOpen(isOpen ? null : it.id) }; });
+  }
+  common() { return { toastVisible: !!this.state.toast, toastText: this.state.toast || '', canvasRef: this.canvasRef, note: this.state.note || '', setNote: (e) => this.save({ note: e.target.value }) }; }
+  ev(key, transform) { return (e) => { const v = transform ? transform(e.target.value) : e.target.value; this.save({ [key]: v }); }; }
+  move(list, from, to) { const a = list.slice(); const [it] = a.splice(from, 1); a.splice(to, 0, it); return a; }
+  dragProps(listKey, idx) { return {
+    dragStart: (e) => { this._drag = idx; try { e.dataTransfer.effectAllowed = 'move'; e.dataTransfer.setData('text/plain', String(idx)); } catch (x) {} },
+    dragOver: (e) => { e.preventDefault(); },
+    drop: (e) => { e.preventDefault(); const from = this._drag; if (from == null || from === idx) return; this.save({ [listKey]: this.move(this.state[listKey], from, idx) }); this._drag = null; },
+    up: () => { if (idx > 0) this.save({ [listKey]: this.move(this.state[listKey], idx, idx - 1) }); },
+    down: () => { const l = this.state[listKey]; if (idx < l.length - 1) this.save({ [listKey]: this.move(this.state[listKey], idx, idx + 1) }); },
+  }; }
+
+  names() { const set = []; this.state.todos.forEach((t) => { const n = t.who.trim(); if (n && !set.includes(n)) set.push(n); }); return set; }
+  text(md) {
+    const s = this.state, H = (t) => md ? '## ' + t : t, B_ = (t) => md ? '**' + t + '**' : t, L = [], fmt = (d) => (this.HM ? this.HM.fmtDate(d) : d);
+    L.push((md ? '# ' : '') + 'Protokoll' + (s.topic.trim() ? ': ' + s.topic.trim() : ''));
+    L.push(B_('Datum:') + ' ' + (s.date ? fmt(s.date) : '[Datum]'));
+    if (s.people.trim()) L.push(B_('Dabei:') + ' ' + s.people.trim());
+    const dec = s.agenda.filter((a) => (a.decided || '').trim());
+    if (dec.length) { L.push('', H('Entschieden')); dec.forEach((a) => L.push('- ' + a.decided.trim())); }
+    const todos = s.todos.filter((t) => t.who.trim() || t.what.trim());
+    if (todos.length) { L.push('', H('To-dos')); todos.forEach((t) => L.push('- ' + B_(t.who.trim() || '[Wer]') + ': ' + (t.what.trim() || '[Was]') + ', bis ' + (t.when ? fmt(t.when) : '[Datum]'))); L.push('', 'Bitte bestätigt kurz, dass ihr eure Aufgabe so verstanden habt.'); }
+    const op = (s.open || []).filter((a) => (a.text || '').trim());
+    if (op.length) { L.push('', H('Offen')); op.forEach((a) => L.push('- ' + a.text.trim())); }
+    if (s.place.trim()) L.push('', B_('Ablage:') + ' ' + s.place.trim());
+    return L.join('\n');
+  }
+  setTodo(id, k, v) {
+    const before = this.state.todos.some((t) => t.when);
+    this.save({ todos: this.state.todos.map((t) => t.id === id ? { ...t, [k]: v } : t) }, () => { if (k === 'when' && v && !before && !this.state.timingToasted) { this.toast('Nachverfolgbar. So geht das.'); this.save({ timingToasted: true }); } });
+  }
+  confirm(n) {
+    const confirmed = { ...this.state.confirmed, [n]: !this.state.confirmed[n] };
+    this.save({ confirmed }, () => { const all = this.names().every((x) => confirmed[x]); if (all && confirmed[n]) { this.toast('Amen!'); this.rain(); } });
+  }
+  doCopy(md) { this.copy(this.text(md), 'Ab auf den Server.').then((ok) => { if (ok) { this.burstEl('[data-copy]'); this.save({ copied: true }); } }); }
+  renderVals() {
+    const s = this.state, names = this.names(), mdDefault = (this.props.defaultFormat ?? 'Text') === 'Markdown';
+    const primary = { bg: '#50BDC6', color: '#1C2236', border: '#50BDC6' }, ghost = { bg: 'transparent', color: '#FFFFFF', border: '#CEDFF8' };
+    const t = mdDefault ? ghost : primary, m = mdDefault ? primary : ghost;
+    const v = { ...this.common(), date: s.date, setDate: this.ev('date'), time: s.time, setTime: this.ev('time'), people: s.people, setPeople: this.ev('people'), writer: s.writer, setWriter: this.ev('writer'), topic: s.topic, setTopic: this.ev('topic'), goal: s.goal, setGoal: this.ev('goal'),
+      agendaRows: s.agenda.map((a, i) => ({ ...a, n: i + 1, ...this.dragProps('agenda', i), setTitle: (e) => this.save({ agenda: s.agenda.map((x) => x.id === a.id ? { ...x, title: e.target.value } : x) }), setTalked: (e) => this.save({ agenda: s.agenda.map((x) => x.id === a.id ? { ...x, talked: e.target.value } : x) }), setDecided: (e) => this.save({ agenda: s.agenda.map((x) => x.id === a.id ? { ...x, decided: e.target.value } : x) }), remove: () => this.save({ agenda: s.agenda.filter((x) => x.id !== a.id) }) })),
+      openRows: (s.open || []).map((a) => ({ ...a, set: (e) => this.save({ open: s.open.map((x) => x.id === a.id ? { ...x, text: e.target.value } : x) }), remove: () => this.save({ open: s.open.filter((x) => x.id !== a.id) }) })), addOpen: () => this.save({ open: [...(s.open || []), { id: uid(), text: '' }] }),
+      addAgenda: () => this.save({ agenda: [...s.agenda, { id: uid(), title: '', talked: '', decided: '' }] }),
+      todoRows: s.todos.map((t) => ({ ...t, noWhen: !t.when && s.whenFocus !== t.id, whenFocus: () => this.setState({ whenFocus: t.id }), whenBlur: () => this.setState({ whenFocus: null }), whenClick: (e) => { try { e.currentTarget.showPicker && e.currentTarget.showPicker(); } catch (x) {} }, border: t.when ? '#F3F3F3' : '#EF774E', tip: t.when ? '' : 'Ohne Timing macht es am Ende wieder niemand.', stBg: t.status === 'erledigt' ? '#A6E2E4' : '#FFFFFF', stBorder: t.status === 'erledigt' ? '#50BDC6' : '#CEDFF8',
+        setWho: (e) => this.setTodo(t.id, 'who', e.target.value), setWhat: (e) => this.setTodo(t.id, 'what', e.target.value), setWhen: (e) => this.setTodo(t.id, 'when', e.target.value), toggleStatus: () => this.setTodo(t.id, 'status', t.status === 'offen' ? 'erledigt' : 'offen'), remove: () => this.save({ todos: s.todos.filter((x) => x.id !== t.id) }) })),
+      addTodo: () => this.save({ todos: [...s.todos, { id: uid(), who: '', what: '', when: '', status: 'offen' }] }),
+      noPeople: names.length === 0, confirmChips: this.chips(names.map((n) => ({ value: n, label: (s.confirmed[n] ? '✓ ' : '') + n + ' bestätigt' })), names.filter((n) => s.confirmed[n]), (n) => this.confirm(n)),
+      place: s.place, setPlace: this.ev('place'), to: s.to, setTo: this.ev('to'), absentT: this.tg(s.absent), toggleAbsent: () => this.save({ absent: !s.absent }),
+      protocolText: this.text(false), copyOne: () => this.doCopy(mdDefault), copyText: () => this.doCopy(false), copyMd: () => this.doCopy(true), textBtnBg: t.bg, textBtnColor: t.color, textBtnBorder: t.border, mdBtnBg: m.bg, mdBtnColor: m.color, mdBtnBorder: m.border,
+      copied: s.copied, showAiNote: this.props.showAiNote ?? true,
+      clear: () => { if (!window.confirm('Protokoll wirklich leeren?')) return; this.save({ open: [], date: '', time: '', people: '', writer: '', topic: '', goal: '', agenda: [], todos: [], confirmed: {}, place: '', to: '', absent: false, copied: false, timingToasted: false, note: '' }); } };
+    v.sw = { on: !!this.state.sw, off: !this.state.sw, bg: this.state.sw ? '#50BDC6' : '#CEDFF8', knob: this.state.sw ? 'translateX(24px)' : 'translateX(0)', panel: this.state.sw ? '#D3F1F2' : '#F3F3F3', toggle: () => this.setState({ sw: !this.state.sw }) };
+    [0, 1, 2, 3].forEach((i) => { const open = this.state.tip === i;
+      v['tip_' + i] = { isOpen: open, z: open ? 5 : 1, lift: open ? 'translateY(-6px)' : 'none', shadow: open ? '0 14px 28px rgba(28,34,54,0.14)' : '0 0 0 rgba(28,34,54,0)', popLeft: open ? (this.state.tipLeft || '0px') : '0px', popWidth: open ? (this.state.tipWidth || '100%') : '100%',
+        enter: (e) => { const wrap = e.currentTarget.closest('[data-why-item]'), grid = e.currentTarget.closest('[data-why-grid]'); let left = '0px', width = '100%';
+          if (wrap && grid) { const a = wrap.getBoundingClientRect(), g = grid.getBoundingClientRect(); left = (g.left - a.left) + 'px'; width = g.width + 'px'; }
+          this._enterAt = Date.now(); this.setState({ tip: i, tipLeft: left, tipWidth: width }); },
+        leave: () => this.setState((st) => (st.tip === i ? { tip: null } : null)),
+        tap: () => { if (Date.now() - (this._enterAt || 0) < 400) return; this.setState({ tip: open ? null : i }); } }; });
+    return v;
+  }
+}
+</script>
+</body>
+</html>

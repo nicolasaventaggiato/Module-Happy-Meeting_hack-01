@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Hack 5 · Gut vorbereitet · House of Future Skills</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;padding:0;background:#FFFFFF;color:#1C2236;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#1C2236;text-decoration:underline;text-decoration-color:#FECC32;text-decoration-thickness:2px}
+a:hover{color:#EF774E}
+textarea,button,input{font-family:inherit}
+button:disabled{opacity:0.45;cursor:not-allowed}
+input::placeholder,textarea::placeholder{color:#4F5466}
+@keyframes blobA{0%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:58% 42% 61% 39%/45% 55% 45% 55%}25%{transform:translate(-220px,120px) rotate(25deg) scale(1.25,0.85);border-radius:30% 70% 40% 60%/65% 30% 70% 35%}50%{transform:translate(-380px,320px) rotate(50deg) scale(0.9,1.2);border-radius:70% 30% 65% 35%/35% 70% 30% 65%}75%{transform:translate(-160px,420px) rotate(20deg) scale(1.15);border-radius:45% 55% 30% 70%/60% 40% 60% 40%}100%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:58% 42% 61% 39%/45% 55% 45% 55%}}
+@keyframes blobB{0%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:45% 55% 52% 48%/55% 45% 55% 45%}25%{transform:translate(260px,-180px) rotate(-30deg) scale(0.85,1.3);border-radius:70% 30% 35% 65%/40% 70% 30% 60%}50%{transform:translate(480px,-80px) rotate(-55deg) scale(1.3,0.9);border-radius:35% 65% 70% 30%/65% 35% 65% 35%}75%{transform:translate(220px,180px) rotate(-15deg) scale(1.1);border-radius:60% 40% 30% 70%/30% 60% 40% 70%}100%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:45% 55% 52% 48%/55% 45% 55% 45%}}
+@keyframes blobC{0%{transform:translate(0,0) scale(1) rotate(0deg);border-radius:50% 50% 40% 60%/55% 40% 60% 45%}25%{transform:translate(-200px,-260px) scale(1.3,0.8) rotate(35deg);border-radius:30% 70% 60% 40%/70% 30% 70% 30%}50%{transform:translate(-420px,-380px) scale(0.85,1.25) rotate(70deg);border-radius:65% 35% 30% 70%/40% 65% 35% 60%}75%{transform:translate(-240px,-120px) scale(1.2) rotate(30deg);border-radius:40% 60% 70% 30%/60% 40% 60% 40%}100%{transform:translate(0,0) scale(1) rotate(0deg);border-radius:50% 50% 40% 60%/55% 40% 60% 45%}}
+@keyframes toastIn{from{opacity:0;transform:translate(-50%,16px)}to{opacity:1;transform:translate(-50%,0)}}
+@keyframes rowIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion: reduce){[data-blob]{animation:none !important}[data-reveal],[data-word],[data-mark]{transition:none !important}[data-anim]{animation:none !important}}
+input[data-ph]::placeholder{color:#878787;font-style:italic;font-size:14px}
+textarea[data-fill]:placeholder-shown:not(:focus){border-style:dashed !important;border-color:#FECC32 !important}
+textarea[data-fill]::placeholder{color:#4F5466;font-style:italic}
+</style>
+</helmet>
+
+<div style="position:relative;min-height:100vh;overflow:hidden;">
+  <div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none;z-index:0;">
+    <div data-blob="1" style="position:absolute;top:-120px;right:-140px;width:380px;height:350px;background:#FECC32;opacity:0.3;animation:blobA 38s ease-in-out infinite;"></div>
+    <div data-blob="2" style="position:absolute;top:36%;left:-180px;width:400px;height:370px;background:#FFF6DC;opacity:0.5;animation:blobB 46s ease-in-out infinite;"></div>
+    <div data-blob="3" style="position:absolute;bottom:-100px;right:-140px;width:340px;height:320px;background:#FECC32;opacity:0.25;animation:blobC 42s ease-in-out infinite;"></div>
+  </div>
+
+  <main data-screen-label="Hack 5" style="position:relative;z-index:1;max-width:760px;margin:0 auto;padding:28px 24px 120px;display:flex;flex-direction:column;gap:80px;">
+    <header style="display:flex;flex-direction:column;gap:24px;">
+      <div data-reveal="1" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:24px;">
+        <a href="./Uebersicht.dc.html" aria-label="House of Future Skills, zur Übersicht" style="display:inline-flex;align-items:center;min-height:44px;text-decoration:none;"><img src="./assets/logo-hofs.svg" alt="House of Future Skills" style="height:40px;width:auto;display:block;"></a>
+        <span style="font-size:15px;font-weight:600;color:#4F5466;">Happy Meeting · Hack 5 von 13</span>
+      </div>
+      <h2 data-reveal="1" data-headline="1" style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(32px,7vw,40px);line-height:1.15;letter-spacing:-0.01em;text-wrap:pretty;">Deine Teilnehmenden wissen nicht, wie sie sich vorbereiten können. <span data-mark="1" style="background-image:linear-gradient(#FECC32,#FECC32);background-repeat:no-repeat;background-position:0 92%;background-size:100% 52%;border-radius:0.35em 0.15em 0.45em 0.2em / 0.3em 0.5em 0.25em 0.45em;padding:0 0.14em;margin:0 -0.06em;-webkit-box-decoration-break:clone;box-decoration-break:clone;">Sage es ihnen.</span></h2>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.5;color:#1C2236;max-width:560px;text-wrap:pretty;">Wer weiss, was erwartet wird, kommt vorbereitet.</p>
+    </header>
+
+    <section style="display:grid;grid-template-columns:minmax(0,1fr);gap:20px;">
+      <h3 data-reveal="1" style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Der Hack in Kürze</h3>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.6;text-wrap:pretty;max-width:620px;">Vorbereitung ist der unsichtbare Teil eines guten Meetings. Niemand lobt dich dafür. Alle merken es, wenn sie fehlt.</p>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.6;text-wrap:pretty;max-width:620px;">Und sie ist nicht nur deine Sache. Hier hältst du fest, <strong style="font-weight: 600;">was die Teilnehmenden mitbringen</strong>, und schickst es ihnen vorab, zusammen mit der Agenda.</p>
+    </section>
+
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:20px;">
+      <h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">1. Du selbst</h3>
+      <p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Nimm das Meeting aus Hack 4. Bevor du andere um Vorbereitung bittest: Bist du selbst bereit?</p>
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <button type="button" data-chk="0" role="checkbox" aria-checked="{{ chk0.on }}" onClick="{{ chk0.toggle }}" style="display:flex;align-items:center;gap:12px;width:100%;padding:10px 16px;min-height:52px;text-align:left;border-radius:14px;border:2px solid {{ chk0.border }};background:{{ chk0.bg }};color:#1C2236;cursor:pointer;font-family:inherit;transition:background 0.3s,border-color 0.3s;"><span style="display:flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;border:2px solid {{ chk0.cbBorder }};background:{{ chk0.cbBg }};color:#FFFFFF;font-size:14px;font-weight:600;line-height:1;transition:all 0.3s;">{{ chk0.mark }}</span><span style="font-size:16px;font-weight:600;line-height:1.35;">Das Ziel ist klar.</span></button>
+        <button type="button" data-chk="4" role="checkbox" aria-checked="{{ chk4.on }}" onClick="{{ chk4.toggle }}" style="display:flex;align-items:center;gap:12px;width:100%;padding:10px 16px;min-height:52px;text-align:left;border-radius:14px;border:2px solid {{ chk4.border }};background:{{ chk4.bg }};color:#1C2236;cursor:pointer;font-family:inherit;transition:background 0.3s,border-color 0.3s;"><span style="display:flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;border:2px solid {{ chk4.cbBorder }};background:{{ chk4.cbBg }};color:#FFFFFF;font-size:14px;font-weight:600;line-height:1;transition:all 0.3s;">{{ chk4.mark }}</span><span style="font-size:16px;font-weight:600;line-height:1.35;">Die Agenda steht.</span></button>
+        <button type="button" data-chk="5" role="checkbox" aria-checked="{{ chk5.on }}" onClick="{{ chk5.toggle }}" style="display:flex;align-items:center;gap:12px;width:100%;padding:10px 16px;min-height:52px;text-align:left;border-radius:14px;border:2px solid {{ chk5.border }};background:{{ chk5.bg }};color:#1C2236;cursor:pointer;font-family:inherit;transition:background 0.3s,border-color 0.3s;"><span style="display:flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;border:2px solid {{ chk5.cbBorder }};background:{{ chk5.cbBg }};color:#FFFFFF;font-size:14px;font-weight:600;line-height:1;transition:all 0.3s;">{{ chk5.mark }}</span><span style="font-size:16px;font-weight:600;line-height:1.35;">Die richtigen Leute sind eingeladen.</span></button>
+        <button type="button" data-chk="6" role="checkbox" aria-checked="{{ chk6.on }}" onClick="{{ chk6.toggle }}" style="display:flex;align-items:center;gap:12px;width:100%;padding:10px 16px;min-height:52px;text-align:left;border-radius:14px;border:2px solid {{ chk6.border }};background:{{ chk6.bg }};color:#1C2236;cursor:pointer;font-family:inherit;transition:background 0.3s,border-color 0.3s;"><span style="display:flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;border:2px solid {{ chk6.cbBorder }};background:{{ chk6.cbBg }};color:#FFFFFF;font-size:14px;font-weight:600;line-height:1;transition:all 0.3s;">{{ chk6.mark }}</span><span style="font-size:16px;font-weight:600;line-height:1.35;">Die Rollen sind verteilt.</span></button>
+        <button type="button" data-chk="1" role="checkbox" aria-checked="{{ chk1.on }}" onClick="{{ chk1.toggle }}" style="display:flex;align-items:center;gap:12px;width:100%;padding:10px 16px;min-height:52px;text-align:left;border-radius:14px;border:2px solid {{ chk1.border }};background:{{ chk1.bg }};color:#1C2236;cursor:pointer;font-family:inherit;transition:background 0.3s,border-color 0.3s;"><span style="display:flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;border:2px solid {{ chk1.cbBorder }};background:{{ chk1.cbBg }};color:#FFFFFF;font-size:14px;font-weight:600;line-height:1;transition:all 0.3s;">{{ chk1.mark }}</span><span style="font-size:16px;font-weight:600;line-height:1.35;">Die Unterlagen sind verschickt.</span></button>
+        <button type="button" data-chk="2" role="checkbox" aria-checked="{{ chk2.on }}" onClick="{{ chk2.toggle }}" style="display:flex;align-items:center;gap:12px;width:100%;padding:10px 16px;min-height:52px;text-align:left;border-radius:14px;border:2px solid {{ chk2.border }};background:{{ chk2.bg }};color:#1C2236;cursor:pointer;font-family:inherit;transition:background 0.3s,border-color 0.3s;"><span style="display:flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;border:2px solid {{ chk2.cbBorder }};background:{{ chk2.cbBg }};color:#FFFFFF;font-size:14px;font-weight:600;line-height:1;transition:all 0.3s;">{{ chk2.mark }}</span><span style="font-size:16px;font-weight:600;line-height:1.35;">Raum und Technik sind geprüft.</span></button>
+        <button type="button" data-chk="3" role="checkbox" aria-checked="{{ chk3.on }}" onClick="{{ chk3.toggle }}" style="display:flex;align-items:center;gap:12px;width:100%;padding:10px 16px;min-height:52px;text-align:left;border-radius:14px;border:2px solid {{ chk3.border }};background:{{ chk3.bg }};color:#1C2236;cursor:pointer;font-family:inherit;transition:background 0.3s,border-color 0.3s;"><span style="display:flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;border:2px solid {{ chk3.cbBorder }};background:{{ chk3.cbBg }};color:#FFFFFF;font-size:14px;font-weight:600;line-height:1;transition:all 0.3s;">{{ chk3.mark }}</span><span style="font-size:16px;font-weight:600;line-height:1.35;">Der Einstieg ist überlegt.</span></button>
+      </div>
+      <sc-if value="{{ allChecked }}" hint-placeholder-val="{{ false }}"><div style="display:flex;flex-direction:column;gap:6px;padding:18px 20px;border-radius:14px;background:#FFF6DC;border:2px solid #FECC32;">
+        <p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-size:24px;line-height:1.2;color:#1C2236;">1A mit Sternchen.</p>
+        <p style="margin:0;font-size:16px;line-height:1.5;color:#1C2236;text-wrap:pretty;">Wir sind stolz auf dich. Mit so anpackenden Meeting-Rebell:innen wie dir gelingt die Revolution.</p>
+      </div></sc-if>
+    </section>
+
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:20px;">
+      <h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">2. Die anderen</h3>
+      <p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Wer bereitet was vor, und wie lange dauert das? Ein Punkt pro Zeile. Konkret genug, dass niemand nachfragen muss.</p>
+      <sc-if value="{{ showRows }}" hint-placeholder-val="{{ true }}"><div style="display:flex;flex-direction:column;gap:10px;">
+        <sc-for list="{{ items }}" as="it" hint-placeholder-count="1"><div style="display:flex;align-items:flex-start;gap:8px;">
+          <div style="display:flex;flex-wrap:wrap;gap:8px;flex:1;min-width:0;">
+            <input type="text" data-ph="1" value="{{ it.who }}" onChange="{{ it.setWho }}" placeholder="Wer" aria-label="Wer" style="flex:1 1 110px;min-width:0;padding:10px 12px;min-height:46px;border-radius:12px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6">
+            <input type="text" data-ph="1" value="{{ it.what }}" onChange="{{ it.setWhat }}" placeholder="Was genau" aria-label="Was genau" style="flex:3 1 150px;min-width:0;padding:10px 12px;min-height:46px;border-radius:12px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6">
+            <input type="number" min="0" data-ph="1" value="{{ it.min }}" onChange="{{ it.setMin }}" placeholder="Min." aria-label="Minuten" style="flex:0 0 72px;width:72px;padding:10px 12px;min-height:46px;border-radius:12px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6">
+          </div>
+          <button type="button" onClick="{{ it.remove }}" aria-label="Löschen" style="flex:none;width:44px;height:44px;border-radius:50%;border:none;background:#F3F3F3;color:#1C2236;font-size:18px;cursor:pointer;">×</button>
+        </div></sc-for>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;"><button type="button" onClick="{{ useEx0 }}" style="display:inline-flex;align-items:center;padding:6px 12px;min-height:36px;border-radius:99px;font-size:13px;line-height:1.35;cursor:pointer;text-align:left;font-family:inherit;transition:all 0.25s;border:1.5px dashed #CEDFF8;background:transparent;color:#4F5466;" style-hover="border-color:#FECC32;color:#1C2236">+ Bitte lies Seite 2 des Angebots (5 Min.)</button><button type="button" onClick="{{ useEx1 }}" style="display:inline-flex;align-items:center;padding:6px 12px;min-height:36px;border-radius:99px;font-size:13px;line-height:1.35;cursor:pointer;text-align:left;font-family:inherit;transition:all 0.25s;border:1.5px dashed #CEDFF8;background:transparent;color:#4F5466;" style-hover="border-color:#FECC32;color:#1C2236">+ Bitte bringe deine drei wichtigsten Zahlen mit</button><button type="button" onClick="{{ useEx2 }}" style="display:inline-flex;align-items:center;padding:6px 12px;min-height:36px;border-radius:99px;font-size:13px;line-height:1.35;cursor:pointer;text-align:left;font-family:inherit;transition:all 0.25s;border:1.5px dashed #CEDFF8;background:transparent;color:#4F5466;" style-hover="border-color:#FECC32;color:#1C2236">+ Bitte überlege dir: Was spricht gegen Variante B?</button><button type="button" onClick="{{ useEx3 }}" style="display:inline-flex;align-items:center;padding:6px 12px;min-height:36px;border-radius:99px;font-size:13px;line-height:1.35;cursor:pointer;text-align:left;font-family:inherit;transition:all 0.25s;border:1.5px dashed #CEDFF8;background:transparent;color:#4F5466;" style-hover="border-color:#FECC32;color:#1C2236">+ Bitte bringe deinen Laptop mit</button><button type="button" onClick="{{ useEx4 }}" style="display:inline-flex;align-items:center;padding:6px 12px;min-height:36px;border-radius:99px;font-size:13px;line-height:1.35;cursor:pointer;text-align:left;font-family:inherit;transition:all 0.25s;border:1.5px dashed #CEDFF8;background:transparent;color:#4F5466;" style-hover="border-color:#FECC32;color:#1C2236">+ Bitte schicke mir deine Fragen bis am Vortag</button><button type="button" onClick="{{ useEx5 }}" style="display:inline-flex;align-items:center;padding:6px 12px;min-height:36px;border-radius:99px;font-size:13px;line-height:1.35;cursor:pointer;text-align:left;font-family:inherit;transition:all 0.25s;border:1.5px dashed #CEDFF8;background:transparent;color:#4F5466;" style-hover="border-color:#FECC32;color:#1C2236">+ Bitte komme fünf Minuten früher zum Technik-Check</button><button type="button" onClick="{{ useEx6 }}" style="display:inline-flex;align-items:center;padding:6px 12px;min-height:36px;border-radius:99px;font-size:13px;line-height:1.35;cursor:pointer;text-align:left;font-family:inherit;transition:all 0.25s;border:1.5px dashed #CEDFF8;background:transparent;color:#4F5466;" style-hover="border-color:#FECC32;color:#1C2236">+ Die ersten fünf Minuten lesen wir gemeinsam still</button></div>
+      <div><button type="button" onClick="{{ addItem }}" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 18px;min-height:44px;border-radius:99px;border:2px solid #CEDFF8;background:transparent;color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:transform 0.2s;font-family:inherit;" style-hover="transform:translateY(-2px)">+ Weiterer Punkt</button></div></sc-if>
+      <div style="display:flex;flex-direction:column;gap:12px;margin-top:20px;">
+        <span style="font-size:15px;font-weight:600;color:#4F5466;">Oder wenn es dieses Mal nichts gibt:</span>
+        <div><button type="button" aria-pressed="{{ noneOn }}" onClick="{{ toggleNone }}" style="display:inline-flex;align-items:center;padding:10px 16px;min-height:44px;border-radius:22px;font-size:15px;font-weight:400;line-height:1.35;cursor:pointer;text-align:left;font-family:inherit;transition:all 0.25s;border:2px solid {{ noneBorder }};background:{{ noneBg }};color:#1C2236;" style-hover="border-color:#FECC32">Keine besonderen Vorbereitungen nötig, bringe gute Laune mit, ich freue mich schon.</button></div>
+      </div>
+    </section>
+
+    <section data-reveal="1" data-out="1" style="display:flex;flex-direction:column;gap:18px;padding:28px;border-radius:14px;border:2px solid {{ outBorder }};background:{{ outBg }};transition:all 0.4s;">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+        <h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Für die Agenda</h3>
+        <span style="font-size:15px;color:#4F5466;font-weight:600;">{{ countLabel }}</span>
+      </div>
+      <pre style="margin:0;white-space:pre-wrap;font-family:inherit;font-size:16px;line-height:1.65;color:#1C2236;min-height:72px;">{{ outText }}</pre>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+        <button type="button" onClick="{{ copyOut }}" disabled="{{ cantCopy }}" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;min-height:48px;border-radius:99px;border:none;background:#FECC32;color:#1C2236;font-size:16px;font-weight:600;cursor:pointer;transition:transform 0.2s;" style-hover="transform:translateY(-2px)">In die Agenda kopieren</button>
+        <span style="font-size:15px;color:#4F5466;">Einfügen unter der Agenda aus Hack 4.</span>
+      </div>
+    </section>
+
+    <sc-if value="{{ copied }}" hint-placeholder-val="{{ false }}">
+      <section data-reveal="1" style="display:flex;flex-direction:column;gap:12px;padding:22px 24px;border-radius:14px;background:#FFF6DC;border:2px solid #FECC32;">
+        <h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Reflexion</h3>
+        <p style="margin:0;font-size:17px;line-height:1.5;color:#1C2236;max-width:620px;text-wrap:pretty;">Geschafft. Woran merkst du im Meeting, dass alle vorbereitet waren?</p>
+        <textarea value="{{ note }}" onChange="{{ setNote }}" rows="1" data-fill="1" placeholder="Schreibe hier deinen Merksatz …" aria-label="Dein Merksatz" style="width:100%;padding:11px 14px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.5;color:#1C2236;outline:none;resize:vertical;" style-focus="border-color:#50BDC6"></textarea>
+        
+      </section>
+    </sc-if>
+
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:16px;padding:36px;border-radius:14px;background:#1C2236;color:#FFFFFF;"><h3 style="margin:0;font-size:15px;font-weight:600;color:#CEDFF8;">Fange jetzt an</h3><p style="margin:0;font-size:18px;line-height:1.5;text-wrap:pretty;max-width:560px;">Nimm das nächste Meeting, das du selbst leitest. Auch wenn es klein ist. Gerade dann.</p></section>
+
+        <div style="display:flex;justify-content:flex-end;"><button type="button" onClick="{{ newMeeting }}" style="background:none;border:none;padding:8px 0;min-height:44px;font-size:15px;color:#4F5466;cursor:pointer;text-decoration:underline;">Zurücksetzen</button></div>
+  </main>
+
+  <sc-if value="{{ toastVisible }}" hint-placeholder-val="{{ false }}">
+    <div role="status" data-om-ignore="true" style="position:fixed;left:50%;bottom:32px;transform:translateX(-50%);z-index:50;padding:14px 22px;border-radius:99px;background:#1C2236;color:#FFFFFF;font-size:16px;font-weight:600;box-shadow:0 12px 32px rgba(28,34,54,0.25);animation:toastIn 0.35s cubic-bezier(.2,.8,.2,1);max-width:calc(100vw - 32px);text-align:center;line-height:1.35;">{{ toastText }}</div>
+  </sc-if>
+  <canvas ref="{{ canvasRef }}" aria-hidden="true" data-om-ignore="true" inert="" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40;"></canvas>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;confettiIntensity&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:1,&quot;min&quot;:0.3,&quot;max&quot;:2.5,&quot;step&quot;:0.1,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Verhalten&quot;}}">
+const KEY = 'hof-hack5-v3'; const PERSIST = ['items', 'checks', 'none', 'copied', 'note'];
+const EX = [{"what":"Bitte lies Seite 2 des Angebots","min":"5"},{"what":"Bitte bringe deine drei wichtigsten Zahlen mit","min":""},{"what":"Bitte überlege dir: Was spricht gegen Variante B?","min":""},{"what":"Bitte bringe deinen Laptop mit","min":""},{"what":"Bitte schicke mir deine Fragen bis am Vortag","min":""},{"what":"Bitte komme fünf Minuten früher zum Technik-Check","min":"5"},{"what":"Die ersten fünf Minuten lesen wir gemeinsam still","min":"5"}];
+const uid = () => Math.random().toString(36).slice(2, 9);
+const blank = () => ({ id: uid(), who: '', what: '', min: '' });
+class Component extends DCLogic {
+  state = { items: [blank()], checks: {}, none: false, copied: false, note: '' };
+  canvasRef = React.createRef();
+  componentDidMount() { this.neuInit(); import('./hack-shared.js').then((HM) => { this.HM = HM; HM.boot(this, KEY, PERSIST); document.documentElement.lang = 'de-CH'; HM.drawMarks && HM.drawMarks(); }); }
+  componentDidUpdate() { this.reveal && this.reveal(); this.neuSync(); }
+  componentWillUnmount() { clearTimeout(this._tt); }
+  neuGone() { try { return JSON.parse(localStorage.getItem('hof-neu-weg') || '[]'); } catch (x) { return []; } }
+  neuSync() { const d = this.neuGone(); document.querySelectorAll('[data-neu]').forEach((el) => { if (d.includes(el.getAttribute('data-neu'))) el.style.display = 'none'; }); }
+  neuInit() { this._neu = (e) => { const el = e.target && e.target.closest && e.target.closest('[data-neu]'); if (!el) return; e.stopPropagation(); e.preventDefault(); const d = this.neuGone(); d.push(el.getAttribute('data-neu')); try { localStorage.setItem('hof-neu-weg', JSON.stringify(d)); } catch (x) {} this.neuSync(); }; document.addEventListener('click', this._neu, true); this.neuSync(); setTimeout(() => this.neuSync(), 600); }
+  save(p, cb) { this.setState(p, cb); }
+  toast() {} burstEl() {} rain() {} copy() {}
+  upd(id, patch) { this.save({ items: this.state.items.map((it) => it.id === id ? { ...it, ...patch } : it), copied: false }); }
+  add(what = '', min = '') {
+    const items = this.state.items.slice();
+    const empty = items.findIndex((it) => !it.what.trim() && !it.who.trim());
+    if (what && empty >= 0) items[empty] = { ...items[empty], what, min }; else items.push({ ...blank(), what, min });
+    this.save({ items, copied: false });
+  }
+  text() {
+    const s = this.state;
+    if (s.none) return 'Keine besonderen Vorbereitungen nötig, bringe gute Laune mit, ich freue mich schon.';
+    const filled = s.items.filter((it) => it.what.trim());
+    if (!filled.length) return '';
+    return ['Bitte bis zum Meeting vorbereiten:', '', ...filled.map((it) => '• ' + (it.who.trim() || 'Alle') + ': ' + it.what.trim() + (it.min ? ' (' + it.min + ' Min.)' : '')), '', 'Danke. So starten wir direkt mit dem Inhalt.'].join('\n');
+  }
+  async copyOut() {
+    const ok = await this.copy(this.text(), 'Kopiert. Jetzt in die Agenda damit.');
+    if (ok) { this.save({ copied: true }); this.burstEl('[data-out]', 80); }
+  }
+  renderVals() {
+    const s = this.state, filled = s.items.filter((it) => it.what.trim()).length, txt = this.text(), ready = s.none || filled > 0;
+    const out = {
+      toastVisible: !!s.toast, toastText: s.toast || '', canvasRef: this.canvasRef, note: s.note || '', setNote: (e) => this.save({ note: e.target.value }),
+      items: s.items.map((it) => ({ ...it, min: it.min || '', setWho: (e) => this.upd(it.id, { who: e.target.value }), setWhat: (e) => this.upd(it.id, { what: e.target.value }), setMin: (e) => this.upd(it.id, { min: e.target.value }), remove: () => this.save({ items: s.items.length > 1 ? s.items.filter((x) => x.id !== it.id) : [blank()], copied: false }) })),
+      addItem: () => this.add(''), showRows: !s.none,
+      noneOn: !!s.none, noneBg: s.none ? '#A6E2E4' : '#FFFFFF', noneBorder: s.none ? '#50BDC6' : '#CEDFF8', toggleNone: () => { this.save({ none: !s.none, copied: false }); if (!s.none) this.toast('Auch das ist eine klare Ansage.'); },
+      outText: txt || 'Sobald du oben Punkte einträgst, entsteht hier der Text für die Agenda.', outBorder: s.copied ? '#50BDC6' : ready ? '#FECC32' : '#F3F3F3', outBg: s.copied ? '#A6E2E4' : '#FFFFFF',
+      countLabel: !s.none && filled ? filled + (filled === 1 ? ' Punkt' : ' Punkte') : '', cantCopy: !ready, copyOut: () => this.copyOut(), copied: s.copied,
+      newMeeting: () => this.save({ items: [blank()], checks: {}, none: false, copied: false, note: '' }),
+    };
+    EX.forEach((ex, i) => { out['useEx' + i] = () => { this.add(ex.what, ex.min); this.toast('Drin. Pass es an dein Meeting an.'); }; });
+    for (let i = 0; i < 7; i++) { const on = !!(s.checks || {})[i];
+      out['chk' + i] = { on, bg: on ? '#A6E2E4' : '#FFFFFF', border: on ? '#50BDC6' : '#F3F3F3', cbBg: on ? '#50BDC6' : 'transparent', cbBorder: on ? '#50BDC6' : '#CEDFF8', mark: on ? '✓' : '',
+        toggle: () => { this.save({ checks: { ...(s.checks || {}), [i]: !on } }); if (!on) { const all = [0, 1, 2, 3, 4, 5, 6].every((j) => j === i || (s.checks || {})[j]); if (all) { this.rain(); this.toast('1A mit Sternchen.'); } else { this.burstEl('[data-chk="' + i + '"]'); this.toast('Abgehakt.'); } } } }; }
+    out.allChecked = [0, 1, 2, 3, 4, 5, 6].every((j) => (s.checks || {})[j]);
+    return out;
+  }
+}
+</script>
+</body>
+</html>

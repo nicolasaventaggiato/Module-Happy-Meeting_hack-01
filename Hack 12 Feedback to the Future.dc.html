@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Hack 12 · Feedback to the Future · v3</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;padding:0;background:#FFFFFF;color:#1C2236;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#1C2236;text-decoration:underline;text-decoration-color:#FECC32;text-decoration-thickness:2px}
+a:hover{color:#EF774E}
+textarea,button,input{font-family:inherit}
+button:disabled{opacity:0.45;cursor:not-allowed}
+input::placeholder,textarea::placeholder{color:#4F5466}
+@keyframes blobA{0%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:58% 42% 61% 39%/45% 55% 45% 55%}25%{transform:translate(-220px,120px) rotate(25deg) scale(1.25,0.85);border-radius:30% 70% 40% 60%/65% 30% 70% 35%}50%{transform:translate(-380px,320px) rotate(50deg) scale(0.9,1.2);border-radius:70% 30% 65% 35%/35% 70% 30% 65%}75%{transform:translate(-160px,420px) rotate(20deg) scale(1.15);border-radius:45% 55% 30% 70%/60% 40% 60% 40%}100%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:58% 42% 61% 39%/45% 55% 45% 55%}}
+@keyframes blobB{0%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:45% 55% 52% 48%/55% 45% 55% 45%}25%{transform:translate(260px,-180px) rotate(-30deg) scale(0.85,1.3);border-radius:70% 30% 35% 65%/40% 70% 30% 60%}50%{transform:translate(480px,-80px) rotate(-55deg) scale(1.3,0.9);border-radius:35% 65% 70% 30%/65% 35% 65% 35%}75%{transform:translate(220px,180px) rotate(-15deg) scale(1.1);border-radius:60% 40% 30% 70%/30% 60% 40% 70%}100%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:45% 55% 52% 48%/55% 45% 55% 45%}}
+@keyframes blobC{0%{transform:translate(0,0) scale(1) rotate(0deg);border-radius:50% 50% 40% 60%/55% 40% 60% 45%}25%{transform:translate(-200px,-260px) scale(1.3,0.8) rotate(35deg);border-radius:30% 70% 60% 40%/70% 30% 70% 30%}50%{transform:translate(-420px,-380px) scale(0.85,1.25) rotate(70deg);border-radius:65% 35% 30% 70%/40% 65% 35% 60%}75%{transform:translate(-240px,-120px) scale(1.2) rotate(30deg);border-radius:40% 60% 70% 30%/60% 40% 60% 40%}100%{transform:translate(0,0) scale(1) rotate(0deg);border-radius:50% 50% 40% 60%/55% 40% 60% 45%}}
+@keyframes toastIn{from{opacity:0;transform:translate(-50%,16px)}to{opacity:1;transform:translate(-50%,0)}}
+@keyframes cardA{from{opacity:0;transform:rotate(-3deg) translateY(18px)}to{opacity:1;transform:rotate(0) translateY(0)}}
+@keyframes cardB{from{opacity:0;transform:rotate(3deg) translateY(18px)}to{opacity:1;transform:rotate(0) translateY(0)}}
+@media (prefers-reduced-motion: reduce){[data-blob]{animation:none !important}[data-reveal],[data-word],[data-mark]{transition:none !important}[data-anim]{animation:none !important}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes popIn{from{opacity:0;transform:translateY(14px) scale(0.97)}to{opacity:1;transform:none}}
+</style>
+</helmet>
+
+<div style="position:relative;min-height:100vh;overflow:hidden;">
+  <div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none;z-index:0;">
+    <div data-blob="1" style="position:absolute;top:-120px;right:-140px;width:380px;height:350px;background:#F3978E;opacity:0.3;animation:blobA 38s ease-in-out infinite;"></div>
+    <div data-blob="2" style="position:absolute;top:36%;left:-180px;width:400px;height:370px;background:#EF774E;opacity:0.18;animation:blobB 46s ease-in-out infinite;"></div>
+    <div data-blob="3" style="position:absolute;bottom:-100px;right:-140px;width:340px;height:320px;background:#F3978E;opacity:0.25;animation:blobC 42s ease-in-out infinite;"></div>
+  </div>
+
+  <main data-screen-label="Hack 12" style="position:relative;z-index:1;max-width:760px;margin:0 auto;padding:28px 24px 120px;display:flex;flex-direction:column;gap:80px;">
+    <header style="display:flex;flex-direction:column;gap:24px;">
+      <div data-reveal="1" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:24px;">
+        <a href="./Uebersicht.dc.html" aria-label="House of Future Skills, zur Übersicht" style="display:inline-flex;align-items:center;min-height:44px;text-decoration:none;"><img src="./assets/logo-hofs.svg" alt="House of Future Skills" style="height:40px;width:auto;display:block;"></a>
+        <span style="font-size:15px;font-weight:600;color:#4F5466;">Happy Meeting · Hack 12 von 13</span>
+      </div>
+      <h2 data-reveal="1" data-headline="1" style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(32px,7vw,40px);line-height:1.15;letter-spacing:-0.01em;text-wrap:pretty;">Wann hast du zuletzt Feedback zu einem deiner Meetings <span data-mark="1" style="background-image:linear-gradient(#FECC32,#FECC32);background-repeat:no-repeat;background-position:0 92%;background-size:100% 52%;border-radius:0.35em 0.15em 0.45em 0.2em / 0.3em 0.5em 0.25em 0.45em;padding:0 0.14em;margin:0 -0.06em;-webkit-box-decoration-break:clone;box-decoration-break:clone;">eingeholt?</span></h2>
+      
+    </header>
+
+    <section style="display:grid;grid-template-columns:minmax(0,1fr);gap:20px;">
+      <h3 data-reveal="1" style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Der Hack in Kürze</h3>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.6;text-wrap:pretty;max-width:620px;">Feedback ist für Teams, was Wasser für Pflanzen ist. Und es ist keine Einbahnstrasse: Du kannst es geben, du kannst es fordern. Nach oben, nach unten, nach links, nach rechts. Nicht einmal im Jahr, sondern immer wieder.</p>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.6;text-wrap:pretty;max-width:620px;">Fangt mit Feedback in euren Meetings an. Egal, wie gut eure Feedback-Kultur schon ist. <strong style="font-weight:600;">Das Meeting ist der Übungsplatz</strong>, die Feedback-Kultur im ganzen Unternehmen das Ziel.</p>
+    </section>
+
+    <section style="display:flex;flex-direction:column;gap:20px;">
+      <h3 data-reveal="1" style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">So geht’s</h3>
+      <ol style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;">
+        <li data-reveal="1" style="display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-radius:14px;border:2px solid #F3F3F3;background:#FFFFFF;"><span style="display:flex;align-items:center;justify-content:center;width:32px;height:32px;flex:none;border-radius:50%;background:#F3978E;font-size:15px;font-weight:600;">1</span><span style="display:flex;flex-direction:column;gap:4px;min-width:0;"><strong style="font-size:17px;font-weight:600;line-height:1.3;">Frage am Ende jedes Meetings.</strong><span style="margin:0;font-size:16px;line-height:1.55;color:#1C2236;text-wrap:pretty;">Wichtig ist, dass alle etwas sagen können und dass ihr es regelmässig macht. So gewöhnt ihr euch daran.</span></span></li>
+        <li data-reveal="1" style="display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-radius:14px;border:2px solid #F3F3F3;background:#FFFFFF;"><span style="display:flex;align-items:center;justify-content:center;width:32px;height:32px;flex:none;border-radius:50%;background:#F3978E;font-size:15px;font-weight:600;">2</span><span style="display:flex;flex-direction:column;gap:4px;min-width:0;"><strong style="font-size:17px;font-weight:600;line-height:1.3;">Frage zukunftsgerichtet.</strong><span style="margin:0;font-size:16px;line-height:1.55;color:#1C2236;text-wrap:pretty;">«Was würdet ihr nächstes Mal anders wollen?» Andere Musik, anderer Raum, kürzere Zeit, mehr Pausen. Und dann setzt es um. Wer sieht, dass sein Feedback etwas verändert, gibt mehr davon.</span></span></li>
+        <li data-reveal="1" style="display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-radius:14px;border:2px solid #F3F3F3;background:#FFFFFF;"><span style="display:flex;align-items:center;justify-content:center;width:32px;height:32px;flex:none;border-radius:50%;background:#F3978E;font-size:15px;font-weight:600;">3</span><span style="display:flex;flex-direction:column;gap:4px;min-width:0;"><strong style="font-size:17px;font-weight:600;line-height:1.3;">Vom Meeting zur Feedback-Kultur.</strong><span style="margin:0;font-size:16px;line-height:1.55;color:#1C2236;text-wrap:pretty;">Zum Meeting können alle etwas sagen, sie sassen ja drin. Wer das regelmässig tut, gewöhnt sich ans Reflektieren und ans Feedbackgeben. Dann ist es kein grosser Schritt mehr, auch zum Projekt oder zur Zusammenarbeit Feedback zu geben.</span></span></li>
+      </ol>
+    </section>
+
+    <section style="display:flex;flex-direction:column;gap:24px;">
+      <div data-reveal="1" style="display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;">
+        <h3 style="margin:0;font-size:25px;font-weight:600;line-height:1.2;">Feedback holen</h3>
+      </div>
+
+      <sc-if value="{{ picking }}" hint-placeholder-val="{{ true }}">
+        <div data-reveal="1" data-blitz="1" style="display:flex;flex-direction:column;gap:14px;padding:22px;border-radius:22px;border:2px solid #F3F3F3;background:#FFFFFF;">
+          <h4 style="margin:0;font-size:18px;font-weight:600;line-height:1.3;">Die Blitzrunde</h4>
+          <p style="margin:0;font-size:16px;line-height:1.55;color:#1C2236;text-wrap:pretty;">Dreissig Sekunden am Schluss des Meetings. Wähle, wie du Feedback kriegen möchtest:</p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;"><button type="button" onClick="{{ bz_0.pick }}" aria-haspopup="dialog" style="display:inline-flex;align-items:center;padding:10px 16px;min-height:44px;border-radius:99px;border:2px solid {{ bz_0.border }};background:{{ bz_0.bg }};color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;font-family:inherit;transition:background 0.25s,border-color 0.25s;">Daumen<span aria-hidden="true" style="margin-left:8px;">›</span></button><button type="button" onClick="{{ bz_1.pick }}" aria-haspopup="dialog" style="display:inline-flex;align-items:center;padding:10px 16px;min-height:44px;border-radius:99px;border:2px solid {{ bz_1.border }};background:{{ bz_1.bg }};color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;font-family:inherit;transition:background 0.25s,border-color 0.25s;">Zahl von 1 bis 5<span aria-hidden="true" style="margin-left:8px;">›</span></button><button type="button" onClick="{{ bz_2.pick }}" aria-haspopup="dialog" style="display:inline-flex;align-items:center;padding:10px 16px;min-height:44px;border-radius:99px;border:2px solid {{ bz_2.border }};background:{{ bz_2.bg }};color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;font-family:inherit;transition:background 0.25s,border-color 0.25s;">Ein Wort<span aria-hidden="true" style="margin-left:8px;">›</span></button></div>
+        </div>
+        <div data-reveal="1" style="display:flex;flex-direction:column;gap:6px;margin-top:12px;"><h4 style="margin:0;font-size:18px;font-weight:600;line-height:1.3;">Wenn ihr tiefer gehen wollt</h4><p style="margin:0;font-size:16px;line-height:1.55;color:#1C2236;text-wrap:pretty;">Ziehe eine genauere Frage zu einem Thema.</p></div>
+        <div style="display:flex;flex-direction:column;gap:20px;">
+          <div data-reveal="1" style="display:flex;flex-direction:column;gap:10px;">
+            <span style="font-size:15px;font-weight:600;color:#4F5466;">Worauf willst du hören?</span>
+            <div style="display:flex;flex-wrap:wrap;gap:10px;">
+              <sc-if value="{{ focusChips_0._ok }}" hint-placeholder-val="{{ true }}">
+                <button type="button" onClick="{{ focusChips_0.pick }}" aria-pressed="{{ focusChips_0.sel }}" style="display:inline-flex;align-items:center;padding:10px 16px;min-height:44px;border-radius:99px;border:2px solid {{ focusChips_0.border }};background:{{ focusChips_0.bg }};color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:all 0.25s;" style-hover="transform:translateY(-2px)">Struktur</button>
+              </sc-if><sc-if value="{{ focusChips_1._ok }}" hint-placeholder-val="{{ true }}">
+                <button type="button" onClick="{{ focusChips_1.pick }}" aria-pressed="{{ focusChips_1.sel }}" style="display:inline-flex;align-items:center;padding:10px 16px;min-height:44px;border-radius:99px;border:2px solid {{ focusChips_1.border }};background:{{ focusChips_1.bg }};color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:all 0.25s;" style-hover="transform:translateY(-2px)">Zeit</button>
+              </sc-if><sc-if value="{{ focusChips_2._ok }}" hint-placeholder-val="{{ true }}">
+                <button type="button" onClick="{{ focusChips_2.pick }}" aria-pressed="{{ focusChips_2.sel }}" style="display:inline-flex;align-items:center;padding:10px 16px;min-height:44px;border-radius:99px;border:2px solid {{ focusChips_2.border }};background:{{ focusChips_2.bg }};color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:all 0.25s;" style-hover="transform:translateY(-2px)">Beteiligung</button>
+              </sc-if><sc-if value="{{ focusChips_3._ok }}" hint-placeholder-val="{{ true }}">
+                <button type="button" onClick="{{ focusChips_3.pick }}" aria-pressed="{{ focusChips_3.sel }}" style="display:inline-flex;align-items:center;padding:10px 16px;min-height:44px;border-radius:99px;border:2px solid {{ focusChips_3.border }};background:{{ focusChips_3.bg }};color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:all 0.25s;" style-hover="transform:translateY(-2px)">Ergebnis</button>
+              </sc-if><sc-if value="{{ focusChips_4._ok }}" hint-placeholder-val="{{ true }}">
+                <button type="button" onClick="{{ focusChips_4.pick }}" aria-pressed="{{ focusChips_4.sel }}" style="display:inline-flex;align-items:center;padding:10px 16px;min-height:44px;border-radius:99px;border:2px solid {{ focusChips_4.border }};background:{{ focusChips_4.bg }};color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:all 0.25s;" style-hover="transform:translateY(-2px)">Moderation</button>
+              </sc-if>
+            </div>
+          </div>
+          <div data-reveal="1" style="position:relative;padding:8px 8px 0 0;">
+            <div aria-hidden="true" style="position:absolute;inset:0 0 8px 8px;border-radius:26px;background:#FFF6DC;transform:rotate(2deg);"></div>
+            <div data-anim="1" data-card="1" style="position:relative;display:flex;flex-direction:column;gap:22px;padding:32px 28px;border-radius:26px;border:2px solid #FECC32;background:#FFFFFF;min-height:220px;animation:{{ cardAnim }};box-shadow:0 18px 44px rgba(28,34,54,0.10);">
+              <span style="display:inline-flex;align-self:flex-start;padding:5px 12px;border-radius:99px;background:#FECC32;color:#1C2236;font-size:15px;font-weight:600;gap:6px;"><span>{{ card.focus }}</span><span>·</span><span>{{ cardPos }}</span></span>
+              <sc-if value="{{ cards_0._ok }}" hint-placeholder-val="{{ true }}"><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(26px,4.6vw,38px);line-height:1.2;text-wrap:pretty;flex:1;">«Was hätte das Meeting heute klarer gemacht?»</p></sc-if><sc-if value="{{ cards_1._ok }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(26px,4.6vw,38px);line-height:1.2;text-wrap:pretty;flex:1;">«An welcher Stelle hast du den roten Faden verloren?»</p></sc-if><sc-if value="{{ cards_2._ok }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(26px,4.6vw,38px);line-height:1.2;text-wrap:pretty;flex:1;">«Wo hätten wir heute zehn Minuten sparen können?»</p></sc-if><sc-if value="{{ cards_3._ok }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(26px,4.6vw,38px);line-height:1.2;text-wrap:pretty;flex:1;">«Welcher Punkt hätte mehr Zeit verdient?»</p></sc-if><sc-if value="{{ cards_4._ok }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(26px,4.6vw,38px);line-height:1.2;text-wrap:pretty;flex:1;">«Was hätte dir geholfen, dich mehr einzubringen?»</p></sc-if><sc-if value="{{ cards_5._ok }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(26px,4.6vw,38px);line-height:1.2;text-wrap:pretty;flex:1;">«Wer ist heute zu kurz gekommen?»</p></sc-if><sc-if value="{{ cards_6._ok }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(26px,4.6vw,38px);line-height:1.2;text-wrap:pretty;flex:1;">«Was nimmst du konkret aus diesem Meeting mit?»</p></sc-if><sc-if value="{{ cards_7._ok }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(26px,4.6vw,38px);line-height:1.2;text-wrap:pretty;flex:1;">«Welche Entscheidung ist für dich noch unklar?»</p></sc-if><sc-if value="{{ cards_8._ok }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(26px,4.6vw,38px);line-height:1.2;text-wrap:pretty;flex:1;">«Was soll ich beim nächsten Mal anders machen?»</p></sc-if><sc-if value="{{ cards_9._ok }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(26px,4.6vw,38px);line-height:1.2;text-wrap:pretty;flex:1;">«Wo habe ich heute zu viel geredet?»</p></sc-if><sc-if value="{{ cards_10._ok }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(26px,4.6vw,38px);line-height:1.2;text-wrap:pretty;flex:1;">«Was würdest du streichen, wenn du dürftest?»</p></sc-if><sc-if value="{{ cards_11._ok }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(26px,4.6vw,38px);line-height:1.2;text-wrap:pretty;flex:1;">«Was war heute die beste Minute des Meetings?»</p></sc-if><sc-if value="{{ cards_12._ok }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(26px,4.6vw,38px);line-height:1.2;text-wrap:pretty;flex:1;">«Welcher Agendapunkt war für dich überflüssig?»</p></sc-if><sc-if value="{{ cards_13._ok }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(26px,4.6vw,38px);line-height:1.2;text-wrap:pretty;flex:1;">«Was hat dir zum Einstieg gefehlt?»</p></sc-if><sc-if value="{{ cards_14._ok }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(26px,4.6vw,38px);line-height:1.2;text-wrap:pretty;flex:1;">«Wo sind wir heute zu lange hängen geblieben?»</p></sc-if><sc-if value="{{ cards_15._ok }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(26px,4.6vw,38px);line-height:1.2;text-wrap:pretty;flex:1;">«Was hätten wir auch per Mail klären können?»</p></sc-if><sc-if value="{{ cards_16._ok }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(26px,4.6vw,38px);line-height:1.2;text-wrap:pretty;flex:1;">«Wessen Meinung hätten wir heute noch gebraucht?»</p></sc-if><sc-if value="{{ cards_17._ok }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(26px,4.6vw,38px);line-height:1.2;text-wrap:pretty;flex:1;">«Was ist für dich nach diesem Meeting der nächste Schritt?»</p></sc-if><sc-if value="{{ cards_18._ok }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(26px,4.6vw,38px);line-height:1.2;text-wrap:pretty;flex:1;">«Wann hast du dich heute gut abgeholt gefühlt?»</p></sc-if><sc-if value="{{ cards_19._ok }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(26px,4.6vw,38px);line-height:1.2;text-wrap:pretty;flex:1;">«Wo hätte ich klarer führen sollen?»</p></sc-if>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                <button type="button" onClick="{{ draw }}" style="display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;min-height:48px;border-radius:99px;border:2px solid #CEDFF8;background:transparent;color:#1C2236;font-size:16px;font-weight:600;cursor:pointer;transition:transform 0.2s;" style-hover="transform:translateY(-2px)">Andere Karte</button>
+              </div>
+            </div>
+          </div>
+          <p data-reveal="1" style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;text-wrap:pretty;">Stelle sie in der letzten Minute des Meetings. Laut, an alle. Dann schweigen und zuhören.</p>
+        </div>
+      </sc-if>
+
+      </section>
+
+    <section style="display:flex;flex-direction:column;gap:20px;">
+      <h3 data-reveal="1" style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Damit Feedback wirkt</h3>
+      <div data-reveal="1" style="display:flex;flex-wrap:wrap;gap:16px 28px;padding:24px;border-radius:22px;background:#F3F3F3;">
+        <div style="flex:1 1 260px;min-width:0;display:flex;flex-direction:column;">
+          <button type="button" onMouseEnter="{{ fb_0.pick }}" onFocus="{{ fb_0.pick }}" onClick="{{ fb_0.pick }}" aria-pressed="{{ fb_0.on }}" style="display:flex;align-items:baseline;gap:12px;width:100%;min-height:48px;padding:8px 0;border:none;background:none;text-align:left;cursor:pointer;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:22px;line-height:1.2;color:{{ fb_0.c }};transition:color 0.25s;"><span aria-hidden="true" style="width:10px;height:10px;flex:none;border-radius:50%;background:{{ fb_0.dot }};transform:translateY(-3px);transition:background 0.25s;"></span><span style="text-wrap:pretty;">Es gibt kein schlechtes Feedback.</span></button>
+          <button type="button" onMouseEnter="{{ fb_1.pick }}" onFocus="{{ fb_1.pick }}" onClick="{{ fb_1.pick }}" aria-pressed="{{ fb_1.on }}" style="display:flex;align-items:baseline;gap:12px;width:100%;min-height:48px;padding:8px 0;border:none;background:none;text-align:left;cursor:pointer;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:22px;line-height:1.2;color:{{ fb_1.c }};transition:color 0.25s;"><span aria-hidden="true" style="width:10px;height:10px;flex:none;border-radius:50%;background:{{ fb_1.dot }};transform:translateY(-3px);transition:background 0.25s;"></span><span style="text-wrap:pretty;">Wer fragt, darf auch geben.</span></button>
+          <button type="button" onMouseEnter="{{ fb_2.pick }}" onFocus="{{ fb_2.pick }}" onClick="{{ fb_2.pick }}" aria-pressed="{{ fb_2.on }}" style="display:flex;align-items:baseline;gap:12px;width:100%;min-height:48px;padding:8px 0;border:none;background:none;text-align:left;cursor:pointer;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:22px;line-height:1.2;color:{{ fb_2.c }};transition:color 0.25s;"><span aria-hidden="true" style="width:10px;height:10px;flex:none;border-radius:50%;background:{{ fb_2.dot }};transform:translateY(-3px);transition:background 0.25s;"></span><span style="text-wrap:pretty;">Auch Feedback wird durch Feedback besser.</span></button>
+          <button type="button" onMouseEnter="{{ fb_3.pick }}" onFocus="{{ fb_3.pick }}" onClick="{{ fb_3.pick }}" aria-pressed="{{ fb_3.on }}" style="display:flex;align-items:baseline;gap:12px;width:100%;min-height:48px;padding:8px 0;border:none;background:none;text-align:left;cursor:pointer;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:22px;line-height:1.2;color:{{ fb_3.c }};transition:color 0.25s;"><span aria-hidden="true" style="width:10px;height:10px;flex:none;border-radius:50%;background:{{ fb_3.dot }};transform:translateY(-3px);transition:background 0.25s;"></span><span style="text-wrap:pretty;">Feedback ist eure Roadmap.</span></button>
+          <button type="button" onMouseEnter="{{ fb_4.pick }}" onFocus="{{ fb_4.pick }}" onClick="{{ fb_4.pick }}" aria-pressed="{{ fb_4.on }}" style="display:flex;align-items:baseline;gap:12px;width:100%;min-height:48px;padding:8px 0;border:none;background:none;text-align:left;cursor:pointer;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:22px;line-height:1.2;color:{{ fb_4.c }};transition:color 0.25s;"><span aria-hidden="true" style="width:10px;height:10px;flex:none;border-radius:50%;background:{{ fb_4.dot }};transform:translateY(-3px);transition:background 0.25s;"></span><span style="text-wrap:pretty;">Schliesse den Loop.</span></button>
+        </div>
+        <div aria-live="polite" style="flex:1 1 260px;min-width:0;min-height:190px;display:flex;align-items:center;padding:22px;border-radius:14px;background:#FFFFFF;">
+          <sc-if value="{{ fb_0.on }}" hint-placeholder-val="{{ true }}"><p data-anim="1" style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;text-wrap:pretty;animation:fadeIn 0.35s ease;">Nur Positives und Konstruktives. Feedback ist immer eine Gelegenheit zum Lernen und Wachsen und nie eine Kritik an der Person. Einigt euch dazu auf gemeinsame <a href="./Hack%2003%20Macht%20klare%20Agreements.dc.html">Agreements</a>.</p></sc-if>
+          <sc-if value="{{ fb_1.on }}" hint-placeholder-val="{{ false }}"><p data-anim="1" style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;text-wrap:pretty;animation:fadeIn 0.35s ease;">Wer offen ist für Feedback, hat es leichter, Feedback zu geben. Führungskräfte haben hier eine starke Vorbildfunktion.</p></sc-if>
+          <sc-if value="{{ fb_2.on }}" hint-placeholder-val="{{ false }}"><p data-anim="1" style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;text-wrap:pretty;animation:fadeIn 0.35s ease;">Wertet das erhaltene Feedback gemeinsam aus. So gewinnt ihr wertvolle Erkenntnisse und werdet schnell besser darin.</p></sc-if>
+          <sc-if value="{{ fb_3.on }}" hint-placeholder-val="{{ false }}"><p data-anim="1" style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;text-wrap:pretty;animation:fadeIn 0.35s ease;">Es zeigt, was funktioniert und was noch nicht. Wer es auswertet und umsetzt, bekommt bessere, produktivere Meetings.</p></sc-if>
+          <sc-if value="{{ fb_4.on }}" hint-placeholder-val="{{ false }}"><p data-anim="1" style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;text-wrap:pretty;animation:fadeIn 0.35s ease;">Sage dem Team, was du aus dem Feedback machst. Das macht den Erfolg sichtbar, motiviert und schützt das Raum-Zeit-Kontinuum.</p></sc-if>
+        </div>
+      </div>
+    </section>
+
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:24px;padding:40px 36px;border-radius:14px;background:#FFF6DC;border:2px solid #FECC32;">
+      <p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Das Ganze ist ein kontinuierlicher Prozess. Klingt anstrengend. Aber sobald du erlebst, wie Feedback deine Meetings verbessert, willst du ohnehin nicht mehr aufhören.</p>
+      <p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-style:italic;font-size:22px;line-height:1.4;color:#1C2236;">«Feedback ist der Hack aller Hacks.»</p></section>
+
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:16px;padding:36px;border-radius:14px;background:#1C2236;color:#FFFFFF;"><h3 style="margin:0;font-size:15px;font-weight:600;color:#CEDFF8;">Fange jetzt an</h3><p style="margin:0;font-size:18px;line-height:1.5;text-wrap:pretty;max-width:560px;">Baue in dein nächstes Meeting eine Blitzrunde ein und frage: «Was machen wir nächstes Mal anders?»</p></section>
+  </main>
+
+  <sc-if value="{{ overlayOpen }}" hint-placeholder-val="{{ false }}">
+    <div data-anim="1" onClick="{{ closeOv }}" style="position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(28,34,54,0.6);animation:fadeIn 0.3s ease;">
+      <div data-anim="1" role="dialog" aria-modal="true" aria-label="So geht die Blitzrunde" onClick="{{ stopOv }}" style="width:min(100%,560px);max-height:88vh;overflow:auto;display:flex;flex-direction:column;gap:16px;padding:28px 24px 24px;border-radius:22px;background:#FFFFFF;box-shadow:0 24px 60px rgba(28,34,54,0.3);animation:popIn 0.38s cubic-bezier(.2,.8,.2,1);">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;"><span style="font-size:15px;font-weight:600;color:#4F5466;">Blitzrunde · So geht’s</span><button type="button" onClick="{{ closeOv }}" aria-label="Schliessen" style="display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin:-8px -8px -8px 0;border-radius:50%;border:none;background:#F3F3F3;color:#1C2236;font-size:24px;line-height:1;cursor:pointer;font-family:inherit;">×</button></div>
+        <sc-if value="{{ bz_0.sel }}" hint-placeholder-val="{{ false }}"><h3 style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:32px;line-height:1.15;">Daumen</h3>
+        <ol style="margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px;font-size:17px;line-height:1.55;color:#1C2236;"><li style="text-wrap:pretty;">Sage am Schluss: «Daumen hoch oder runter. Wie war das Meeting für euch?»</li><li style="text-wrap:pretty;">Alle zeigen gleichzeitig. So beeinflusst niemand die anderen.</li><li style="text-wrap:pretty;">Frage eine Person mit Daumen runter und eine mit Daumen hoch: «Was machen wir nächstes Mal anders?»</li></ol></sc-if>
+        <sc-if value="{{ bz_1.sel }}" hint-placeholder-val="{{ false }}"><h3 style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:32px;line-height:1.15;">Zahl von 1 bis 5</h3>
+        <ol style="margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px;font-size:17px;line-height:1.55;color:#1C2236;"><li style="text-wrap:pretty;">Sage am Schluss: «Eine Zahl von eins bis fünf. Wie war das Meeting für euch?»</li><li style="text-wrap:pretty;">Alle zeigen die Zahl gleichzeitig mit den Fingern. Online schreiben sie sie in den Chat.</li><li style="text-wrap:pretty;">Frage bei der tiefsten und bei der höchsten Zahl nach: «Was machen wir nächstes Mal anders?»</li></ol></sc-if>
+        <sc-if value="{{ bz_2.sel }}" hint-placeholder-val="{{ false }}"><h3 style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:32px;line-height:1.15;">Ein Wort</h3>
+        <ol style="margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px;font-size:17px;line-height:1.55;color:#1C2236;"><li style="text-wrap:pretty;">Sage am Schluss: «Ein Wort zum Meeting, reihum.»</li><li style="text-wrap:pretty;">Alle sagen genau ein Wort. Ohne Begründung, ohne Kommentar.</li><li style="text-wrap:pretty;">Greife ein Wort auf, das dich überrascht, und frage: «Was machen wir nächstes Mal anders?»</li></ol></sc-if>
+        <p style="margin:0;padding:14px 16px;border-radius:14px;background:#FFF6DC;font-size:16px;line-height:1.5;color:#1C2236;text-wrap:pretty;">Das dauert dreissig Sekunden. Und dann: Setze um, was du gehört hast.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <button type="button" onClick="{{ closeOv }}" style="display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;min-height:48px;border-radius:99px;border:2px solid #CEDFF8;background:transparent;color:#1C2236;font-size:16px;font-weight:600;cursor:pointer;font-family:inherit;">Schliessen</button>
+        </div>
+      </div>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{ toastVisible }}" hint-placeholder-val="{{ false }}">
+    <div role="status" data-om-ignore="true" style="position:fixed;left:50%;bottom:32px;transform:translateX(-50%);z-index:50;padding:14px 22px;border-radius:99px;background:#1C2236;color:#FFFFFF;font-size:16px;font-weight:600;box-shadow:0 12px 32px rgba(28,34,54,0.25);animation:toastIn 0.35s cubic-bezier(.2,.8,.2,1);max-width:calc(100vw - 32px);text-align:center;line-height:1.35;">{{ toastText }}</div>
+  </sc-if>
+  <canvas ref="{{ canvasRef }}" aria-hidden="true" data-om-ignore="true" inert="" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40;"></canvas>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;confettiIntensity&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:1,&quot;min&quot;:0.3,&quot;max&quot;:2.5,&quot;step&quot;:0.1,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Verhalten&quot;}}">
+const KEY = 'hof-hack12-v3'; const PERSIST = ['blitz', 'focus', 'idx', 'step', 'question', 'heard', 'change', 'loops', 'sit', 'wirk', 'wunsch'];
+const FOCUS = ['Struktur', 'Zeit', 'Beteiligung', 'Ergebnis', 'Moderation'];
+const Q = [
+  { focus: 'Struktur', q: 'Was hätte das Meeting heute klarer gemacht?' },
+  { focus: 'Struktur', q: 'An welcher Stelle hast du den roten Faden verloren?' },
+  { focus: 'Zeit', q: 'Wo hätten wir heute zehn Minuten sparen können?' },
+  { focus: 'Zeit', q: 'Welcher Punkt hätte mehr Zeit verdient?' },
+  { focus: 'Beteiligung', q: 'Was hätte dir geholfen, dich mehr einzubringen?' },
+  { focus: 'Beteiligung', q: 'Wer ist heute zu kurz gekommen?' },
+  { focus: 'Ergebnis', q: 'Was nimmst du konkret aus diesem Meeting mit?' },
+  { focus: 'Ergebnis', q: 'Welche Entscheidung ist für dich noch unklar?' },
+  { focus: 'Moderation', q: 'Was soll ich beim nächsten Mal anders machen?' },
+  { focus: 'Moderation', q: 'Wo habe ich heute zu viel geredet?' },
+  { focus: 'Ergebnis', q: 'Was würdest du streichen, wenn du dürftest?' },
+  { focus: 'Beteiligung', q: 'Was war heute die beste Minute des Meetings?' },
+  { focus: 'Struktur', q: 'Welcher Agendapunkt war für dich überflüssig?' },
+  { focus: 'Struktur', q: 'Was hat dir zum Einstieg gefehlt?' },
+  { focus: 'Zeit', q: 'Wo sind wir heute zu lange hängen geblieben?' },
+  { focus: 'Zeit', q: 'Was hätten wir auch per Mail klären können?' },
+  { focus: 'Beteiligung', q: 'Wessen Meinung hätten wir heute noch gebraucht?' },
+  { focus: 'Ergebnis', q: 'Was ist für dich nach diesem Meeting der nächste Schritt?' },
+  { focus: 'Moderation', q: 'Wann hast du dich heute gut abgeholt gefühlt?' },
+  { focus: 'Moderation', q: 'Wo hätte ich klarer führen sollen?' },
+];
+class Component extends DCLogic {
+  state = { focus: null, idx: 0, step: 'pick', question: null, heard: '', change: '', loops: [], sit: '', wirk: '', wunsch: '', flip: false };
+  canvasRef = React.createRef();
+  componentDidMount() { this._kd = (e) => { if (e.key === 'Escape' && this.state.ov != null) this.setState({ ov: null }); }; document.addEventListener('keydown', this._kd); import('./hack-shared.js').then((HM) => { this.HM = HM; HM.boot(this, KEY, PERSIST); document.documentElement.lang = 'de-CH'; HM.drawMarks && HM.drawMarks(); }); }
+  componentDidUpdate() { this.reveal && this.reveal(); }
+  componentWillUnmount() { clearTimeout(this._tt); }
+  save(p, cb) { this.setState(p, cb); }
+  toast() {} burstEl() {} rain() {} copy() {}
+  ev(key) { return (e) => this.save({ [key]: e.target.value }); }
+  blitzVals(card) { const s = this.state, v = { overlayOpen: s.ov != null, closeOv: () => this.setState({ ov: null }), stopOv: (e) => e.stopPropagation(), blitzAsked: s.step === 'asked' && card.focus === 'Blitzrunde',
+      takeBlitz: () => { this.setState({ ov: null }); this.save({ step: 'asked', question: { focus: 'Blitzrunde', q: 'Was machen wir nächstes Mal anders?' } }); this.toast('Mutig. Jetzt zuhören.'); } };
+    [0, 1, 2].forEach((i) => { v['bz_' + i] = { sel: s.ov === i, bg: '#FFFFFF', border: '#CEDFF8', pick: () => this.setState({ ov: i }) }; });
+    for (let i = 0; i < 8; i++) { const on = (s.fb || 0) === i; v['fb_' + i] = { on, c: on ? '#1C2236' : '#4F5466', dot: on ? '#EF774E' : 'transparent', pick: () => { if (!on) this.setState({ fb: i }); } }; }
+    return v; }
+  pool() { return this.state.focus ? Q.filter((x) => x.focus === this.state.focus) : Q; }
+  sentence() {
+    const s = this.state, a = s.sit.trim(), b = s.wirk.trim(), c = s.wunsch.trim();
+    if (!a && !b && !c) return '';
+    return 'Als du ' + (a || '…') + ', ' + (b || '…') + '. Ich wünsche mir, ' + (c || '…') + '.';
+  }
+  renderVals0() {
+    const s = this.state, pool = this.pool(), card = pool[s.idx % pool.length];
+    const sent = this.sentence(), full = s.sit.trim() && s.wirk.trim() && s.wunsch.trim();
+    return {
+      toastVisible: !!s.toast, toastText: s.toast || '', canvasRef: this.canvasRef,
+      picking: true, cardPos: 'Karte ' + (s.idx % pool.length + 1) + ' von ' + pool.length, cards: Q.map((q) => ({ ...q, _ok: q.q === card.q })), ...this.blitzVals(card), asked: s.step === 'asked', card, cardAnim: (s.flip ? 'cardB' : 'cardA') + ' 0.45s cubic-bezier(.2,.8,.2,1)',
+      loopLabel: s.step === 'asked' ? 'Frage läuft' : s.loops.length ? s.loops.length + (s.loops.length === 1 ? ' Loop geschlossen' : ' Loops geschlossen') : '',
+      focusChips: FOCUS.map((f) => { const sel = s.focus === f; return { label: f, sel, bg: sel ? '#FECC32' : '#FFFFFF', border: sel ? '#FECC32' : '#CEDFF8', pick: () => this.save({ focus: sel ? null : f, idx: 0, flip: !s.flip }) }; }),
+      draw: () => this.save({ idx: s.idx + 1, flip: !s.flip }),
+      take: () => { this.save({ step: 'asked', question: card }); this.toast('Mutig. Jetzt zuhören.'); this.burstEl('[data-card]', 50); },
+      heard: s.heard, setHeard: this.ev('heard'), change: s.change, setChange: this.ev('change'), cantClose: !s.change.trim(),
+      close: () => { const entry = { date: this.HM ? this.HM.fmtDate(this.HM.today()) : '', focus: card.focus, question: card.q, change: s.change.trim() }; this.save({ loops: [entry, ...s.loops], step: 'pick', question: null, heard: '', change: '', idx: s.idx + 1, flip: !s.flip }); this.toast('Loop geschlossen. Raum-Zeit-Kontinuum gerettet.'); this.rain(); },
+      back: () => this.save({ step: 'pick', question: null }),
+      hasLoops: s.loops.length > 0, loopCount: s.loops.length, loops: s.loops,
+      sit: s.sit, setSit: this.ev('sit'), wirk: s.wirk, setWirk: this.ev('wirk'), wunsch: s.wunsch, setWunsch: this.ev('wunsch'),
+      sentence: sent || 'Als du …, dann …. Ich wünsche mir, ….', sentenceColor: sent ? '#1C2236' : '#4F5466', cantGive: !full,
+      copyGive: async () => { const ok = await this.copy(sent, 'Kopiert. Jetzt noch aussprechen.'); if (ok) this.burstEl('[data-give]', 50); },
+    };
+  }
+  renderVals() { const v = this.renderVals0(); for (const k of ["focusChips","cards"]) { (v[k] || []).forEach((it, i) => { v[k + '_' + i] = { _ok: true, ...it }; }); } return v; }
+}
+</script>
+</body>
+</html>

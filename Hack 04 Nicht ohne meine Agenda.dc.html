@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Hack 4 · Nicht ohne (m)eine Agenda · House of Future Skills</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;padding:0;background:#FFFFFF;color:#1C2236;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#1C2236;text-decoration:underline;text-decoration-color:#FECC32;text-decoration-thickness:2px}
+a:hover{color:#EF774E}
+textarea,button,input{font-family:inherit}
+button:disabled{opacity:0.45;cursor:not-allowed}
+input::placeholder,textarea::placeholder{color:#4F5466}
+input[data-fill]:placeholder-shown:not(:focus){border-style:dashed !important;border-color:#FECC32 !important;background:#FFF6DC !important}
+textarea[data-fill]:placeholder-shown:not(:focus){border-style:dashed !important;border-color:#FECC32 !important}
+textarea[data-fill]::placeholder{color:#4F5466;font-style:italic}
+input[data-ph]::placeholder{color:#878787;font-style:italic;font-size:14px}
+@keyframes blobA{0%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:58% 42% 61% 39%/45% 55% 45% 55%}25%{transform:translate(-220px,120px) rotate(25deg) scale(1.25,0.85);border-radius:30% 70% 40% 60%/65% 30% 70% 35%}50%{transform:translate(-380px,320px) rotate(50deg) scale(0.9,1.2);border-radius:70% 30% 65% 35%/35% 70% 30% 65%}75%{transform:translate(-160px,420px) rotate(20deg) scale(1.15);border-radius:45% 55% 30% 70%/60% 40% 60% 40%}100%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:58% 42% 61% 39%/45% 55% 45% 55%}}
+@keyframes blobB{0%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:45% 55% 52% 48%/55% 45% 55% 45%}25%{transform:translate(260px,-180px) rotate(-30deg) scale(0.85,1.3);border-radius:70% 30% 35% 65%/40% 70% 30% 60%}50%{transform:translate(480px,-80px) rotate(-55deg) scale(1.3,0.9);border-radius:35% 65% 70% 30%/65% 35% 65% 35%}75%{transform:translate(220px,180px) rotate(-15deg) scale(1.1);border-radius:60% 40% 30% 70%/30% 60% 40% 70%}100%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:45% 55% 52% 48%/55% 45% 55% 45%}}
+@keyframes blobC{0%{transform:translate(0,0) scale(1) rotate(0deg);border-radius:50% 50% 40% 60%/55% 40% 60% 45%}25%{transform:translate(-200px,-260px) scale(1.3,0.8) rotate(35deg);border-radius:30% 70% 60% 40%/70% 30% 70% 30%}50%{transform:translate(-420px,-380px) scale(0.85,1.25) rotate(70deg);border-radius:65% 35% 30% 70%/40% 65% 35% 60%}75%{transform:translate(-240px,-120px) scale(1.2) rotate(30deg);border-radius:40% 60% 70% 30%/60% 40% 60% 40%}100%{transform:translate(0,0) scale(1) rotate(0deg);border-radius:50% 50% 40% 60%/55% 40% 60% 45%}}
+@keyframes toastIn{from{opacity:0;transform:translate(-50%,16px)}to{opacity:1;transform:translate(-50%,0)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-3deg) scale(1.02)}75%{transform:rotate(3deg) scale(1.02)}}
+@keyframes slideIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion: reduce){[data-blob]{animation:none !important}[data-reveal],[data-word],[data-mark]{transition:none !important}[data-anim]{animation:none !important}}
+</style>
+</helmet>
+
+<div style="position:relative;min-height:100vh;overflow:hidden;">
+  <div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none;z-index:0;">
+    <div data-blob="1" style="position:absolute;top:-120px;right:-140px;width:380px;height:350px;background:#FECC32;opacity:0.3;animation:blobA 38s ease-in-out infinite;"></div>
+    <div data-blob="2" style="position:absolute;top:36%;left:-180px;width:400px;height:370px;background:#FFF6DC;opacity:0.5;animation:blobB 46s ease-in-out infinite;"></div>
+    <div data-blob="3" style="position:absolute;bottom:-100px;right:-140px;width:340px;height:320px;background:#FECC32;opacity:0.25;animation:blobC 42s ease-in-out infinite;"></div>
+  </div>
+
+  <main data-screen-label="Hack 4" style="position:relative;z-index:1;max-width:760px;margin:0 auto;padding:28px 24px 120px;display:flex;flex-direction:column;gap:80px;">
+    <header style="display:flex;flex-direction:column;gap:24px;">
+      <div data-reveal="1" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:24px;">
+        <a href="./Uebersicht.dc.html" aria-label="House of Future Skills, zur Übersicht" style="display:inline-flex;align-items:center;min-height:44px;text-decoration:none;"><img src="./assets/logo-hofs.svg" alt="House of Future Skills" style="height:40px;width:auto;display:block;"></a>
+        <span style="font-size:15px;font-weight:600;color:#4F5466;">Happy Meeting · Hack 4 von 13</span>
+      </div>
+      <h2 data-reveal="1" data-headline="1" style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(32px,7vw,40px);line-height:1.15;letter-spacing:-0.01em;text-wrap:pretty;">Nicht ohne meine <span data-mark="1" style="background-image:linear-gradient(#FECC32,#FECC32);background-repeat:no-repeat;background-position:0 92%;background-size:100% 52%;border-radius:0.35em 0.15em 0.45em 0.2em / 0.3em 0.5em 0.25em 0.45em;padding:0 0.14em;margin:0 -0.06em;-webkit-box-decoration-break:clone;box-decoration-break:clone;">Agenda</span>.</h2>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.5;color:#1C2236;max-width:560px;text-wrap:pretty;">Wie lange brauchst du, um das Ziel deines nächsten Meetings zu nennen? Länger als zehn Sekunden? Dann lohnt sich dieser Hack gleich doppelt.</p>
+    </header>
+
+    <section style="display:grid;grid-template-columns:minmax(0,1fr);gap:20px;">
+      <h3 data-reveal="1" style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Der Hack in Kürze</h3>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.6;text-wrap:pretty;max-width:620px;">Eine Agenda ist kein Formular. Sie ist die Entscheidung, warum ihr euch trefft und was am Ende erreicht sein soll. Wer die Welt in sieben Tagen erschafft, hat vorher einen Plan gemacht.</p>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.6;text-wrap:pretty;max-width:620px;">Hier baust du in sieben Minuten eine Agenda für ein echtes Meeting und kopierst sie in die Einladung. Dann wissen alle, worum es geht und was sie mitbringen sollen.</p>
+    </section>
+
+
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:20px;">
+      <h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">1. Das Meeting</h3>
+      <p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Der Titel ist das Erste, was alle in der Einladung sehen. Ein vielversprechender Name sagt schon, worum es geht, und macht Lust zu kommen. «Weekly» oder «Abstimmung» schaffen das nicht.</p>
+      <div style="display:flex;gap:12px;align-items:flex-end;">
+        <label style="display:flex;flex-direction:column;gap:8px;flex:1;min-width:0;"><span style="font-size:15px;font-weight:600;color:#4F5466;">Titel</span><input type="text" data-fill="1" value="{{ title }}" onChange="{{ setTitle }}" placeholder=" " style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6"></label>
+        <label style="display:flex;flex-direction:column;gap:8px;flex:none;width:96px;"><span style="font-size:15px;font-weight:600;color:#4F5466;">Min.</span><input type="number" min="5" step="5" data-fill="1" value="{{ duration }}" onChange="{{ setDuration }}" placeholder=" " style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6"></label>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;"><button type="button" onClick="{{ useTitle0 }}" style="display:inline-flex;align-items:center;padding:6px 12px;min-height:36px;border-radius:99px;border:1.5px dashed #CEDFF8;background:transparent;font-size:13px;line-height:1.35;color:#4F5466;cursor:pointer;text-align:left;font-family:inherit;" style-hover="border-color:#FECC32;color:#1C2236">+ Wir legen die Roadmap für Q4 fest</button><button type="button" onClick="{{ useTitle1 }}" style="display:inline-flex;align-items:center;padding:6px 12px;min-height:36px;border-radius:99px;border:1.5px dashed #CEDFF8;background:transparent;font-size:13px;line-height:1.35;color:#4F5466;cursor:pointer;text-align:left;font-family:inherit;" style-hover="border-color:#FECC32;color:#1C2236">+ Drei Ideen für den Kundenanlass</button><button type="button" onClick="{{ useTitle2 }}" style="display:inline-flex;align-items:center;padding:6px 12px;min-height:36px;border-radius:99px;border:1.5px dashed #CEDFF8;background:transparent;font-size:13px;line-height:1.35;color:#4F5466;cursor:pointer;text-align:left;font-family:inherit;" style-hover="border-color:#FECC32;color:#1C2236">+ Startklar fürs Projekt Atlas</button></div>
+    </section>
+
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:20px;">
+      <h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">2. Ziele</h3>
+      <p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Wofür trefft ihr euch? Wähle aus, was passt, und werde dann konkret: Was liegt am Ende des Meetings auf dem Tisch? Die Probe: Kann man danach mit Ja oder Nein sagen, ob ihr es erreicht habt?</p>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;"><button type="button" onClick="{{ goalChip0.pick }}" aria-pressed="{{ goalChip0.sel }}" style="display:inline-flex;align-items:center;padding:6px 12px;min-height:36px;border-radius:99px;border:1.5px dashed {{ goalChip0.border }};background:{{ goalChip0.bg }};font-size:13px;line-height:1.35;color:#1C2236;cursor:pointer;text-align:left;font-family:inherit;transition:all 0.25s;" style-hover="border-color:#FECC32">Alle auf den gleichen Stand bringen</button><button type="button" onClick="{{ goalChip1.pick }}" aria-pressed="{{ goalChip1.sel }}" style="display:inline-flex;align-items:center;padding:6px 12px;min-height:36px;border-radius:99px;border:1.5px dashed {{ goalChip1.border }};background:{{ goalChip1.bg }};font-size:13px;line-height:1.35;color:#1C2236;cursor:pointer;text-align:left;font-family:inherit;transition:all 0.25s;" style-hover="border-color:#FECC32">Ein Problem gemeinsam lösen</button><button type="button" onClick="{{ goalChip2.pick }}" aria-pressed="{{ goalChip2.sel }}" style="display:inline-flex;align-items:center;padding:6px 12px;min-height:36px;border-radius:99px;border:1.5px dashed {{ goalChip2.border }};background:{{ goalChip2.bg }};font-size:13px;line-height:1.35;color:#1C2236;cursor:pointer;text-align:left;font-family:inherit;transition:all 0.25s;" style-hover="border-color:#FECC32">Zusammenarbeit verbessern</button><button type="button" onClick="{{ goalChip3.pick }}" aria-pressed="{{ goalChip3.sel }}" style="display:inline-flex;align-items:center;padding:6px 12px;min-height:36px;border-radius:99px;border:1.5px dashed {{ goalChip3.border }};background:{{ goalChip3.bg }};font-size:13px;line-height:1.35;color:#1C2236;cursor:pointer;text-align:left;font-family:inherit;transition:all 0.25s;" style-hover="border-color:#FECC32">Vision und Strategie festlegen</button><button type="button" onClick="{{ goalChip4.pick }}" aria-pressed="{{ goalChip4.sel }}" style="display:inline-flex;align-items:center;padding:6px 12px;min-height:36px;border-radius:99px;border:1.5px dashed {{ goalChip4.border }};background:{{ goalChip4.bg }};font-size:13px;line-height:1.35;color:#1C2236;cursor:pointer;text-align:left;font-family:inherit;transition:all 0.25s;" style-hover="border-color:#FECC32">Beziehungen stärken</button><button type="button" onClick="{{ goalChip5.pick }}" aria-pressed="{{ goalChip5.sel }}" style="display:inline-flex;align-items:center;padding:6px 12px;min-height:36px;border-radius:99px;border:1.5px dashed {{ goalChip5.border }};background:{{ goalChip5.bg }};font-size:13px;line-height:1.35;color:#1C2236;cursor:pointer;text-align:left;font-family:inherit;transition:all 0.25s;" style-hover="border-color:#FECC32">Spannungen und Konflikte besprechbar machen</button></div>
+      <div style="display:flex;flex-direction:column;gap:14px;">
+        <sc-for list="{{ goalRows }}" as="g" hint-placeholder-count="0"><div style="display:flex;align-items:flex-end;gap:8px;">
+          <label style="display:flex;flex-direction:column;gap:8px;flex:1;min-width:0;"><span style="font-size:15px;font-weight:600;color:#4F5466;text-wrap:pretty;">{{ g.label }}</span><input type="text" data-ph="1" data-goal="{{ g.id }}" value="{{ g.text }}" onChange="{{ g.set }}" placeholder="Ergänze hier: Was heisst das konkret für euer Meeting?" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6"></label>
+          <button type="button" onClick="{{ g.remove }}" aria-label="Ziel entfernen" style="flex:none;width:44px;height:44px;margin-bottom:2px;border-radius:50%;border:none;background:#F3F3F3;color:#1C2236;font-size:18px;cursor:pointer;">×</button>
+        </div></sc-for>
+      </div>
+      <div><button type="button" onClick="{{ addGoal }}" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 18px;min-height:44px;border-radius:99px;border:2px solid #CEDFF8;background:transparent;color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:transform 0.2s,background 0.3s;">+ Weiteres Ziel</button></div>
+    </section>
+
+        <section style="display:flex;flex-direction:column;gap:20px;">
+      <h3 data-reveal="1" style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">3. Agendapunkte</h3>
+      <p data-reveal="1" style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Jeder Punkt bekommt eine geschätzte Zeit. Nicht, dass am Ende noch die halbe Agenda übrig ist.</p>
+      <p data-reveal="1" style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Formuliere aktiv: Statt «Marketing» lieber «Entscheidung über Werbebudget Q4».</p>
+      <div style="display:flex;flex-direction:column;gap:10px;">
+        <sc-for list="{{ rows }}" as="r" hint-placeholder-count="0"><div draggable="true" onDragStart="{{ r.dragStart }}" onDragOver="{{ r.dragOver }}" onDrop="{{ r.drop }}" style="display:flex;align-items:center;gap:6px;padding:10px 10px;border-radius:16px;border:2px solid #F3F3F3;background:#FFFFFF;">
+  <span aria-hidden="true" style="cursor:grab;color:#4F5466;font-size:16px;padding:0 2px;flex:none;letter-spacing:-2px;">⋮⋮</span>
+  <div style="display:flex;flex-direction:column;gap:2px;flex:none;"><button type="button" onClick="{{ r.up }}" aria-label="Nach oben" style="width:28px;height:22px;border:none;background:none;color:#4F5466;cursor:pointer;font-size:15px;line-height:1;padding:0;">▲</button><button type="button" onClick="{{ r.down }}" aria-label="Nach unten" style="width:28px;height:22px;border:none;background:none;color:#4F5466;cursor:pointer;font-size:15px;line-height:1;padding:0;">▼</button></div>
+  <div style="display:flex;flex-wrap:wrap;gap:8px;flex:1;min-width:0;">
+    <input type="text" value="{{ r.title }}" onChange="{{ r.setTitle }}" data-ph="1" placeholder="Thema" aria-label="Thema" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;flex:1 1 150px;width:auto;min-height:44px;padding:10px 12px;" style-focus="border-color:#50BDC6">
+    <input type="number" min="0" value="{{ r.min }}" onChange="{{ r.setMin }}" data-ph="1" placeholder="Min." aria-label="Minuten" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;flex:0 0 76px;width:auto;min-height:44px;padding:10px 12px;" style-focus="border-color:#50BDC6">
+    <input type="text" value="{{ r.who }}" onChange="{{ r.setWho }}" data-ph="1" placeholder="Verantwortlich" aria-label="Verantwortlich" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;flex:1 1 130px;width:auto;min-height:44px;padding:10px 12px;" style-focus="border-color:#50BDC6">
+  </div>
+  <button type="button" onClick="{{ r.remove }}" aria-label="Löschen" style="flex:none;width:44px;height:44px;border-radius:50%;border:none;background:#F3F3F3;color:#1C2236;font-size:18px;cursor:pointer;">×</button>
+</div></sc-for>
+      </div>
+      <div data-reveal="1"><button type="button" onClick="{{ addItem }}" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 18px;min-height:44px;border-radius:99px;border:2px solid #CEDFF8;background:transparent;color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:transform 0.2s,background 0.3s;">+ Thema</button></div>
+      <div data-reveal="1" style="display:flex;flex-direction:column;gap:10px;">
+        <div style="display:flex;justify-content:space-between;gap:12px;font-size:15px;font-weight:600;color:#4F5466;"><span>Geplant: {{ planned }} Min.</span><span>Verfügbar: {{ available }} Min.</span></div>
+        <div style="width:100%;height:10px;border-radius:99px;background:#F3F3F3;overflow:hidden;"><div style="height:100%;border-radius:99px;background:{{ barColor }};width:{{ barPct }}%;transition:width 0.5s cubic-bezier(.2,.8,.2,1),background 0.3s;"></div></div>
+        <p style="margin:0;font-size:15px;font-weight:600;color:{{ barColor }};">{{ barText }}</p>
+        <sc-if value="{{ endHint }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;text-wrap:pretty;">Always have the end in mind. Das Wichtigste gehört nicht ans Ende.</p></sc-if>
+      </div>
+    </section>
+
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:20px;">
+      <h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">4. Vorab schicken</h3>
+      <p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Alle bekommen die Agenda mit genügend Vorlauf. Am einfachsten gleich mit der Einladung.</p>
+      <button type="button" role="switch" aria-checked="{{ sendT.on }}" onClick="{{ toggleSend }}" style="display:flex;align-items:center;gap:14px;background:none;border:none;padding:6px 0;cursor:pointer;text-align:left;min-height:44px;color:#1C2236;font-size:16px;font-family:inherit;line-height:1.4;">
+  <span style="position:relative;flex:none;width:48px;height:26px;border-radius:99px;background:{{ sendT.bg }};transition:background 0.3s;"><span style="position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#FFFFFF;transform:{{ sendT.knob }};transition:transform 0.3s;"></span></span>
+  <span>Ich schicke die Agenda mit der Einladung.</span></button>
+    </section>
+
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:20px;">
+      <h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">5. Vorlage fürs Team</h3>
+      <p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Erstelle eine Vorlage und stelle sie deinem Team zur Verfügung. So startet niemand mehr bei null, und gute Agenden werden zur Gewohnheit.</p>
+      <div><button type="button" onClick="{{ copyTemplate }}" data-copy-tpl="1" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 18px;min-height:44px;border-radius:99px;border:2px solid #CEDFF8;background:transparent;color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:transform 0.2s,background 0.3s;" style-hover="transform:translateY(-2px)">Leere Vorlage kopieren</button></div>
+    </section>
+
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:16px;padding:36px;border-radius:14px;background:#1C2236;color:#FFFFFF;"><h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;color:#CEDFF8;">Deine Agenda</h3>
+      <pre style="margin:0;white-space:pre-wrap;font-family:inherit;font-size:16px;line-height:1.65;color:#FFFFFF;">{{ agendaText }}</pre>
+      <div><button type="button" onClick="{{ copyAgenda }}" data-copy="1" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;min-height:44px;border-radius:99px;border:none;background:#50BDC6;color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:transform 0.2s,background 0.3s,opacity 0.3s;" style-hover="transform:translateY(-2px)">Agenda kopieren</button></div></section>
+
+    <sc-if value="{{ copied }}" hint-placeholder-val="{{ false }}"><section data-reveal="1" style="display:flex;flex-direction:column;gap:24px;padding:40px 36px;border-radius:14px;background:#FFF6DC;border:2px solid #FECC32;">
+  
+  <p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Geschafft. Was nimmst du aus dieser Übung für deine nächste Einladung mit?</p>
+  <textarea value="{{ note }}" onChange="{{ setNote }}" rows="3" data-fill="1" placeholder="Schreibe hier deinen Merksatz …" aria-label="Dein Merksatz" style="width:100%;padding:14px 16px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.5;color:#1C2236;outline:none;resize:vertical;font-family:inherit;" style-focus="border-color:#50BDC6"></textarea>
+  </section></sc-if>
+    <div style="display:flex;justify-content:flex-end;"><button type="button" onClick="{{ clear }}" style="background:none;border:none;padding:8px 0;min-height:44px;font-size:15px;color:#4F5466;cursor:pointer;text-decoration:underline;font-family:inherit;">Zurücksetzen</button></div>
+  </main>
+
+  <sc-if value="{{ toastVisible }}" hint-placeholder-val="{{ false }}">
+    <div role="status" data-om-ignore="true" style="position:fixed;left:50%;bottom:32px;transform:translateX(-50%);z-index:50;padding:14px 22px;border-radius:99px;background:#1C2236;color:#FFFFFF;font-size:16px;font-weight:600;box-shadow:0 12px 32px rgba(28,34,54,0.25);animation:toastIn 0.35s cubic-bezier(.2,.8,.2,1);max-width:calc(100vw - 32px);text-align:center;line-height:1.35;">{{ toastText }}</div>
+  </sc-if>
+  <canvas ref="{{ canvasRef }}" aria-hidden="true" data-om-ignore="true" inert="" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40;"></canvas>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;autoCheckout&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Verhalten&quot;},&quot;confettiIntensity&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:1,&quot;min&quot;:0.3,&quot;max&quot;:2.5,&quot;step&quot;:0.1,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Verhalten&quot;}}">
+const KEY = 'hof-hack4'; const PERSIST = ['title', 'duration', 'primary', 'secondary', 'purpose', 'items', 'send', 'copied', 'note', 'goalToasted', 'goals'];
+const GOALS = ["Alle auf den gleichen Stand bringen","Ein komplexes Problem gemeinsam lösen","Die Zusammenarbeit effektiver gestalten","Für eine klare Ausrichtung der gemeinsamen Arbeit sorgen","Das Wir-Gefühl stärken","Meinungsverschiedenheiten und Konflikte besprechbar machen"];
+const uid = () => Math.random().toString(36).slice(2, 9);
+const PURPOSES = ['Informationsaustausch', 'Entscheidung', 'Brainstorming', 'Status-Update', 'Kick-off', 'Projektplanung', 'Strategie', 'Feedback', 'Workshop', 'Kennenlernen', 'Onboarding', 'Schulung', 'Präsentation', 'Jour fixe', 'Budget und Finanzen', 'Hybrid'];
+class Component extends DCLogic {
+  state = { goals: [], title: '', duration: '', primary: '', secondary: null, purpose: null, items: [], send: false, copied: false, note: '', goalHint: false, goalToasted: false };
+
+  canvasRef = React.createRef();
+  componentDidMount() { import('./hack-shared.js').then((HM) => { this.HM = HM; HM.boot(this, KEY, PERSIST); document.documentElement.lang = 'de-CH'; HM.drawMarks && HM.drawMarks(); this.onBoot && this.onBoot(); }); }
+  componentDidUpdate() { this.reveal && this.reveal(); }
+  componentWillUnmount() { clearInterval(this._iv); clearTimeout(this._tt); }
+  save(p, cb) { this.setState(p, cb); }
+  toast() {} burstEl() {} rain() {} copy() {}
+  tg(on) { return { on: !!on, bg: on ? '#50BDC6' : '#CEDFF8', knob: on ? 'translateX(22px)' : 'translateX(0)' }; }
+  chips(options, selected, pick, tone) {
+    const on = tone === 'yel' ? { bg: '#FECC32', border: '#FECC32' } : tone === 'ora' ? { bg: '#F3978E', border: '#EF774E' } : { bg: '#A6E2E4', border: '#50BDC6' };
+    return options.map((o) => { const obj = typeof o === 'object' ? o : { value: o, label: o }; const sel = Array.isArray(selected) ? selected.includes(obj.value) : selected === obj.value;
+      return { title: '', ...obj, sel, bg: sel ? on.bg : '#FFFFFF', border: sel ? on.border : '#CEDFF8', pick: () => pick(obj.value) }; });
+  }
+  acc(list, openId, doneMap, toggleOpen) {
+    return list.map((it, i) => { const d = !!(doneMap && doneMap[it.id]), isOpen = openId === it.id; return { ...it, num: it.num || ('0' + (i + 1)), done: d, isOpen,
+      bg: d ? '#A6E2E4' : '#FFFFFF', border: d ? '#50BDC6' : isOpen ? '#CEDFF8' : '#F3F3F3', shadow: isOpen ? '0 16px 40px rgba(28,34,54,0.10)' : 'none',
+      checkBg: d ? '#50BDC6' : 'transparent', checkBorder: d ? '#50BDC6' : '#CEDFF8', mark: d ? '✓' : '',
+      chevron: isOpen ? 'rotate(225deg) translate(-2px,-2px)' : 'rotate(45deg) translate(-2px,-2px)', rows: isOpen ? '1fr' : '0fr',
+      open: () => toggleOpen(isOpen ? null : it.id) }; });
+  }
+  common() { return { toastVisible: !!this.state.toast, toastText: this.state.toast || '', canvasRef: this.canvasRef, note: this.state.note || '', setNote: (e) => this.save({ note: e.target.value }) }; }
+  ev(key, transform) { return (e) => { const v = transform ? transform(e.target.value) : e.target.value; this.save({ [key]: v }); }; }
+  move(list, from, to) { const a = list.slice(); const [it] = a.splice(from, 1); a.splice(to, 0, it); return a; }
+  dragProps(listKey, idx) { return {
+    dragStart: (e) => { this._drag = idx; try { e.dataTransfer.effectAllowed = 'move'; e.dataTransfer.setData('text/plain', String(idx)); } catch (x) {} },
+    dragOver: (e) => { e.preventDefault(); },
+    drop: (e) => { e.preventDefault(); const from = this._drag; if (from == null || from === idx) return; this.save({ [listKey]: this.move(this.state[listKey], from, idx) }); this._drag = null; },
+    up: () => { if (idx > 0) this.save({ [listKey]: this.move(this.state[listKey], idx, idx - 1) }); },
+    down: () => { const l = this.state[listKey]; if (idx < l.length - 1) this.save({ [listKey]: this.move(this.state[listKey], idx, idx + 1) }); },
+  }; }
+
+  focusGoal(id) { setTimeout(() => { const el = document.querySelector('[data-goal="' + id + '"]'); if (el) el.focus({ preventScroll: false }); }, 60); }
+  goalFocus() { clearTimeout(this._gT); this._gT = setTimeout(() => { if (!this.state.primary) this.setState({ goalHint: true }); }, 15000); }
+  goalBlur() { clearTimeout(this._gT); if (this.state.primary.trim() && !this.state.goalToasted) { this.toast('Ziel steht. Der Rest ist Planung.'); this.save({ goalToasted: true }); } }
+  planned(items) { return (items || this.state.items).reduce((a, it) => a + (parseInt(it.min, 10) || 0), 0); }
+  fits(items) { const d = parseInt(this.state.duration, 10) || 0; const p = this.planned(items); return d > 0 && p > 0 && p <= d; }
+  saveItems(items) { const before = this.fits(); this.save({ items }, () => { if (!before && this.fits()) this.toast('Zeit im Griff.'); }); }
+  addItem() {
+    const items = this.state.items.slice(); const blank = { id: uid(), title: '', min: '', who: '' };
+    if (items.length === 0 && (this.props.autoCheckout ?? true)) { items.push(blank, { id: uid(), title: 'Check-out', min: '5', who: '' }); }
+    else if (items.length && items[items.length - 1].title === 'Check-out') items.splice(items.length - 1, 0, blank);
+    else items.push(blank);
+    this.saveItems(items);
+  }
+  agendaText() {
+    const s = this.state, L = [];
+    L.push((s.title.trim() || 'Meeting') + (s.duration ? ' · ' + s.duration + ' Minuten' : ''));
+    const gl = (s.goals || []).map((g) => g.preset ? g.preset + (g.text.trim() ? ': ' + g.text.trim() : '') : g.text.trim()).filter(Boolean);
+    if (gl.length === 1) L.push('Ziel: ' + gl[0]); else if (gl.length) { L.push('', 'Ziele'); gl.forEach((g) => L.push('• ' + g)); }
+    const its = s.items.filter((i) => i.title.trim());
+    if (its.length) { L.push('', 'Agenda'); its.forEach((it, i) => L.push((i + 1) + '. ' + it.title.trim() + (it.min ? ' · ' + it.min + ' Min.' : '') + (it.who.trim() ? ' · ' + it.who.trim() : ''))); }
+    if (s.send) L.push('', 'Bitte lest die Agenda vorab. Fragen dazu gerne vor dem Meeting.');
+    return L.join('\n');
+  }
+  renderVals0() {
+    const s = this.state, d = parseInt(s.duration, 10) || 0, p = this.planned(), diff = d - p;
+    let barColor = '#4F5466', barText = p + ' Minuten geplant. Trage oben die Gesamtdauer ein.';
+    if (d > 0 && p > 0) { if (diff > 0) { barColor = '#50BDC6'; barText = diff + ' Minuten Puffer für Diskussion und Fragen. Gut.'; } else if (diff === 0) { barColor = '#FECC32'; barText = 'Auf die Minute. Mutig.'; } else { barColor = '#EF774E'; barText = (-diff) + ' Minuten zu viel. Streichen oder das Meeting verlängern?'; } }
+    else if (d > 0) barText = 'Noch keine Punkte. ' + d + ' Minuten warten.';
+    const core = s.items.filter((i) => i.title !== 'Check-out' && i.title.trim());
+    let endHint = false;
+    if (core.length >= 2) { const mx = Math.max(...core.map((i) => parseInt(i.min, 10) || 0)); const last = core[core.length - 1]; endHint = mx > 0 && (parseInt(last.min, 10) || 0) === mx && core.filter((i) => (parseInt(i.min, 10) || 0) === mx).length === 1; }
+    const list = (this.props.purposeList ?? 'lang') === 'kurz' ? PURPOSES.slice(0, 6) : PURPOSES;
+    const upd = (id, k, v) => this.saveItems(s.items.map((i) => i.id === id ? { ...i, [k]: v } : i));
+    return { ...this.common(), title: s.title, setTitle: this.ev('title'), useTitle0: () => this.save({ title: "Wir legen die Roadmap für Q4 fest" }), useTitle1: () => this.save({ title: "Drei Ideen für den Kundenanlass" }), useTitle2: () => this.save({ title: "Startklar fürs Projekt Atlas" }), duration: s.duration, setDuration: this.ev('duration'),
+      useGoal0: () => this.save({ primary: "Wir entscheiden, welcher Anbieter den Auftrag bekommt.", goalHint: false }), useGoal1: () => this.save({ primary: "Alle kennen die drei Prioritäten fürs nächste Quartal.", goalHint: false }), useGoal2: () => this.save({ primary: "Wir haben fünf Ideen für den Kundenanlass gesammelt.", goalHint: false }),
+      ...Object.fromEntries(GOALS.map((t, i) => { const sel = (s.goals || []).some((g) => g.preset === t); return ['goalChip' + i, { sel, bg: sel ? '#A6E2E4' : 'transparent', border: sel ? '#50BDC6' : '#CEDFF8', pick: () => { if (sel) { this.save({ goals: s.goals.filter((g) => g.preset !== t) }); return; } const id = uid(); this.save({ goals: [...(s.goals || []), { id, preset: t, text: '' }] }, () => this.focusGoal(id)); } }]; })),
+      goalRows: (s.goals || []).map((g) => ({ id: g.id, label: g.preset || 'Weiteres Ziel', text: g.text, set: (e) => this.save({ goals: s.goals.map((x) => x.id === g.id ? { ...x, text: e.target.value } : x) }), remove: () => this.save({ goals: s.goals.filter((x) => x.id !== g.id) }) })),
+      addGoal: () => { const id = uid(); this.save({ goals: [...(s.goals || []), { id, preset: null, text: '' }] }, () => this.focusGoal(id)); },
+      primary: s.primary, setPrimary: (e) => this.save({ primary: e.target.value, goalHint: false }), goalFocus: () => this.goalFocus(), goalBlur: () => this.goalBlur(), goalHint: s.goalHint && !s.primary,
+      hasSecondary: s.secondary !== null, noSecondary: s.secondary === null, secondary: s.secondary || '', setSecondary: this.ev('secondary'), addSecondary: () => this.save({ secondary: '' }),
+      purposeChips: this.chips(list, s.purpose, (v) => { this.save({ purpose: s.purpose === v ? null : v }); if (v === 'Status-Update' && s.purpose !== v) this.toast('Oder doch eine Mail? ; )'); }),
+      rows: s.items.map((it, idx) => ({ ...it, ...this.dragProps('items', idx), setTitle: (e) => upd(it.id, 'title', e.target.value), setMin: (e) => upd(it.id, 'min', e.target.value), setWho: (e) => upd(it.id, 'who', e.target.value), remove: () => this.saveItems(s.items.filter((i) => i.id !== it.id)) })),
+      addItem: () => this.addItem(), planned: p, available: d || '–', barColor, barText, barPct: d > 0 ? Math.min(100, Math.round(p / d * 100)) : 0, endHint,
+      sendT: this.tg(s.send), toggleSend: () => { this.save({ send: !s.send }); if (!s.send) this.toast('Notiert. Alle wissen vorher Bescheid.'); },
+      copyTemplate: () => this.copy('Titel: \nDauer:  Min.\nZiele: \n\nAgenda\n1. Thema · Min. · Verantwortlich\n2. Thema · Min. · Verantwortlich\n3. Thema · Min. · Verantwortlich', 'Vorlage kopiert. Ab ins Team-Laufwerk.').then((ok) => { if (ok) this.burstEl('[data-copy-tpl]'); }),
+      agendaText: this.agendaText(), copyAgenda: () => this.copy(this.agendaText(), 'Ab in die Einladung.').then((ok) => { if (ok) { this.burstEl('[data-copy]'); this.save({ copied: true }); } }),
+      copied: s.copied, clear: () => this.save({ goals: [], title: '', duration: '', primary: '', secondary: null, purpose: null, items: [], send: false, copied: false, note: '', goalHint: false, goalToasted: false }) };
+  }
+  renderVals() { const v = this.renderVals0(); for (const k of ["purposeChips"]) { (v[k] || []).forEach((it, i) => { v[k + '_' + i] = { _ok: true, ...it }; }); } return v; }
+}
+</script>
+</body>
+</html>

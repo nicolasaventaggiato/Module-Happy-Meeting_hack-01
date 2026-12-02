@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Hack 7 · Stell mal auf Betriebstemperatur · House of Future Skills</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;padding:0;background:#FFFFFF;color:#1C2236;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#1C2236;text-decoration:underline;text-decoration-color:#FECC32;text-decoration-thickness:2px}
+a:hover{color:#EF774E}
+textarea,button,input{font-family:inherit}
+button:disabled{opacity:0.45;cursor:not-allowed}
+input::placeholder,textarea::placeholder{color:#4F5466}
+@keyframes blobA{0%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:58% 42% 61% 39%/45% 55% 45% 55%}25%{transform:translate(-220px,120px) rotate(25deg) scale(1.25,0.85);border-radius:30% 70% 40% 60%/65% 30% 70% 35%}50%{transform:translate(-380px,320px) rotate(50deg) scale(0.9,1.2);border-radius:70% 30% 65% 35%/35% 70% 30% 65%}75%{transform:translate(-160px,420px) rotate(20deg) scale(1.15);border-radius:45% 55% 30% 70%/60% 40% 60% 40%}100%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:58% 42% 61% 39%/45% 55% 45% 55%}}
+@keyframes blobB{0%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:45% 55% 52% 48%/55% 45% 55% 45%}25%{transform:translate(260px,-180px) rotate(-30deg) scale(0.85,1.3);border-radius:70% 30% 35% 65%/40% 70% 30% 60%}50%{transform:translate(480px,-80px) rotate(-55deg) scale(1.3,0.9);border-radius:35% 65% 70% 30%/65% 35% 65% 35%}75%{transform:translate(220px,180px) rotate(-15deg) scale(1.1);border-radius:60% 40% 30% 70%/30% 60% 40% 70%}100%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:45% 55% 52% 48%/55% 45% 55% 45%}}
+@keyframes blobC{0%{transform:translate(0,0) scale(1) rotate(0deg);border-radius:50% 50% 40% 60%/55% 40% 60% 45%}25%{transform:translate(-200px,-260px) scale(1.3,0.8) rotate(35deg);border-radius:30% 70% 60% 40%/70% 30% 70% 30%}50%{transform:translate(-420px,-380px) scale(0.85,1.25) rotate(70deg);border-radius:65% 35% 30% 70%/40% 65% 35% 60%}75%{transform:translate(-240px,-120px) scale(1.2) rotate(30deg);border-radius:40% 60% 70% 30%/60% 40% 60% 40%}100%{transform:translate(0,0) scale(1) rotate(0deg);border-radius:50% 50% 40% 60%/55% 40% 60% 45%}}
+@keyframes toastIn{from{opacity:0;transform:translate(-50%,16px)}to{opacity:1;transform:translate(-50%,0)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-3deg) scale(1.02)}75%{transform:rotate(3deg) scale(1.02)}}
+@keyframes slideIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion: reduce){[data-blob]{animation:none !important}[data-reveal],[data-word],[data-mark]{transition:none !important}[data-anim]{animation:none !important}}
+</style>
+</helmet>
+
+<div style="position:relative;min-height:100vh;overflow:hidden;">
+  <div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none;z-index:0;">
+    <div data-blob="1" style="position:absolute;top:-120px;right:-140px;width:380px;height:350px;background:#A6E2E4;opacity:0.3;animation:blobA 38s ease-in-out infinite;"></div>
+    <div data-blob="2" style="position:absolute;top:36%;left:-180px;width:400px;height:370px;background:#50BDC6;opacity:0.18;animation:blobB 46s ease-in-out infinite;"></div>
+    <div data-blob="3" style="position:absolute;bottom:-100px;right:-140px;width:340px;height:320px;background:#A6E2E4;opacity:0.25;animation:blobC 42s ease-in-out infinite;"></div>
+  </div>
+
+  <main data-screen-label="Hack 7" style="position:relative;z-index:1;max-width:760px;margin:0 auto;padding:28px 24px 120px;display:flex;flex-direction:column;gap:80px;">
+    <header style="display:flex;flex-direction:column;gap:24px;">
+      <div data-reveal="1" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:24px;">
+        <a href="./Uebersicht.dc.html" aria-label="House of Future Skills, zur Übersicht" style="display:inline-flex;align-items:center;min-height:44px;text-decoration:none;"><img src="./assets/logo-hofs.svg" alt="House of Future Skills" style="height:40px;width:auto;display:block;"></a>
+        <span style="font-size:15px;font-weight:600;color:#4F5466;">Happy Meeting · Hack 7 von 13</span>
+      </div>
+      <h2 data-reveal="1" data-headline="1" style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(32px,7vw,40px);line-height:1.15;letter-spacing:-0.01em;text-wrap:pretty;">Warm-ups machen Meetings <span data-mark="1" style="background-image:linear-gradient(#FECC32,#FECC32);background-repeat:no-repeat;background-position:0 92%;background-size:100% 52%;border-radius:0.35em 0.15em 0.45em 0.2em / 0.3em 0.5em 0.25em 0.45em;padding:0 0.14em;margin:0 -0.06em;-webkit-box-decoration-break:clone;box-decoration-break:clone;">besser.</span></h2>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.5;color:#1C2236;max-width:560px;text-wrap:pretty;">Finde das Warm-up, das dein Meeting gerade braucht.</p>
+    </header>
+
+    <section style="display:grid;grid-template-columns:minmax(0,1fr);gap:20px;">
+      <h3 data-reveal="1" style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Der Hack in Kürze</h3>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.6;text-wrap:pretty;max-width:620px;">Ein Warm-up steigert Effektivität und Produktivität von Meetings. Das Zauberwort heisst: <strong style="font-weight:600;">drauf einlassen</strong>.</p>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.6;text-wrap:pretty;max-width:620px;">Wie im Sport gibt es für jeden Muskel die passende Übung. Diese Seite hilft dir, sie zu finden, und schickt dich mit einer konkreten Idee ins nächste Meeting.</p>
+    </section>
+
+
+
+
+    <sc-if value="{{ resultVisible }}" hint-placeholder-val="{{ false }}"><section data-anim="1" style="display:flex;flex-direction:column;gap:20px;animation:slideIn 0.5s cubic-bezier(.2,.8,.2,1);">
+      <sc-if value="{{ simple }}" hint-placeholder-val="{{ true }}"><div style="display:flex;flex-direction:column;gap:10px;">
+        <h3 style="margin:0;font-size:25px;font-weight:600;line-height:1.2;">Sechs Warm-ups zum Ausprobieren</h3>
+        <p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Jedes mit Anleitung. Suche dir eines für dein nächstes Meeting aus.</p>
+        <p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Warum sich die paar Minuten lohnen: Ein Warm-up schafft eine gute Stimmung für das, was ansteht. Wer wach und locker ist, kommt danach schneller zum Punkt.</p>
+      </div></sc-if>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(max(150px,30%),1fr));gap:12px;align-items:start;">
+        <sc-if value="{{ exercises_19._ok }}" hint-placeholder-val="{{ true }}"><div style="grid-column:{{ exercises_19.span }};display:flex;flex-direction:column;border-radius:22px;border:2px solid {{ exercises_19.border }};overflow:hidden;background:#FFFFFF;transition:border-color 0.3s;">
+          <div style="display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:104px;padding:14px;background:rgba(239,119,78,0.35);"><span style="font-size:13px;font-weight:600;">Icebreaker</span><h4 style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:22px;line-height:1.15;text-wrap:pretty;">Power Geste</h4></div>
+          <div style="display:flex;flex-direction:column;gap:10px;padding:4px 14px 14px;flex:1;">
+            <button type="button" onClick="{{ exercises_19.toggleSteps }}" aria-expanded="{{ exercises_19.stepsOpen }}" style="display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:44px;padding:0;border:none;background:none;color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;font-family:inherit;text-align:left;"><span>Anleitung</span><span style="font-size:20px;color:#4F5466;">{{ exercises_19.sign }}</span></button>
+            <sc-if value="{{ exercises_19.stepsOpen }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-size:15px;line-height:1.5;color:#1C2236;text-wrap:pretty;"><strong style="font-weight:600;">Wozu:</strong> Lockert die Runde und baut Hemmungen ab. Gut mit neuen Leuten.</p><p style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;">5 Min. · 4 bis 40 Personen · kein Material</p><ol style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.5;color:#1C2236;"><li style="text-wrap:pretty;">Stellt euch im Kreis auf.</li><li style="text-wrap:pretty;">Alle denken sich eine Geste mit passendem Geräusch aus.</li><li style="text-wrap:pretty;">Der Reihe nach macht jede Person ihre Geste vor, die anderen machen sie gemeinsam nach. Unbedingt mit Geräusch.</li></ol></sc-if>
+            <div style="margin-top:auto;"><button type="button" onClick="{{ exercises_19.take }}" disabled="{{ exercises_19.disabled }}" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;min-height:44px;border-radius:99px;border:none;background:#50BDC6;color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:transform 0.2s,background 0.3s,opacity 0.3s;background:{{ exercises_19.btnBg }};" style-hover="transform:translateY(-2px)">{{ exercises_19.btnLabel }}</button></div>
+          </div>
+        </div></sc-if>
+        <sc-if value="{{ exercises_9._ok }}" hint-placeholder-val="{{ true }}"><div style="grid-column:{{ exercises_9.span }};display:flex;flex-direction:column;border-radius:22px;border:2px solid {{ exercises_9.border }};overflow:hidden;background:#FFFFFF;transition:border-color 0.3s;">
+          <div style="display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:104px;padding:14px;background:rgba(243,151,142,0.5);"><span style="font-size:13px;font-weight:600;">Energie</span><h4 style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:22px;line-height:1.15;text-wrap:pretty;">Tiger, Samurai, Grossmutter</h4></div>
+          <div style="display:flex;flex-direction:column;gap:10px;padding:4px 14px 14px;flex:1;">
+            <button type="button" onClick="{{ exercises_9.toggleSteps }}" aria-expanded="{{ exercises_9.stepsOpen }}" style="display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:44px;padding:0;border:none;background:none;color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;font-family:inherit;text-align:left;"><span>Anleitung</span><span style="font-size:20px;color:#4F5466;">{{ exercises_9.sign }}</span></button>
+            <sc-if value="{{ exercises_9.stepsOpen }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-size:15px;line-height:1.5;color:#1C2236;text-wrap:pretty;"><strong style="font-weight:600;">Wozu:</strong> Das «Fenster aufmachen» für den Kopf. Bringt Energie in beide Gruppen.</p><p style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;">5 bis 10 Min. · 4 bis 20 Personen · kein Material</p><ol style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.5;color:#1C2236;"><li style="text-wrap:pretty;">Bildet zwei Gruppen.</li><li style="text-wrap:pretty;">Jede Gruppe spricht unter sich ab, welches Motiv sie gleich darstellt.</li><li style="text-wrap:pretty;">Auf Kommando drehen sich beide Gruppen um und stellen gleichzeitig ihr Motiv dar.</li></ol>
+  <p style="margin:0;font-size:15px;line-height:1.5;color:#1C2236;text-wrap:pretty;">Der Samurai schlägt den Tiger, der Tiger frisst die Grossmutter, und die Grossmutter schüchtert den Samurai ein.</p></sc-if>
+            <div style="margin-top:auto;"><button type="button" onClick="{{ exercises_9.take }}" disabled="{{ exercises_9.disabled }}" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;min-height:44px;border-radius:99px;border:none;background:#50BDC6;color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:transform 0.2s,background 0.3s,opacity 0.3s;background:{{ exercises_9.btnBg }};" style-hover="transform:translateY(-2px)">{{ exercises_9.btnLabel }}</button></div>
+          </div>
+        </div></sc-if>
+        <sc-if value="{{ exercises_20._ok }}" hint-placeholder-val="{{ true }}"><div style="grid-column:{{ exercises_20.span }};display:flex;flex-direction:column;border-radius:22px;border:2px solid {{ exercises_20.border }};overflow:hidden;background:#FFFFFF;transition:border-color 0.3s;">
+          <div style="display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:104px;padding:14px;background:rgba(166,226,228,0.5);"><span style="display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;font-weight:600;"><span>Teambuilding</span><span style="padding:2px 8px;border-radius:99px;background:#1C2236;color:#FFFFFF;font-size:12px;font-weight:600;white-space:nowrap;">Eher Workshop</span></span><h4 style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:22px;line-height:1.15;text-wrap:pretty;">Human Machine</h4></div>
+          <div style="display:flex;flex-direction:column;gap:10px;padding:4px 14px 14px;flex:1;">
+            <button type="button" onClick="{{ exercises_20.toggleSteps }}" aria-expanded="{{ exercises_20.stepsOpen }}" style="display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:44px;padding:0;border:none;background:none;color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;font-family:inherit;text-align:left;"><span>Anleitung</span><span style="font-size:20px;color:#4F5466;">{{ exercises_20.sign }}</span></button>
+            <sc-if value="{{ exercises_20.stepsOpen }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-size:15px;line-height:1.5;color:#1C2236;text-wrap:pretty;"><strong style="font-weight:600;">Wozu:</strong> Stärkt das Zusammenspiel. Die Gruppe muss sich ohne Worte abstimmen.</p><p style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;">10 bis 15 Min. · ab 8 Personen · Zettel mit Maschinen, zum Beispiel Pfandrücknahme-Maschine</p><ol style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.5;color:#1C2236;"><li style="text-wrap:pretty;">Teilt Gruppen ein und verteilt die Zettel verdeckt.</li><li style="text-wrap:pretty;">Jede Gruppe stellt ihre Maschine dar, ohne zu sprechen. Die anderen Gruppen erraten, welche es ist.</li><li style="text-wrap:pretty;">Alle machen dazu ihr eigenes Geräusch.</li></ol></sc-if>
+            <div style="margin-top:auto;"><button type="button" onClick="{{ exercises_20.take }}" disabled="{{ exercises_20.disabled }}" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;min-height:44px;border-radius:99px;border:none;background:#50BDC6;color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:transform 0.2s,background 0.3s,opacity 0.3s;background:{{ exercises_20.btnBg }};" style-hover="transform:translateY(-2px)">{{ exercises_20.btnLabel }}</button></div>
+          </div>
+        </div></sc-if>
+        <sc-if value="{{ exercises_21._ok }}" hint-placeholder-val="{{ true }}"><div style="grid-column:{{ exercises_21.span }};display:flex;flex-direction:column;border-radius:22px;border:2px solid {{ exercises_21.border }};overflow:hidden;background:#FFFFFF;transition:border-color 0.3s;">
+          <div style="display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:104px;padding:14px;background:rgba(254,204,50,0.5);"><span style="display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;font-weight:600;"><span>Kreativität</span><span style="padding:2px 8px;border-radius:99px;background:#1C2236;color:#FFFFFF;font-size:12px;font-weight:600;white-space:nowrap;">Eher Workshop</span></span><h4 style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:22px;line-height:1.15;text-wrap:pretty;">Äpfel zeichnen</h4></div>
+          <div style="display:flex;flex-direction:column;gap:10px;padding:4px 14px 14px;flex:1;">
+            <button type="button" onClick="{{ exercises_21.toggleSteps }}" aria-expanded="{{ exercises_21.stepsOpen }}" style="display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:44px;padding:0;border:none;background:none;color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;font-family:inherit;text-align:left;"><span>Anleitung</span><span style="font-size:20px;color:#4F5466;">{{ exercises_21.sign }}</span></button>
+            <sc-if value="{{ exercises_21.stepsOpen }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-size:15px;line-height:1.5;color:#1C2236;text-wrap:pretty;"><strong style="font-weight:600;">Wozu:</strong> Lässt die Gedanken aus der Kiste springen. Gut vor einem Brainstorming.</p><p style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;">10 bis 15 Min. · ab 8 Personen · Flipcharts und Stifte</p><ol style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.5;color:#1C2236;"><li style="text-wrap:pretty;">Teilt Gruppen ein, ein Flipchart pro Gruppe.</li><li style="text-wrap:pretty;">Stellt den Timer auf 2 Minuten.</li><li style="text-wrap:pretty;">Alle zeichnen nacheinander, was ihnen zum Thema Apfel in den Sinn kommt. Die Gruppe mit den meisten passenden Zeichnungen gewinnt.</li><li style="text-wrap:pretty;">Wählt nach Belieben weitere Begriffe.</li></ol></sc-if>
+            <div style="margin-top:auto;"><button type="button" onClick="{{ exercises_21.take }}" disabled="{{ exercises_21.disabled }}" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;min-height:44px;border-radius:99px;border:none;background:#50BDC6;color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:transform 0.2s,background 0.3s,opacity 0.3s;background:{{ exercises_21.btnBg }};" style-hover="transform:translateY(-2px)">{{ exercises_21.btnLabel }}</button></div>
+          </div>
+        </div></sc-if>
+        <sc-if value="{{ exercises_15._ok }}" hint-placeholder-val="{{ true }}"><div style="grid-column:{{ exercises_15.span }};display:flex;flex-direction:column;border-radius:22px;border:2px solid {{ exercises_15.border }};overflow:hidden;background:#FFFFFF;transition:border-color 0.3s;">
+          <div style="display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:104px;padding:14px;background:rgba(206,223,248,0.5);"><span style="font-size:13px;font-weight:600;">Empathie</span><h4 style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:22px;line-height:1.15;text-wrap:pretty;">Wahrheit oder Lüge</h4></div>
+          <div style="display:flex;flex-direction:column;gap:10px;padding:4px 14px 14px;flex:1;">
+            <button type="button" onClick="{{ exercises_15.toggleSteps }}" aria-expanded="{{ exercises_15.stepsOpen }}" style="display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:44px;padding:0;border:none;background:none;color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;font-family:inherit;text-align:left;"><span>Anleitung</span><span style="font-size:20px;color:#4F5466;">{{ exercises_15.sign }}</span></button>
+            <sc-if value="{{ exercises_15.stepsOpen }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-size:15px;line-height:1.5;color:#1C2236;text-wrap:pretty;"><strong style="font-weight:600;">Wozu:</strong> Ihr lernt euch besser kennen und hört einander genau zu.</p><p style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;">2 Min. pro Person · ab 4 Personen · kein Material</p><ol style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.5;color:#1C2236;"><li style="text-wrap:pretty;">Alle denken sich eine kuriose Geschichte aus und erzählen sie der Reihe nach (max. 2 Minuten).</li><li style="text-wrap:pretty;">Die anderen spekulieren laut, ob es Wahrheit oder Lüge ist.</li><li style="text-wrap:pretty;">Die erzählende Person löst auf.</li></ol></sc-if>
+            <div style="margin-top:auto;"><button type="button" onClick="{{ exercises_15.take }}" disabled="{{ exercises_15.disabled }}" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;min-height:44px;border-radius:99px;border:none;background:#50BDC6;color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:transform 0.2s,background 0.3s,opacity 0.3s;background:{{ exercises_15.btnBg }};" style-hover="transform:translateY(-2px)">{{ exercises_15.btnLabel }}</button></div>
+          </div>
+        </div></sc-if>
+        <sc-if value="{{ exercises_22._ok }}" hint-placeholder-val="{{ true }}"><div style="grid-column:{{ exercises_22.span }};display:flex;flex-direction:column;border-radius:22px;border:2px solid {{ exercises_22.border }};overflow:hidden;background:#FFFFFF;transition:border-color 0.3s;">
+          <div style="display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:104px;padding:14px;background:rgba(80,189,198,0.35);"><span style="font-size:13px;font-weight:600;">Fokus</span><h4 style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:22px;line-height:1.15;text-wrap:pretty;">Details</h4></div>
+          <div style="display:flex;flex-direction:column;gap:10px;padding:4px 14px 14px;flex:1;">
+            <button type="button" onClick="{{ exercises_22.toggleSteps }}" aria-expanded="{{ exercises_22.stepsOpen }}" style="display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:44px;padding:0;border:none;background:none;color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;font-family:inherit;text-align:left;"><span>Anleitung</span><span style="font-size:20px;color:#4F5466;">{{ exercises_22.sign }}</span></button>
+            <sc-if value="{{ exercises_22.stepsOpen }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-size:15px;line-height:1.5;color:#1C2236;text-wrap:pretty;"><strong style="font-weight:600;">Wozu:</strong> Schärft die Aufmerksamkeit für Details und für das Gegenüber.</p><p style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;">4 bis 10 Min. · ab 4 Personen · kein Material</p><ol style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.5;color:#1C2236;"><li style="text-wrap:pretty;">Bildet Zweiergruppen und stellt euch voreinander auf.</li><li style="text-wrap:pretty;">Dreht euch um und verändert heimlich drei Details an eurem Aussehen. Dreht euch zurück.</li><li style="text-wrap:pretty;">Erratet gegenseitig die Unterschiede.</li></ol></sc-if>
+            <div style="margin-top:auto;"><button type="button" onClick="{{ exercises_22.take }}" disabled="{{ exercises_22.disabled }}" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;min-height:44px;border-radius:99px;border:none;background:#50BDC6;color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:transform 0.2s,background 0.3s,opacity 0.3s;background:{{ exercises_22.btnBg }};" style-hover="transform:translateY(-2px)">{{ exercises_22.btnLabel }}</button></div>
+          </div>
+        </div></sc-if>
+      </div>
+      
+
+    </section></sc-if>
+
+    <sc-if value="{{ hasChosen }}" hint-placeholder-val="{{ false }}"><section data-reveal="1" style="display:flex;flex-direction:column;gap:16px;padding:36px;border-radius:14px;background:#1C2236;color:#FFFFFF;"><h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;color:#CEDFF8;">Dein Warm-up fürs nächste Meeting</h3>
+      <p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(28px,5vw,40px);line-height:1.15;text-wrap:pretty;color:#FFFFFF;">{{ chosen }}</p>
+      <p style="margin:0;font-size:17px;line-height:1.6;color:#CEDFF8;text-wrap:pretty;">Sage vorher offen, wozu die Übung dient. So holst du auch die Skeptischen ab. Und wenn jemand nicht mitspielen will: sanft begeistern, nicht zwingen.</p></section>
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:12px;padding:22px 24px;border-radius:14px;background:#FFF6DC;border:2px solid #FECC32;">
+        <h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Reflexion</h3>
+        <p style="margin:0;font-size:17px;line-height:1.5;color:#1C2236;max-width:620px;text-wrap:pretty;">Hast du es geschafft, die kritischen Stimmen zum Mitmachen zu bewegen? Und stimmt’s: Haben sie am lautesten gelacht?</p>
+        
+        
+      </section></sc-if>
+
+    
+
+    
+
+    
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:16px;padding:36px;border-radius:14px;background:#1C2236;color:#FFFFFF;">
+      <h3 style="margin:0;font-size:15px;font-weight:600;color:#CEDFF8;">Nur Mut</h3>
+      <p style="margin:0;font-size:20px;line-height:1.5;color:#FFFFFF;text-wrap:pretty;max-width:560px;">Das erste Warm-up kostet Überwindung, dich und die anderen. Das zweite schon weniger. Beim dritten fragt jemand: «Machen wir heute keins?»</p>
+    </section>
+    <div style="display:flex;justify-content:flex-end;"><button type="button" onClick="{{ clear }}" style="background:none;border:none;padding:8px 0;min-height:44px;font-size:15px;color:#4F5466;cursor:pointer;text-decoration:underline;font-family:inherit;">Zurücksetzen</button></div>
+  </main>
+
+  <sc-if value="{{ toastVisible }}" hint-placeholder-val="{{ false }}">
+    <div role="status" data-om-ignore="true" style="position:fixed;left:50%;bottom:32px;transform:translateX(-50%);z-index:50;padding:14px 22px;border-radius:99px;background:#1C2236;color:#FFFFFF;font-size:16px;font-weight:600;box-shadow:0 12px 32px rgba(28,34,54,0.25);animation:toastIn 0.35s cubic-bezier(.2,.8,.2,1);max-width:calc(100vw - 32px);text-align:center;line-height:1.35;">{{ toastText }}</div>
+  </sc-if>
+  <canvas ref="{{ canvasRef }}" aria-hidden="true" data-om-ignore="true" inert="" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40;"></canvas>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;showContact&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Verhalten&quot;},&quot;showTried&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Verhalten&quot;},&quot;confettiIntensity&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:1,&quot;min&quot;:0.3,&quot;max&quot;:2.5,&quot;step&quot;:0.1,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Verhalten&quot;}}">
+const KEY = 'hof-hack7'; const PERSIST = ['q1', 'q2', 'q3', 'chosen', 'tried', 'note'];
+const CATS = {
+  Icebreaker: { text: 'Super für Workshops und neue Teams. Berührungsängste und Hierarchien schmelzen einfach dahin.', ex: ['Silly Walk', 'Line-up'] },
+  Teambuilding: { text: 'Für die Langstrecke. Positiver Effekt auf das Arbeitsklima, immer wieder einstreuen, wenn der Teamspirit sich einen Tag freinimmt.', ex: ['Credo-Scrabble', 'Ja, aber … ja, und', 'Ordnung und Fortschritt'] },
+  Kreativität: { text: 'Lässt die Gedanken aus der Kiste springen. Für alles, was wild, unkonventionell und OMG werden soll.', ex: ['Ich hab’ ein Problem', 'Expert', 'Ich bin ein Baum'] },
+  Energie: { text: 'Das «Fenster aufmachen» für den Kopf. Besonders gut für Meetings im Nachmittagstief.', ex: ['Schnick, Schnack, Schnuck', 'Tiger, Samurai, Grossmutter', 'Dancing in the Dark', 'Touch something blue'] },
+  Fokus: { text: 'Hilft am meisten, wenn die Themen komplexer werden und alle sich auf Details konzentrieren müssen.', ex: ['Geh-Meditation', 'Stop-and-go (mit Dance und Jump)', 'Whiskey Mixer'] },
+  Empathie: { text: 'Hilft, sich in eine andere Person hineinzuversetzen und die Aufmerksamkeit für Details zu schärfen.', ex: ['Wahrheit oder Lüge', 'Wir gründen ein Unternehmen', 'Rücken an Rücken', 'Ticketschalter'] },
+};
+const Q1 = [{ value: 'Icebreaker', label: 'Neue Leute, Hemmungen abbauen' }, { value: 'Teambuilding', label: 'Der Teamspirit hat sich einen Tag freigenommen' }, { value: 'Kreativität', label: 'Wir brauchen wilde Ideen' }, { value: 'Energie', label: 'Nachmittagstief' }, { value: 'Fokus', label: 'Komplexes Thema, alle müssen bei den Details sein' }, { value: 'Empathie', label: 'Wir sollen uns in andere hineinversetzen' }];
+const Q2 = ['Vor Ort mit Platz', 'Vor Ort, wenig Platz', 'Online'];
+const Q3 = ['bis 6 Personen', '7 bis 15', 'mehr als 15'];
+const NEEDS_SPACE = ['Silly Walk', 'Dancing in the Dark', 'Geh-Meditation', 'Stop-and-go (mit Dance und Jump)'];
+const ONLINE_CHIP = { 'Whiskey Mixer': 'Geht im Sitzen', 'Touch something blue': 'Online sehr witzig', 'Dancing in the Dark': 'Online sehr witzig' };
+const SINGLE_ROUNDS = ['Wahrheit oder Lüge'];
+const RATINGS = ['Alle haben mitgemacht', 'Ging so', 'Hat nicht gezündet'];
+const ALL_EX = [...new Set(Object.values(CATS).flatMap((c) => c.ex))];
+const EXTRA = { 'Power Geste': 'Icebreaker', 'Human Machine': 'Teambuilding', 'Äpfel zeichnen': 'Kreativität', 'Details': 'Fokus' };
+Object.entries(EXTRA).forEach(([n, c]) => { CATS[c].ex.push(n); ALL_EX.push(n); });
+const MIN_8 = ['Human Machine', 'Äpfel zeichnen'];
+const READY = ['Power Geste', 'Tiger, Samurai, Grossmutter', 'Human Machine', 'Äpfel zeichnen', 'Wahrheit oder Lüge', 'Details'];
+const CAT_OF = (n) => Object.keys(CATS).find((c) => CATS[c].ex.includes(n)) || '';
+class Component extends DCLogic {
+  state = { q1: null, q2: null, q3: null, chosen: null, tried: [], note: '' };
+
+  canvasRef = React.createRef();
+  componentDidMount() { import('./hack-shared.js').then((HM) => { this.HM = HM; HM.boot(this, KEY, PERSIST); document.documentElement.lang = 'de-CH'; HM.drawMarks && HM.drawMarks(); this.onBoot && this.onBoot(); }); }
+  componentDidUpdate() { this.reveal && this.reveal(); }
+  componentWillUnmount() { clearInterval(this._iv); clearTimeout(this._tt); }
+  save(p, cb) { this.setState(p, cb); }
+  toast() {} burstEl() {} rain() {} copy() {}
+  tg(on) { return { on: !!on, bg: on ? '#50BDC6' : '#CEDFF8', knob: on ? 'translateX(22px)' : 'translateX(0)' }; }
+  chips(options, selected, pick, tone) {
+    const on = tone === 'yel' ? { bg: '#FECC32', border: '#FECC32' } : tone === 'ora' ? { bg: '#F3978E', border: '#EF774E' } : { bg: '#A6E2E4', border: '#50BDC6' };
+    return options.map((o) => { const obj = typeof o === 'object' ? o : { value: o, label: o }; const sel = Array.isArray(selected) ? selected.includes(obj.value) : selected === obj.value;
+      return { title: '', ...obj, sel, bg: sel ? on.bg : '#FFFFFF', border: sel ? on.border : '#CEDFF8', pick: () => pick(obj.value) }; });
+  }
+  acc(list, openId, doneMap, toggleOpen) {
+    return list.map((it, i) => { const d = !!(doneMap && doneMap[it.id]), isOpen = openId === it.id; return { ...it, num: it.num || ('0' + (i + 1)), done: d, isOpen,
+      bg: d ? '#A6E2E4' : '#FFFFFF', border: d ? '#50BDC6' : isOpen ? '#CEDFF8' : '#F3F3F3', shadow: isOpen ? '0 16px 40px rgba(28,34,54,0.10)' : 'none',
+      checkBg: d ? '#50BDC6' : 'transparent', checkBorder: d ? '#50BDC6' : '#CEDFF8', mark: d ? '✓' : '',
+      chevron: isOpen ? 'rotate(225deg) translate(-2px,-2px)' : 'rotate(45deg) translate(-2px,-2px)', rows: isOpen ? '1fr' : '0fr',
+      open: () => toggleOpen(isOpen ? null : it.id) }; });
+  }
+  common() { return { toastVisible: !!this.state.toast, toastText: this.state.toast || '', canvasRef: this.canvasRef, note: this.state.note || '', setNote: (e) => this.save({ note: e.target.value }) }; }
+  ev(key, transform) { return (e) => { const v = transform ? transform(e.target.value) : e.target.value; this.save({ [key]: v }); }; }
+  move(list, from, to) { const a = list.slice(); const [it] = a.splice(from, 1); a.splice(to, 0, it); return a; }
+  dragProps(listKey, idx) { return {
+    dragStart: (e) => { this._drag = idx; try { e.dataTransfer.effectAllowed = 'move'; e.dataTransfer.setData('text/plain', String(idx)); } catch (x) {} },
+    dragOver: (e) => { e.preventDefault(); },
+    drop: (e) => { e.preventDefault(); const from = this._drag; if (from == null || from === idx) return; this.save({ [listKey]: this.move(this.state[listKey], from, idx) }); this._drag = null; },
+    up: () => { if (idx > 0) this.save({ [listKey]: this.move(this.state[listKey], idx, idx - 1) }); },
+    down: () => { const l = this.state[listKey]; if (idx < l.length - 1) this.save({ [listKey]: this.move(this.state[listKey], idx, idx + 1) }); },
+  }; }
+
+  answer(k, v) { const next = { ...this.state, [k]: this.state[k] === v ? null : v }; this.save({ [k]: next[k] }, () => { const s = this.state; if (s.q1 && s.q2 && s.q3 && !this._catToast) { this._catToast = true; this.toast('Da ist dein Muskel.'); } }); }
+  rate(v) {
+    const s = this.state; const entry = { name: s.chosen, rating: v, date: this.HM ? this.HM.fmtDate(this.HM.today()) : '' };
+    this.save({ tried: [entry, ...s.tried].slice(0, 20), chosen: null });
+    this.toast(v === 'Hat nicht gezündet' ? 'Kein Drama. Sprich vorher offen über Sinn und Zweck der Übung, das holt die meisten ab.' : 'Ausprobiert. Das zählt.');
+  }
+  renderVals0() {
+    const s = this.state, cat = s.q1 ? CATS[s.q1] : null, ready = !!(s.q1 && s.q2 && s.q3), finder = false;
+    const ex = ALL_EX.map((n) => { if (!finder) { const isChosen = s.chosen === n; return { _ok: READY.includes(n), name: n, disabled: false, opacity: 1, tip: '', hasChip: true, chip: CAT_OF(n), bg: isChosen ? '#A6E2E4' : '#FFFFFF', border: isChosen ? '#50BDC6' : '#F3F3F3', btnLabel: isChosen ? 'Gemerkt' : 'Merken', btnBg: isChosen ? '#50BDC6' : '#F3F3F3', take: () => { if (isChosen) return; this.save({ chosen: n }); this.toast('Betriebstemperatur in Sicht.'); this.rain(); } }; }
+      const _ok = !!cat && cat.ex.includes(n) && !(s.q3 === 'mehr als 15' && SINGLE_ROUNDS.includes(n)) && !(s.q3 === 'bis 6 Personen' && MIN_8.includes(n));
+      const noSpace = s.q2 === 'Vor Ort, wenig Platz' && NEEDS_SPACE.includes(n), online = s.q2 === 'Online' && ONLINE_CHIP[n], isChosen = s.chosen === n;
+      return { _ok, name: n, disabled: noSpace, opacity: noSpace ? 0.45 : 1, tip: noSpace ? 'Braucht Platz' : '', hasChip: !!online, chip: online || '',
+        bg: isChosen ? '#A6E2E4' : online ? '#FFF6DC' : '#FFFFFF', border: isChosen ? '#50BDC6' : online ? '#FECC32' : '#F3F3F3',
+        btnLabel: isChosen ? 'Gemerkt' : 'Merken', btnBg: isChosen ? '#50BDC6' : '#F3F3F3',
+        take: () => { if (isChosen) return; this.save({ chosen: n }); this.toast('Betriebstemperatur in Sicht.'); this.rain(); } }; });
+    return { ...this.common(), q1Chips: this.chips(Q1, s.q1, (v) => this.answer('q1', v), 'yel'), q2Chips: this.chips(Q2, s.q2, (v) => this.answer('q2', v), 'yel'), q3Chips: this.chips(Q3, s.q3, (v) => this.answer('q3', v), 'yel'),
+      resultVisible: ready || !finder, showFinder: finder, simple: !finder, catTitle: s.q1 || '', catText: cat ? cat.text : '', exercises: ex,
+      hasChosen: !!s.chosen, chosen: s.chosen || '', note: s.note || '', setNote: (e) => this.save({ note: e.target.value }), rateChips: this.chips(RATINGS, null, (v) => this.rate(v), 'ora'),
+      showTried: (this.props.showTried ?? true) && s.tried.length > 0, tried: s.tried, hasTried: s.tried.length > 0, showContact: this.props.showContact ?? true,
+      clear: () => { this._catToast = false; this.save({ q1: null, q2: null, q3: null, chosen: null, note: '' }); } };
+  }
+  renderVals() { const v = this.renderVals0(); for (const k of ["q1Chips","q2Chips","q3Chips","rateChips","exercises"]) { (v[k] || []).forEach((it, i) => { v[k + '_' + i] = { _ok: true, ...it }; }); }
+    (v.exercises || []).forEach((it, i) => { const o = v['exercises_' + i], open = this.state.steps === it.name; o.stepsOpen = open; o.sign = open ? '–' : '+'; o.span = open ? '1 / -1' : 'auto'; o.toggleSteps = () => this.setState({ steps: open ? null : it.name }); });
+    return v; }
+}
+</script>
+</body>
+</html>

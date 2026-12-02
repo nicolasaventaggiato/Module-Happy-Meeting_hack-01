@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Hack 13 · Check-out · v3</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;padding:0;background:#FFFFFF;color:#1C2236;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#1C2236;text-decoration:underline;text-decoration-color:#FECC32;text-decoration-thickness:2px}
+a:hover{color:#EF774E}
+textarea,button,input{font-family:inherit}
+button:disabled{opacity:0.45;cursor:not-allowed}
+input::placeholder,textarea::placeholder{color:#4F5466}
+@keyframes blobA{0%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:58% 42% 61% 39%/45% 55% 45% 55%}25%{transform:translate(-220px,120px) rotate(25deg) scale(1.25,0.85);border-radius:30% 70% 40% 60%/65% 30% 70% 35%}50%{transform:translate(-380px,320px) rotate(50deg) scale(0.9,1.2);border-radius:70% 30% 65% 35%/35% 70% 30% 65%}75%{transform:translate(-160px,420px) rotate(20deg) scale(1.15);border-radius:45% 55% 30% 70%/60% 40% 60% 40%}100%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:58% 42% 61% 39%/45% 55% 45% 55%}}
+@keyframes blobB{0%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:45% 55% 52% 48%/55% 45% 55% 45%}25%{transform:translate(260px,-180px) rotate(-30deg) scale(0.85,1.3);border-radius:70% 30% 35% 65%/40% 70% 30% 60%}50%{transform:translate(480px,-80px) rotate(-55deg) scale(1.3,0.9);border-radius:35% 65% 70% 30%/65% 35% 65% 35%}75%{transform:translate(220px,180px) rotate(-15deg) scale(1.1);border-radius:60% 40% 30% 70%/30% 60% 40% 70%}100%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:45% 55% 52% 48%/55% 45% 55% 45%}}
+@keyframes blobC{0%{transform:translate(0,0) scale(1) rotate(0deg);border-radius:50% 50% 40% 60%/55% 40% 60% 45%}25%{transform:translate(-200px,-260px) scale(1.3,0.8) rotate(35deg);border-radius:30% 70% 60% 40%/70% 30% 70% 30%}50%{transform:translate(-420px,-380px) scale(0.85,1.25) rotate(70deg);border-radius:65% 35% 30% 70%/40% 65% 35% 60%}75%{transform:translate(-240px,-120px) scale(1.2) rotate(30deg);border-radius:40% 60% 70% 30%/60% 40% 60% 40%}100%{transform:translate(0,0) scale(1) rotate(0deg);border-radius:50% 50% 40% 60%/55% 40% 60% 45%}}
+@keyframes toastIn{from{opacity:0;transform:translate(-50%,16px)}to{opacity:1;transform:translate(-50%,0)}}
+@keyframes rowIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion: reduce){[data-blob]{animation:none !important}[data-reveal]{transition:none !important}[data-anim]{animation:none !important}}
+</style>
+</helmet>
+
+<div style="position:relative;min-height:100vh;overflow:hidden;">
+  <div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none;z-index:0;">
+    <div data-blob="1" style="position:absolute;top:-120px;right:-140px;width:380px;height:350px;background:#F3978E;opacity:0.3;animation:blobA 57s ease-in-out infinite;"></div>
+    <div data-blob="2" style="position:absolute;top:36%;left:-180px;width:400px;height:370px;background:#EF774E;opacity:0.18;animation:blobB 69s ease-in-out infinite;"></div>
+    <div data-blob="3" style="position:absolute;bottom:-100px;right:-140px;width:340px;height:320px;background:#F3978E;opacity:0.25;animation:blobC 63s ease-in-out infinite;"></div>
+  </div>
+
+  <main data-screen-label="Hack 13" style="position:relative;z-index:1;max-width:760px;margin:0 auto;padding:28px 24px 120px;display:flex;flex-direction:column;gap:80px;">
+    <header style="display:flex;flex-direction:column;gap:24px;">
+      <div data-reveal="1" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:24px;">
+        <a href="./Uebersicht.dc.html" aria-label="House of Future Skills, zur Übersicht" style="display:inline-flex;align-items:center;min-height:44px;text-decoration:none;"><img src="./assets/logo-hofs.svg" alt="House of Future Skills" style="height:40px;width:auto;display:block;"></a>
+        <span style="font-size:15px;font-weight:600;color:#4F5466;">Happy Meeting · Hack 13 von 13</span>
+      </div>
+      <h2 data-reveal="1" data-headline="1" style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(32px,7vw,40px);line-height:1.15;letter-spacing:-0.01em;text-wrap:pretty;">Wie <span data-mark="1" style="background-image:linear-gradient(#FECC32,#FECC32);background-repeat:no-repeat;background-position:0 92%;background-size:100% 52%;border-radius:0.35em 0.15em 0.45em 0.2em / 0.3em 0.5em 0.25em 0.45em;padding:0 0.14em;margin:0 -0.06em;-webkit-box-decoration-break:clone;box-decoration-break:clone;">enden</span>&nbsp;eigentlich eure Meetings?</h2>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.5;color:#1C2236;max-width:560px;text-wrap:pretty;">Mit dem Blick auf die Uhr und einem hastigen «Danke, tschüss»? Das geht besser.</p>
+    </header>
+
+    <section style="display:grid;grid-template-columns:minmax(0,1fr);gap:20px;">
+      <h3 data-reveal="1" style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Der Hack in Kürze</h3>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.6;text-wrap:pretty;max-width:620px;">Ein gutes Ende macht klar: Was wurde besprochen, was wurde entschieden und wie geht es weiter. So schafft ihr Klarheit für alle.</p>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.6;text-wrap:pretty;max-width:620px;">Fünf Schritte, <strong style="font-weight:600;">fünf bis zehn Minuten vor Schluss</strong>. Du moderierst, und alle wissen danach, woran sie sind.</p>
+    </section>
+
+    <section style="display:flex;flex-direction:column;gap:12px;">
+      <div data-reveal="1" style="display:flex;flex-direction:column;gap:8px;"><h3 style="margin:0;font-size:25px;font-weight:600;line-height:1.2;">Der Check-out</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Reserviere fünf bis zehn Minuten. So nutzt du sie, Schritt für Schritt.</p></div>
+      <div data-reveal="1" style="display:flex;flex-direction:column;gap:12px;">
+      <h4 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Fünf Schritte</h4>
+      
+      <div tabindex="0" aria-label="Kartenstapel, Pfeiltasten zum Blättern" onKeyDown="{{ stKey }}" onPointerDown="{{ stDown }}" onPointerMove="{{ stMove }}" onPointerUp="{{ stUp }}" onPointerCancel="{{ stUp }}" style="position:relative;width:100%;max-width:400px;height:400px;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab;outline:none;" style-focus="outline:3px solid #50BDC6;outline-offset:6px;border-radius:22px">
+        <div aria-hidden="{{ st0.hidden }}" style="position:absolute;top:16px;left:0;width:min(240px,70%);transform-origin:30% 100%;min-height:320px;box-sizing:border-box;padding:20px;border-radius:18px;background:#FFE699;color:{{ st0.fg }};display:flex;flex-direction:column;gap:12px;transform:{{ st0.tf }};opacity:{{ st0.op }};z-index:{{ st0.z }};box-shadow:{{ st0.sh }};transition:{{ st0.tr }};">
+          <span aria-hidden="true" style="display:block;height:40px;font-family:'Source Serif 4',Georgia,serif;font-size:40px;line-height:40px;">1</span>
+          <h4 style="margin:0;font-size:17px;font-weight:600;line-height:1.3;text-wrap:pretty;">Zusammenfassung</h4>
+          <p style="margin:0;font-size:15px;font-weight:400;line-height:1.5;text-wrap:pretty;">Wiederhole, was entschieden wurde. So nehmen alle das Gleiche mit.</p>
+        </div>
+        <div aria-hidden="{{ st1.hidden }}" style="position:absolute;top:16px;left:0;width:min(240px,70%);transform-origin:30% 100%;min-height:320px;box-sizing:border-box;padding:20px;border-radius:18px;background:#A6E2E4;color:{{ st1.fg }};display:flex;flex-direction:column;gap:12px;transform:{{ st1.tf }};opacity:{{ st1.op }};z-index:{{ st1.z }};box-shadow:{{ st1.sh }};transition:{{ st1.tr }};">
+          <span aria-hidden="true" style="display:block;height:40px;font-family:'Source Serif 4',Georgia,serif;font-size:40px;line-height:40px;">2</span>
+          <h4 style="margin:0;font-size:17px;font-weight:600;line-height:1.3;text-wrap:pretty;">Parkplatz leeren</h4>
+          <p style="margin:0;font-size:15px;font-weight:400;line-height:1.5;text-wrap:pretty;">Geht jeden geparkten Input durch: gleich nach dem Meeting, neues Meeting oder erledigt.</p>
+        </div>
+        <div aria-hidden="{{ st2.hidden }}" style="position:absolute;top:16px;left:0;width:min(240px,70%);transform-origin:30% 100%;min-height:320px;box-sizing:border-box;padding:20px;border-radius:18px;background:#F9CBC6;color:{{ st2.fg }};display:flex;flex-direction:column;gap:12px;transform:{{ st2.tf }};opacity:{{ st2.op }};z-index:{{ st2.z }};box-shadow:{{ st2.sh }};transition:{{ st2.tr }};">
+          <span aria-hidden="true" style="display:block;height:40px;font-family:'Source Serif 4',Georgia,serif;font-size:40px;line-height:40px;">3</span>
+          <h4 style="margin:0;font-size:17px;font-weight:600;line-height:1.3;text-wrap:pretty;">Next Steps</h4>
+          <p style="margin:0;font-size:15px;font-weight:400;line-height:1.5;text-wrap:pretty;">Reihum sagen alle: «Was mache ich als nächsten, ersten Schritt?»</p>
+        </div>
+        <div aria-hidden="{{ st3.hidden }}" style="position:absolute;top:16px;left:0;width:min(240px,70%);transform-origin:30% 100%;min-height:320px;box-sizing:border-box;padding:20px;border-radius:18px;background:#CEDFF8;color:{{ st3.fg }};display:flex;flex-direction:column;gap:12px;transform:{{ st3.tf }};opacity:{{ st3.op }};z-index:{{ st3.z }};box-shadow:{{ st3.sh }};transition:{{ st3.tr }};">
+          <span aria-hidden="true" style="display:block;height:40px;font-family:'Source Serif 4',Georgia,serif;font-size:40px;line-height:40px;">4</span>
+          <h4 style="margin:0;font-size:17px;font-weight:600;line-height:1.3;text-wrap:pretty;">Feedback</h4>
+          <p style="margin:0;font-size:15px;font-weight:400;line-height:1.5;text-wrap:pretty;">Eine Blitzrunde Feedback: «Was war gut und was machen wir nächstes Mal anders?»</p>
+        </div>
+        <div aria-hidden="{{ st4.hidden }}" style="position:absolute;top:16px;left:0;width:min(240px,70%);transform-origin:30% 100%;min-height:320px;box-sizing:border-box;padding:20px;border-radius:18px;background:#FFF6DC;color:{{ st4.fg }};display:flex;flex-direction:column;gap:12px;transform:{{ st4.tf }};opacity:{{ st4.op }};z-index:{{ st4.z }};box-shadow:{{ st4.sh }};transition:{{ st4.tr }};">
+          <span aria-hidden="true" style="display:block;height:40px;font-family:'Source Serif 4',Georgia,serif;font-size:40px;line-height:40px;">5</span>
+          <h4 style="margin:0;font-size:17px;font-weight:600;line-height:1.3;text-wrap:pretty;">Danke</h4>
+          <p style="margin:0;font-size:15px;font-weight:400;line-height:1.5;text-wrap:pretty;">Es muss keine Oscarrede sein, aber bedanke dich bei allen für ihre Beiträge. <br><br>Jeder Teilnehmer ist wertvoll, das darf und soll mal gesagt werden.</p>
+        </div>
+        <sc-if value="{{ stDone }}" hint-placeholder-val="{{ false }}">
+          <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;">
+            <p style="margin:0;font-family:'Source Serif 4',Georgia,serif;font-size:24px;color:#1C2236;">Alle fünf durch.</p>
+            <button type="button" onClick="{{ stReset }}" style="padding:12px 24px;min-height:48px;border-radius:99px;border:2px solid #CEDFF8;background:transparent;color:#1C2236;font-family:Inter,sans-serif;font-size:16px;font-weight:600;cursor:pointer;">Nochmals von vorne</button>
+          </div>
+        </sc-if>
+      </div>
+      <p style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">{{ stCount }}</p>
+    </div>
+    </section>
+
+    <section data-reveal="1" data-out="1" style="display:flex;flex-direction:column;gap:14px;padding:24px;border-radius:22px;border:2px solid #F3F3F3;background:#FFFFFF;">
+      <h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Für die Agenda</h3>
+      <pre data-sheet="1" style="margin:0;white-space:pre-wrap;font-family:inherit;font-size:16px;line-height:1.65;color:#1C2236;">Check-out (5 bis 10 Minuten)
+1. Zusammenfassung: Was haben wir entschieden?
+2. Parkplatz leeren
+3. Next Steps: Wer macht was als Nächstes?
+4. Feedback: Was machen wir nächstes Mal anders?
+5. Danke</pre>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;">
+        <button type="button" onClick="{{ copySheet }}" style="display:inline-flex;align-items:center;justify-content:center;padding:12px 24px;min-height:48px;border-radius:99px;border:none;background:#FECC32;color:#1C2236;font-size:16px;font-weight:600;cursor:pointer;font-family:inherit;transition:transform 0.2s;" style-hover="transform:translateY(-2px)">Spickzettel kopieren</button>
+        <span style="font-size:15px;line-height:1.5;color:#4F5466;">Als letzter Punkt in jede Agenda.</span>
+      </div>
+    </section>
+
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:12px;padding:22px 24px;border-radius:14px;background:#FFF6DC;border:2px solid #FECC32;">
+      <h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Reflexion</h3>
+      <p style="margin:0;font-size:17px;line-height:1.5;color:#1C2236;max-width:620px;text-wrap:pretty;">Wie enden deine Meetings heute? Und welchen der fünf Schritte baust du zuerst ein?</p>
+      <label style="display:flex;flex-direction:column;gap:8px;"><span style="font-size:15px;font-weight:600;color:#4F5466;">Dein Learning</span><textarea value="{{ note }}" onChange="{{ setNote }}" rows="1" placeholder="Schreibe hier dein Learning …" aria-label="Dein Learning" style="width:100%;padding:11px 14px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.5;color:#1C2236;outline:none;resize:vertical;font-family:inherit;" style-focus="border-color:#50BDC6"></textarea></label>
+      
+    </section>
+
+    <sc-if value="{{ showOneMore }}" hint-placeholder-val="{{ true }}"><section data-reveal="1" style="display:flex;flex-direction:column;gap:16px;padding:36px;border-radius:14px;background:#1C2236;color:#FFFFFF;">
+      <h3 style="margin:0;font-size:15px;font-weight:600;color:#CEDFF8;">Eine Sache noch</h3>
+      <p style="margin:0;font-size:20px;line-height:1.5;color:#FFFFFF;text-wrap:pretty;max-width:560px;">Plane den Check-out fest in die Agenda ein. Ein Meeting ohne Check-out ist wie ein Film ohne Schluss: Alle gehen raus und fragen sich, was das jetzt war.</p>
+    </section></sc-if>
+
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:18px;align-items:flex-start;">
+      <p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(28px,6vw,36px);line-height:1.2;color:#1C2236;max-width:620px;text-wrap:pretty;">Das Ende eines Meetings ist nicht das Ende. Meistens ist es der <span style="background-image:linear-gradient(#FECC32,#FECC32);background-repeat:no-repeat;background-position:0 92%;background-size:100% 52%;padding:0 0.14em;">Anfang.</span></p>
+      <p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Das war Hack 13 von 13. Du hast jetzt alles, was es für ein Happy Meeting braucht.</p>
+      <a href="./Uebersicht.dc.html" style="display:inline-flex;align-items:center;justify-content:center;padding:12px 24px;min-height:48px;border-radius:99px;background:#FECC32;color:#1C2236;font-size:16px;font-weight:600;text-decoration:none;">Zur Übersicht</a>
+    </section>
+    <div style="display:flex;justify-content:flex-end;"><button type="button" onClick="{{ reset }}" style="background:none;border:none;padding:8px 0;min-height:44px;font-size:15px;color:#4F5466;cursor:pointer;text-decoration:underline;">Zurücksetzen</button></div>
+  </main>
+
+  <sc-if value="{{ toastVisible }}" hint-placeholder-val="{{ false }}">
+    <div role="status" data-om-ignore="true" style="position:fixed;left:50%;bottom:32px;transform:translateX(-50%);z-index:50;padding:14px 22px;border-radius:99px;background:#1C2236;color:#FFFFFF;font-size:16px;font-weight:600;box-shadow:0 12px 32px rgba(28,34,54,0.25);animation:toastIn 0.35s cubic-bezier(.2,.8,.2,1);max-width:calc(100vw - 32px);text-align:center;line-height:1.35;">{{ toastText }}</div>
+  </sc-if>
+  <canvas ref="{{ canvasRef }}" aria-hidden="true" data-om-ignore="true" inert="" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40;"></canvas>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;showOneMore&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Verhalten&quot;},&quot;confettiIntensity&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:1,&quot;min&quot;:0.3,&quot;max&quot;:2.5,&quot;step&quot;:0.1,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Verhalten&quot;}}">
+
+const KEY = 'hof-hack13-v3'; const PERSIST = ['summary', 'steps', 'feedback', 'thanked', 'copied', 'note'];
+const uid = () => Math.random().toString(36).slice(2, 9);
+const row = () => ({ id: uid(), who: '', what: '' });
+class Component extends DCLogic {
+  state = { summary: [{ id: uid(), value: '' }, { id: uid(), value: '' }], steps: [row(), row()], feedback: '', thanked: false, copied: false, note: '' };
+  canvasRef = React.createRef();
+  componentDidMount() { this.neuInit(); import('./hack-shared.js').then((HM) => { this.HM = HM; HM.boot(this, KEY, PERSIST); document.documentElement.lang = 'de-CH'; HM.drawMarks && HM.drawMarks(); }); }
+  componentDidUpdate() { this.reveal && this.reveal(); this.neuSync(); }
+  componentWillUnmount() { clearTimeout(this._tt); }
+  neuGone() { try { return JSON.parse(localStorage.getItem('hof-neu-weg') || '[]'); } catch (x) { return []; } }
+  neuSync() { const d = this.neuGone(); document.querySelectorAll('[data-neu]').forEach((el) => { if (d.includes(el.getAttribute('data-neu'))) el.style.display = 'none'; }); }
+  neuInit() { this._neu = (e) => { const el = e.target && e.target.closest && e.target.closest('[data-neu]'); if (!el) return; e.stopPropagation(); e.preventDefault(); const d = this.neuGone(); d.push(el.getAttribute('data-neu')); try { localStorage.setItem('hof-neu-weg', JSON.stringify(d)); } catch (x) {} this.neuSync(); }; document.addEventListener('click', this._neu, true); this.neuSync(); setTimeout(() => this.neuSync(), 600); }
+  save(p, cb) { this.setState(p, cb); }
+  toast() {} burstEl() {} rain() {} copy() {}
+  outText() {
+    const s = this.state, L = [], sum = s.summary.filter((x) => x.value.trim()), st = s.steps.filter((x) => x.what.trim());
+    if (sum.length) { L.push('Zusammenfassung'); sum.forEach((x) => L.push('• ' + x.value.trim())); }
+    if (st.length) { if (L.length) L.push(''); L.push('Next Steps'); st.forEach((x) => L.push('• ' + (x.who.trim() ? x.who.trim() + ': ' : '') + x.what.trim())); }
+    if (s.feedback.trim()) { if (L.length) L.push(''); L.push('Feedback: ' + s.feedback.trim()); }
+    if (s.thanked && L.length) L.push('', 'Danke an alle.');
+    return L.join('\n');
+  }
+  componentWillUnmount() { this._fanMq = null; }
+  fanVals() {
+    if (this._fanRM === undefined) { try { this._fanRM = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { this._fanRM = false; } }
+    const open = this.state.fan ?? null;
+    const REST = ['rotate(-4deg)', 'translateY(6px) rotate(0deg)', 'translateY(10px) rotate(3deg)', 'translateY(14px) rotate(6deg)', 'translateY(18px) rotate(8deg)'];
+    const v = { fanTr: this._fanRM ? 'none' : 'transform 0.4s cubic-bezier(.2,.9,.25,1), box-shadow 0.4s cubic-bezier(.2,.9,.25,1)' };
+    [0, 1, 2, 3, 4].forEach((i) => { const on = open === i;
+      v['fan' + i] = { open: on, tf: on ? 'translateY(-16px) rotate(0deg) scale(1.05)' : REST[i], z: on ? 10 : 5 - i,
+        sh: on ? '0 22px 48px rgba(28,34,54,0.16)' : '0 4px 14px rgba(28,34,54,0.12)',
+        enter: () => { this._fanHover = Date.now(); this.setState({ fan: i }); },
+        leave: () => { if ((this.state.fan ?? null) === i) this.setState({ fan: null }); },
+        tap: () => { if (Date.now() - (this._fanHover || 0) < 400) return; this.setState((s) => ({ fan: (s.fan ?? null) === i ? null : i })); },
+        focus: () => { this._fanHover = Date.now(); this.setState({ fan: i }); },
+        blur: () => { if ((this.state.fan ?? null) === i) this.setState({ fan: null }); },
+        key: (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); this.setState((s) => ({ fan: (s.fan ?? null) === i ? null : i })); } } };
+    });
+    const idx = this.state.st ?? 0, dx = this.state.stDx ?? 0, dirs = this.state.stDirs ?? [], drag = !!this._stDrag;
+    const ease = this._fanRM ? 'none' : 'transform 0.68s cubic-bezier(.2,.9,.25,1), opacity 0.68s ease, box-shadow 0.45s ease';
+    [0, 1, 2, 3, 4].forEach((i) => {
+      let tf, op = 1, z = 10 - (i - idx), tr = ease;
+      if (i < idx) { const d = dirs[i] || 1; tf = 'translateX(' + (d * 140) + '%) rotate(' + (d * 22) + 'deg)'; op = 0; z = 20; }
+      else if (i === idx) { tf = 'translateX(' + dx + 'px) rotate(' + (dx / 14 - 3) + 'deg)'; if (drag) tr = 'none'; }
+      else { const k = i - idx; tf = 'translateX(' + (k * 12) + 'px) rotate(' + (k * 3) + 'deg)'; }
+      v['st' + i] = { tf, op, z, tr, fg: i === idx ? '#1C2236' : 'transparent', hidden: i !== idx, sh: i === idx ? '0 18px 40px rgba(28,34,54,0.16)' : '0 4px 14px rgba(28,34,54,0.10)' };
+    });
+    const go = (d) => this.setState((s) => { const n = s.st ?? 0; if (d > 0 && n < 5) { const ds = (s.stDirs ?? []).slice(); ds[n] = this._stOut || -1; return { st: n + 1, stDx: 0, stDirs: ds }; } if (d < 0 && n > 0) return { st: n - 1, stDx: 0 }; return { stDx: 0 }; });
+    v.stDone = idx >= 5;
+    v.stCount = idx >= 5 ? '5 / 5' : (idx + 1) + ' / 5';
+    v.stReset = () => this.setState({ st: 0, stDx: 0, stDirs: [] });
+    v.stKey = (e) => { if (e.key === 'ArrowRight') { this._stOut = 1; go(1); } if (e.key === 'ArrowLeft') go(-1); };
+    v.stDown = (e) => { if ((this.state.st ?? 0) >= 5) return; this._stDrag = { x: e.clientX, y: e.clientY, id: e.pointerId, lock: null }; };
+    v.stMove = (e) => { const g = this._stDrag; if (!g) return; const mx = e.clientX - g.x, my = e.clientY - g.y;
+      if (!g.lock) { if (Math.abs(mx) > 6 && Math.abs(mx) > Math.abs(my)) { g.lock = 'x'; try { e.currentTarget.setPointerCapture(g.id); } catch (_) {} } else if (Math.abs(my) > 6) { this._stDrag = null; return; } else return; }
+      this.setState({ stDx: mx }); };
+    v.stUp = (e) => { const g = this._stDrag; this._stDrag = null; if (!g) return; const mx = e.clientX - g.x;
+      if (g.lock === 'x' && Math.abs(mx) > 90) { this._stOut = mx > 0 ? 1 : -1; go(1); } else this.setState({ stDx: 0 }); };
+    return v;
+  }
+  renderVals() { return { ...this._rvBase(), ...this.fanVals() }; }
+  _rvBase() {
+    const s = this.state, d1 = s.summary.some((x) => x.value.trim()), d2 = s.steps.some((x) => x.what.trim()), d3 = !!s.feedback.trim(), d4 = s.thanked;
+    const done = [d1, d2, d3, d4].filter(Boolean).length, txt = this.outText();
+    const mark = (d) => d ? '✓' : '', col = (d) => d ? '#50BDC6' : '#F3F3F3', bor = (d) => d ? '#A6E2E4' : '#F3F3F3';
+    const upd = (key, id, patch) => this.save({ [key]: s[key].map((x) => x.id === id ? { ...x, ...patch } : x), copied: false });
+    const rm = (key, id, fresh) => this.save({ [key]: s[key].length > 1 ? s[key].filter((x) => x.id !== id) : [fresh()], copied: false });
+    const addSummary = () => this.save({ summary: [...s.summary, { id: uid(), value: '' }] });
+    const addStep = () => this.save({ steps: [...s.steps, row()] });
+    return {
+      toastVisible: !!s.toast, toastText: s.toast || '', canvasRef: this.canvasRef, note: s.note || '', setNote: (e) => this.save({ note: e.target.value }),
+      progressLabel: done + ' von 4', b1: bor(d1), b2: bor(d2), b3: bor(d3), b4: bor(d4), c1: col(d1), c2: col(d2), c3: col(d3), c4: col(d4), m1: mark(d1), m2: mark(d2), m3: mark(d3), m4: mark(d4),
+      bg4: d4 ? '#F3FBFB' : '#FFFFFF',
+      summaryRows: s.summary.map((x, i) => ({ ...x, set: (e) => upd('summary', x.id, { value: e.target.value }), remove: () => rm('summary', x.id, () => ({ id: uid(), value: '' })), key: (e) => { if (e.key === 'Enter' && i === s.summary.length - 1) addSummary(); } })),
+      addSummary,
+      stepRows: s.steps.map((x, i) => ({ ...x, setWho: (e) => upd('steps', x.id, { who: e.target.value }), setWhat: (e) => upd('steps', x.id, { what: e.target.value }), remove: () => rm('steps', x.id, row), key: (e) => { if (e.key === 'Enter' && i === s.steps.length - 1) addStep(); } })),
+      addStep,
+      feedback: s.feedback, setFeedback: (e) => this.save({ feedback: e.target.value, copied: false }),
+      said: () => { const thanked = !s.thanked; this.save({ thanked, copied: false }); if (thanked) { this.toast('Oscarreif.'); this.burstEl('[data-said]', 60); } },
+      saidLabel: s.thanked ? 'Gesagt ✓' : 'Gesagt', saidBg: s.thanked ? '#A6E2E4' : '#FECC32',
+      outText: txt || 'Sobald du oben etwas einträgst, entsteht hier der Text zum Kopieren.', outColor: txt ? '#1C2236' : '#4F5466',
+      outCount: done ? done + ' von 4 Schritten' : '', outBorder: s.copied ? '#50BDC6' : txt ? '#FECC32' : '#F3F3F3', outBg: s.copied ? '#A6E2E4' : '#FFFFFF', cantCopy: !txt,
+      copyOut: async () => { const ok = await this.copy(txt, 'Kopiert. Ab ins Protokoll.'); if (ok) { this.save({ copied: true }); this.burstEl('[data-out]', 80); if (done === 4) setTimeout(() => this.rain(), 350); } },
+      copySheet: async () => { const el = document.querySelector('[data-sheet]'); const ok = await this.copy(el ? el.innerText : '', 'Kopiert. Ab in die Agenda.'); if (ok) this.burstEl('[data-out]', 60); },
+      copied: s.copied, showOneMore: this.props.showOneMore ?? true,
+      reset: () => this.save({ summary: [{ id: uid(), value: '' }, { id: uid(), value: '' }], steps: [row(), row()], feedback: '', thanked: false, copied: false, note: '' }),
+    };
+  }
+}</script>
+</body>
+</html>

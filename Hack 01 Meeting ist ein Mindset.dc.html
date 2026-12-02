@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Hack 1 · Meeting ist ein Mindset · House of Future Skills</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;padding:0;background:#FFFFFF;color:#1C2236;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#1C2236;text-decoration:underline;text-decoration-color:#FECC32;text-decoration-thickness:2px}
+a:hover{color:#EF774E}
+textarea,button,input{font-family:inherit}
+button:disabled{opacity:0.45;cursor:not-allowed}
+input::placeholder,textarea::placeholder{color:#4F5466}
+@keyframes blobA{0%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:58% 42% 61% 39%/45% 55% 45% 55%}25%{transform:translate(-220px,120px) rotate(25deg) scale(1.25,0.85);border-radius:30% 70% 40% 60%/65% 30% 70% 35%}50%{transform:translate(-380px,320px) rotate(50deg) scale(0.9,1.2);border-radius:70% 30% 65% 35%/35% 70% 30% 65%}75%{transform:translate(-160px,420px) rotate(20deg) scale(1.15);border-radius:45% 55% 30% 70%/60% 40% 60% 40%}100%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:58% 42% 61% 39%/45% 55% 45% 55%}}
+@keyframes blobB{0%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:45% 55% 52% 48%/55% 45% 55% 45%}25%{transform:translate(260px,-180px) rotate(-30deg) scale(0.85,1.3);border-radius:70% 30% 35% 65%/40% 70% 30% 60%}50%{transform:translate(480px,-80px) rotate(-55deg) scale(1.3,0.9);border-radius:35% 65% 70% 30%/65% 35% 65% 35%}75%{transform:translate(220px,180px) rotate(-15deg) scale(1.1);border-radius:60% 40% 30% 70%/30% 60% 40% 70%}100%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:45% 55% 52% 48%/55% 45% 55% 45%}}
+@keyframes blobC{0%{transform:translate(0,0) scale(1) rotate(0deg);border-radius:50% 50% 40% 60%/55% 40% 60% 45%}25%{transform:translate(-200px,-260px) scale(1.3,0.8) rotate(35deg);border-radius:30% 70% 60% 40%/70% 30% 70% 30%}50%{transform:translate(-420px,-380px) scale(0.85,1.25) rotate(70deg);border-radius:65% 35% 30% 70%/40% 65% 35% 60%}75%{transform:translate(-240px,-120px) scale(1.2) rotate(30deg);border-radius:40% 60% 70% 30%/60% 40% 60% 40%}100%{transform:translate(0,0) scale(1) rotate(0deg);border-radius:50% 50% 40% 60%/55% 40% 60% 45%}}
+@keyframes toastIn{from{opacity:0;transform:translate(-50%,16px)}to{opacity:1;transform:translate(-50%,0)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-3deg) scale(1.02)}75%{transform:rotate(3deg) scale(1.02)}}
+@keyframes slideIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion: reduce){[data-blob]{animation:none !important}[data-reveal],[data-word],[data-mark]{transition:none !important}[data-anim]{animation:none !important}}
+</style>
+</helmet>
+
+<div style="position:relative;min-height:100vh;overflow:hidden;">
+  <div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none;z-index:0;">
+    <div data-blob="1" style="position:absolute;top:-120px;right:-140px;width:380px;height:350px;background:#FECC32;opacity:0.3;animation:blobA 38s ease-in-out infinite;"></div>
+    <div data-blob="2" style="position:absolute;top:36%;left:-180px;width:400px;height:370px;background:#FFF6DC;opacity:0.5;animation:blobB 46s ease-in-out infinite;"></div>
+    <div data-blob="3" style="position:absolute;bottom:-100px;right:-140px;width:340px;height:320px;background:#FECC32;opacity:0.25;animation:blobC 42s ease-in-out infinite;"></div>
+  </div>
+
+  <main data-screen-label="Hack 1" style="position:relative;z-index:1;max-width:760px;margin:0 auto;padding:28px 24px 120px;display:flex;flex-direction:column;gap:80px;">
+    <header style="display:flex;flex-direction:column;gap:24px;">
+      <div data-reveal="1" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:24px;">
+        <a href="./Uebersicht.dc.html" aria-label="House of Future Skills, zur Übersicht" style="display:inline-flex;align-items:center;min-height:44px;text-decoration:none;"><img src="./assets/logo-hofs.svg" alt="House of Future Skills" style="height:40px;width:auto;display:block;"></a>
+        <span style="font-size:15px;font-weight:600;color:#4F5466;">Happy Meeting · Hack 1 von 13</span>
+      </div>
+      <h2 data-reveal="1" data-headline="1" style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(32px,7vw,40px);line-height:1.15;letter-spacing:-0.01em;text-wrap:pretty;">Was wäre, wenn jedes deiner Meetings eine echte <span data-mark="1" style="background-image:linear-gradient(#FECC32,#FECC32);background-repeat:no-repeat;background-position:0 92%;background-size:100% 52%;border-radius:0.35em 0.15em 0.45em 0.2em / 0.3em 0.5em 0.25em 0.45em;padding:0 0.14em;margin:0 -0.06em;-webkit-box-decoration-break:clone;box-decoration-break:clone;">Chance</span> wäre?</h2>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.5;color:#1C2236;max-width:560px;text-wrap:pretty;">Spoiler: Jedes Meeting kann eine echte Chance sein – wenn du willst.</p>
+    </header>
+
+    <section style="display:grid;grid-template-columns:minmax(0,1fr);gap:20px;">
+      <h3 data-reveal="1" style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Der Hack in Kürze</h3>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.6;text-wrap:pretty;max-width:620px;">Veränderung beginnt im Kopf. Das richtige Mindset ist der wichtigste Erfolgsfaktor für gute Meetings.&nbsp;</p>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.6;text-wrap:pretty;max-width:620px;">Jedes Meeting ist eine Chance. Wenn du weisst, was du brauchst, wenn du weisst, wer dir dabei helfen kann, und wenn sich die Leute dann auch noch die Zeit gemeinsam freihalten – dann kann (fast) nichts mehr schiefgehen.&nbsp;<br><br>Jedes Meeting ist eine Chance für dein Thema, für dein Projekt, für eure Entwicklung oder um Neues zu schaffen.</p>
+    </section>
+
+
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:20px;">
+      <h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Deine Chance</h3>
+      <p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Nimm dein nächstes Meeting. Egal welches. Und beende diesen Satz.</p>
+      <label style="display:flex;flex-direction:column;gap:8px;"><span style="font-size:15px;font-weight:600;color:#4F5466;">Dein nächstes Meeting:</span><input type="text" value="{{ meeting }}" onChange="{{ setMeeting }}" placeholder="Zum Beispiel: Wochenplanung Team" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6"></label>
+      <p style="margin:8px 0 0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(26px,4.6vw,38px);line-height:1.2;text-wrap:pretty;">Dieses Meeting ist eine <span style="">Chance</span>, weil …</p>
+      <sc-if value="{{ showChips }}" hint-placeholder-val="{{ true }}"><div style="display:flex;flex-wrap:wrap;gap:10px;"><sc-if value="{{ chipList_0._ok }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ chipList_0.pick }}" aria-pressed="{{ chipList_0.sel }}" title="{{ chipList_0.title }}" style="display:inline-flex;align-items:center;padding:10px 16px;min-height:44px;border-radius:99px;border:2px solid {{ chipList_0.border }};background:{{ chipList_0.bg }};color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:all 0.25s;font-family:inherit;" style-hover="transform:translateY(-2px)">… wir eine Entscheidung treffen</button></sc-if><sc-if value="{{ chipList_1._ok }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ chipList_1.pick }}" aria-pressed="{{ chipList_1.sel }}" title="{{ chipList_1.title }}" style="display:inline-flex;align-items:center;padding:10px 16px;min-height:44px;border-radius:99px;border:2px solid {{ chipList_1.border }};background:{{ chipList_1.bg }};color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:all 0.25s;font-family:inherit;" style-hover="transform:translateY(-2px)">… wir etwas lernen</button></sc-if><sc-if value="{{ chipList_2._ok }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ chipList_2.pick }}" aria-pressed="{{ chipList_2.sel }}" title="{{ chipList_2.title }}" style="display:inline-flex;align-items:center;padding:10px 16px;min-height:44px;border-radius:99px;border:2px solid {{ chipList_2.border }};background:{{ chipList_2.bg }};color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:all 0.25s;font-family:inherit;" style-hover="transform:translateY(-2px)">… das Team zusammenwächst</button></sc-if><sc-if value="{{ chipList_3._ok }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ chipList_3.pick }}" aria-pressed="{{ chipList_3.sel }}" title="{{ chipList_3.title }}" style="display:inline-flex;align-items:center;padding:10px 16px;min-height:44px;border-radius:99px;border:2px solid {{ chipList_3.border }};background:{{ chipList_3.bg }};color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:all 0.25s;font-family:inherit;" style-hover="transform:translateY(-2px)">… ein Projekt vorankommt</button></sc-if></div></sc-if>
+      <label style="display:flex;flex-direction:column;gap:8px;"><span style="font-size:15px;font-weight:600;color:#4F5466;">Oder in deinen Worten:</span><input type="text" value="{{ because }}" onChange="{{ setBecause }}" placeholder="Zum Beispiel: wir endlich die offene Entscheidung treffen" aria-label="Fortsetzung des Satzes" style="width:100%;padding:13px 16px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.4;color:#1C2236;outline:none;font-family:inherit;" style-focus="border-color:#50BDC6"></label>
+      <sc-if value="{{ showTip }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;text-wrap:pretty;">Fällt dir nichts ein? Dann sitzt du vielleicht in einem überflüssigen Meeting. Auch eine Erkenntnis.</p></sc-if>
+      <sc-if value="{{ hasSentence }}" hint-placeholder-val="{{ false }}">
+        <div data-anim="1" style="display:flex;flex-direction:column;gap:12px;padding:28px;border-radius:14px;background:#FFF6DC;animation:slideIn 0.5s cubic-bezier(.2,.8,.2,1);">
+          <span style="font-size:15px;font-weight:600;color:#4F5466;">{{ meetingLabel }}</span>
+          <p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-style:italic;font-size:22px;line-height:1.4;color:#1C2236;">«Dieses Meeting ist eine Chance, weil {{ becauseClean }}.»</p>
+        </div>
+      </sc-if>
+    </section>
+
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:16px;padding:36px;border-radius:14px;background:#1C2236;color:#FFFFFF;"><h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;color:#CEDFF8;">Dein Mantra</h3>
+      <p data-anim="1" style="margin:0;font-size:clamp(22px,4vw,32px);font-weight:600;letter-spacing:0.06em;line-height:1.3;animation:{{ mantraAnim }};">JEDES MEETING IST EINE CHANCE.</p>
+      <p style="margin:0;font-size:17px;line-height:1.6;color:#CEDFF8;text-wrap:pretty;">Sage es dreimal, bevor du in dein nächstes Meeting gehst. Und in jedes danach.</p>
+      <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:6px;">
+        <button type="button" onClick="{{ sayMantra }}" data-mantra="1" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;min-height:44px;border-radius:99px;border:none;background:#FECC32;color:#1C2236;font-size:15px;font-weight:600;cursor:pointer;transition:transform 0.2s,background 0.3s,opacity 0.3s;" style-hover="transform:translateY(-2px)">Dreimal gesagt</button>
+        <span style="display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:{{ mantraCircleBg }};color:#1C2236;font-weight:600;font-size:16px;transition:background 0.3s;">{{ mantra }}</span>
+      </div></section>
+
+    <sc-if value="{{ done }}" hint-placeholder-val="{{ false }}"><section data-reveal="1" style="display:flex;flex-direction:column;gap:24px;padding:40px 36px;border-radius:14px;background:#FFF6DC;border:2px solid #FECC32;">
+  
+  <p style="margin:0;font-size:17px;line-height:1.6;color:#1C2236;max-width:620px;text-wrap:pretty;">Du hast deinem nächsten Meeting gerade einen Sinn gegeben. Das machen die wenigsten. Nimm den Satz mit in den Raum.</p>
+  
+  <p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-style:italic;font-size:22px;line-height:1.4;color:#1C2236;">«Alle können ein Meeting besser machen.»</p></section></sc-if>
+    <div style="display:flex;justify-content:flex-end;"><button type="button" onClick="{{ nextMeeting }}" style="background:none;border:none;padding:8px 0;min-height:44px;font-size:15px;color:#4F5466;cursor:pointer;text-decoration:underline;font-family:inherit;">Zurücksetzen</button></div>
+  </main>
+
+  <sc-if value="{{ toastVisible }}" hint-placeholder-val="{{ false }}">
+    <div role="status" data-om-ignore="true" style="position:fixed;left:50%;bottom:32px;transform:translateX(-50%);z-index:50;padding:14px 22px;border-radius:99px;background:#1C2236;color:#FFFFFF;font-size:16px;font-weight:600;box-shadow:0 12px 32px rgba(28,34,54,0.25);animation:toastIn 0.35s cubic-bezier(.2,.8,.2,1);max-width:calc(100vw - 32px);text-align:center;line-height:1.35;">{{ toastText }}</div>
+  </sc-if>
+  <canvas ref="{{ canvasRef }}" aria-hidden="true" data-om-ignore="true" inert="" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40;"></canvas>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;showChips&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Verhalten&quot;},&quot;showTip&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Verhalten&quot;},&quot;confettiIntensity&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:1,&quot;min&quot;:0.3,&quot;max&quot;:2.5,&quot;step&quot;:0.1,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Verhalten&quot;}}">
+const KEY = 'hof-hack1'; const PERSIST = ['meeting', 'because', 'mantra'];
+const CHIPS = ['… wir eine Entscheidung treffen', '… ich etwas lerne', '… das Team zusammenwächst', '… ein Projekt vorankommt'];
+class Component extends DCLogic {
+  state = { meeting: '', because: '', mantra: 0, tip: false, mantraAnim: 'none' };
+
+  canvasRef = React.createRef();
+  componentDidMount() { import('./hack-shared.js').then((HM) => { this.HM = HM; HM.boot(this, KEY, PERSIST); document.documentElement.lang = 'de-CH'; HM.drawMarks && HM.drawMarks(); this.onBoot && this.onBoot(); }); }
+  componentDidUpdate() { this.reveal && this.reveal(); }
+  componentWillUnmount() { clearInterval(this._iv); clearTimeout(this._tt); }
+  save(p, cb) { this.setState(p, cb); }
+  toast() {} burstEl() {} rain() {} copy() {}
+  tg(on) { return { on: !!on, bg: on ? '#50BDC6' : '#CEDFF8', knob: on ? 'translateX(22px)' : 'translateX(0)' }; }
+  chips(options, selected, pick, tone) {
+    const on = tone === 'yel' ? { bg: '#FECC32', border: '#FECC32' } : tone === 'ora' ? { bg: '#F3978E', border: '#EF774E' } : { bg: '#A6E2E4', border: '#50BDC6' };
+    return options.map((o) => { const obj = typeof o === 'object' ? o : { value: o, label: o }; const sel = Array.isArray(selected) ? selected.includes(obj.value) : selected === obj.value;
+      return { title: '', ...obj, sel, bg: sel ? on.bg : '#FFFFFF', border: sel ? on.border : '#CEDFF8', pick: () => pick(obj.value) }; });
+  }
+  acc(list, openId, doneMap, toggleOpen) {
+    return list.map((it, i) => { const d = !!(doneMap && doneMap[it.id]), isOpen = openId === it.id; return { ...it, num: it.num || ('0' + (i + 1)), done: d, isOpen,
+      bg: d ? '#A6E2E4' : '#FFFFFF', border: d ? '#50BDC6' : isOpen ? '#CEDFF8' : '#F3F3F3', shadow: isOpen ? '0 16px 40px rgba(28,34,54,0.10)' : 'none',
+      checkBg: d ? '#50BDC6' : 'transparent', checkBorder: d ? '#50BDC6' : '#CEDFF8', mark: d ? '✓' : '',
+      chevron: isOpen ? 'rotate(225deg) translate(-2px,-2px)' : 'rotate(45deg) translate(-2px,-2px)', rows: isOpen ? '1fr' : '0fr',
+      open: () => toggleOpen(isOpen ? null : it.id) }; });
+  }
+  common() { return { toastVisible: !!this.state.toast, toastText: this.state.toast || '', canvasRef: this.canvasRef, note: this.state.note || '', setNote: (e) => this.save({ note: e.target.value }) }; }
+  ev(key, transform) { return (e) => { const v = transform ? transform(e.target.value) : e.target.value; this.save({ [key]: v }); }; }
+  move(list, from, to) { const a = list.slice(); const [it] = a.splice(from, 1); a.splice(to, 0, it); return a; }
+  dragProps(listKey, idx) { return {
+    dragStart: (e) => { this._drag = idx; try { e.dataTransfer.effectAllowed = 'move'; e.dataTransfer.setData('text/plain', String(idx)); } catch (x) {} },
+    dragOver: (e) => { e.preventDefault(); },
+    drop: (e) => { e.preventDefault(); const from = this._drag; if (from == null || from === idx) return; this.save({ [listKey]: this.move(this.state[listKey], from, idx) }); this._drag = null; },
+    up: () => { if (idx > 0) this.save({ [listKey]: this.move(this.state[listKey], idx, idx - 1) }); },
+    down: () => { const l = this.state[listKey]; if (idx < l.length - 1) this.save({ [listKey]: this.move(this.state[listKey], idx, idx + 1) }); },
+  }; }
+
+  onBoot() { this._tipT = setTimeout(() => { if (!this.state.because) this.setState({ tip: true }); }, 20000); }
+  words(v) { return (v ?? this.state.because).trim().split(/\s+/).filter(Boolean).length; }
+  sayMantra() {
+    if (this.state.mantra >= 3) return;
+    const m = this.state.mantra + 1;
+    this.save({ mantra: m });
+    if (m === 3) {
+      this.burstEl('[data-mantra]', 90);
+      this.setState({ mantraAnim: 'pulse 0.6s ease' }); setTimeout(() => this.setState({ mantraAnim: 'none' }), 700);
+      if (this.words() >= 3) setTimeout(() => this.rain(), 400);
+    }
+  }
+  setBecause(v) { const had = this.words() >= 3, has = this.words(v) >= 3; this.save({ because: v }); if (!had && has && this.state.mantra >= 3) this.rain(); }
+  renderVals0() {
+    const s = this.state, has = this.words() >= 3;
+    return { ...this.common(), meeting: s.meeting, because: s.because, setMeeting: this.ev('meeting'), setBecause: (e) => this.setBecause(e.target.value),
+      chipList: this.chips(CHIPS, null, (v) => this.setBecause(v.replace(/^…\s*/, ''))), showChips: this.props.showChips ?? true,
+      showTip: (this.props.showTip ?? true) && s.tip && !s.because, hasSentence: has, becauseClean: s.because.trim().replace(/[.!?\s]+$/, ''),
+      meetingLabel: s.meeting.trim() || 'Dein nächstes Meeting', mantra: s.mantra, mantraAnim: s.mantraAnim, mantraCircleBg: s.mantra >= 3 ? '#50BDC6' : '#FFF6DC',
+      sayMantra: () => this.sayMantra(), done: has && s.mantra >= 3, nextMeeting: () => this.save({ meeting: '', because: '', tip: false }) };
+  }
+  renderVals() { const v = this.renderVals0(); for (const k of ["chipList"]) { (v[k] || []).forEach((it, i) => { v[k + '_' + i] = { _ok: true, ...it }; }); } return v; }
+}
+</script>
+</body>
+</html>

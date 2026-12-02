@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Hack 8 · Check-in · House of Future Skills</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;padding:0;background:#FFFFFF;color:#1C2236;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#1C2236;text-decoration:underline;text-decoration-color:#FECC32;text-decoration-thickness:2px}
+a:hover{color:#1C2236;text-decoration-color:#50BDC6}
+textarea,button,input{font-family:inherit}
+button:disabled{opacity:0.45;cursor:not-allowed}
+@keyframes blobA{0%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:58% 42% 61% 39%/45% 55% 45% 55%}25%{transform:translate(-220px,120px) rotate(25deg) scale(1.25,0.85);border-radius:30% 70% 40% 60%/65% 30% 70% 35%}50%{transform:translate(-380px,320px) rotate(50deg) scale(0.9,1.2);border-radius:70% 30% 65% 35%/35% 70% 30% 65%}75%{transform:translate(-160px,420px) rotate(20deg) scale(1.15);border-radius:45% 55% 30% 70%/60% 40% 60% 40%}100%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:58% 42% 61% 39%/45% 55% 45% 55%}}
+@keyframes blobB{0%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:45% 55% 52% 48%/55% 45% 55% 45%}25%{transform:translate(260px,-180px) rotate(-30deg) scale(0.85,1.3);border-radius:70% 30% 35% 65%/40% 70% 30% 60%}50%{transform:translate(480px,-80px) rotate(-55deg) scale(1.3,0.9);border-radius:35% 65% 70% 30%/65% 35% 65% 35%}75%{transform:translate(220px,180px) rotate(-15deg) scale(1.1);border-radius:60% 40% 30% 70%/30% 60% 40% 70%}100%{transform:translate(0,0) rotate(0deg) scale(1);border-radius:45% 55% 52% 48%/55% 45% 55% 45%}}
+@keyframes blobC{0%{transform:translate(0,0) scale(1) rotate(0deg);border-radius:50% 50% 40% 60%/55% 40% 60% 45%}25%{transform:translate(-200px,-260px) scale(1.3,0.8) rotate(35deg);border-radius:30% 70% 60% 40%/70% 30% 70% 30%}50%{transform:translate(-420px,-380px) scale(0.85,1.25) rotate(70deg);border-radius:65% 35% 30% 70%/40% 65% 35% 60%}75%{transform:translate(-240px,-120px) scale(1.2) rotate(30deg);border-radius:40% 60% 70% 30%/60% 40% 60% 40%}100%{transform:translate(0,0) scale(1) rotate(0deg);border-radius:50% 50% 40% 60%/55% 40% 60% 45%}}
+@keyframes toastIn{from{opacity:0;transform:translate(-50%,16px)}to{opacity:1;transform:translate(-50%,0)}}
+@keyframes slideIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes sheetUp{from{transform:translateY(100%)}to{transform:translateY(0)}}
+@keyframes popIn{from{opacity:0;transform:scale(0.94)}to{opacity:1;transform:scale(1)}}
+@media (prefers-reduced-motion: reduce){[data-blob]{animation:none !important}[data-reveal],[data-word],[data-mark]{transition:none !important}[data-anim]{animation:none !important}}
+</style>
+</helmet>
+
+<div style="position:relative;min-height:100vh;overflow:hidden;">
+  <div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none;z-index:0;">
+    <div data-blob="1" style="position:absolute;top:-120px;right:-140px;width:380px;height:350px;background:#A6E2E4;opacity:0.3;animation:blobA 38s ease-in-out infinite;"></div>
+    <div data-blob="2" style="position:absolute;top:36%;left:-180px;width:400px;height:370px;background:#A6E2E4;opacity:0.18;animation:blobB 46s ease-in-out infinite;"></div>
+    <div data-blob="3" style="position:absolute;bottom:-100px;right:-140px;width:340px;height:320px;background:#A6E2E4;opacity:0.25;animation:blobC 42s ease-in-out infinite;"></div>
+  </div>
+
+  <main data-screen-label="Hack 8" style="position:relative;z-index:1;max-width:760px;margin:0 auto;padding:28px 24px 140px;display:flex;flex-direction:column;gap:64px;">
+
+    <header style="display:flex;flex-direction:column;gap:24px;">
+      <div data-reveal="1" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:24px;">
+        <a href="./Uebersicht.dc.html" aria-label="House of Future Skills, zur Übersicht" style="display:inline-flex;align-items:center;min-height:44px;text-decoration:none;"><img src="./assets/logo-hofs.svg" alt="House of Future Skills" style="height:40px;width:auto;display:block;"></a>
+        <span style="font-size:15px;font-weight:600;color:#4F5466;">Happy Meeting · Hack 8 von 13</span>
+      </div>
+      <h2 data-reveal="1" data-headline="1" style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:clamp(32px,7vw,40px);line-height:1.15;letter-spacing:-0.01em;text-wrap:pretty;">Alle sind da. Was ist jetzt der <span data-mark="1" style="background-image:linear-gradient(#FECC32,#FECC32);background-repeat:no-repeat;background-position:0 92%;background-size:100% 52%;border-radius:0.35em 0.15em 0.45em 0.2em / 0.3em 0.5em 0.25em 0.45em;padding:0 0.14em;margin:0 -0.06em;-webkit-box-decoration-break:clone;box-decoration-break:clone;">beste Start?</span></h2>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.55;color:#1C2236;max-width:560px;text-wrap:pretty;">Spoiler: Nicht die Agenda. <br>Ein Check-in. Zwei Minuten, die den Start des Meetings positiv beeinflussen.</p>
+    </header>
+
+    <section style="display:grid;grid-template-columns:minmax(0,1fr);gap:16px;">
+      <h3 data-reveal="1" style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Der Hack in Kürze</h3>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.6;text-wrap:pretty;max-width:620px;">Der Check-in holt den Geist in den Raum, in dem der Körper schon sitzt. Mails, To-dos, der letzte Anruf werden leiser. Der Fokus geht auf das, was jetzt kommt.</p>
+      <p data-reveal="1" style="margin:0;font-size:18px;line-height:1.6;text-wrap:pretty;max-width:620px;">Zwei Pfade stehen dir offen: der persönliche und der fachliche. <strong style="font-weight:600;">Beide sind gut.</strong> Diese Seite hilft dir, für dein nächstes Meeting den richtigen zu wählen.</p>
+    </section>
+
+    <div aria-live="polite" style="display:flex;flex-direction:column;gap:64px;">
+    <sc-if value="{{ ready }}" hint-placeholder-val="{{ false }}"><section data-anim="1" style="display:flex;flex-direction:column;gap:20px;animation:slideIn 0.5s cubic-bezier(.2,.8,.2,1);">
+      
+      
+      
+      <h3 style="margin:16px 0 0;font-size:25px;font-weight:600;line-height:1.2;">Wähle einen Check-in</h3>
+      <p style="margin:0;font-size:15px;line-height:1.5;color:#4F5466;text-wrap:pretty;">Zwei Stapel zum Durchblättern. Ein Tap auf die Karte zeigt die nächste.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:28px 24px;align-items:flex-start;">
+        <div style="display:flex;flex-direction:column;gap:14px;flex:1 1 280px;min-width:0;">
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;"><span style="font-size:17px;font-weight:600;">Persönlich</span><span style="margin-left:auto;font-size:15px;color:#4F5466;">{{ stP.count }}</span></div>
+          <div data-stack="1" style="position:relative;display:grid;margin:0 6px 22px;">
+            <div aria-hidden="true" style="position:absolute;inset:0;border-radius:22px;background:#FFF6DC;border:2px solid #FFFFFF;box-shadow:0 2px 8px rgba(28,34,54,0.10);transform:translateY(20px) rotate(3deg);"></div>
+            <div aria-hidden="true" style="position:absolute;inset:0;border-radius:22px;background:#FFF6DC;border:2px solid #FFFFFF;box-shadow:0 2px 8px rgba(28,34,54,0.10);transform:translateY(10px) rotate(-2.5deg);"></div>
+            <div onClick="{{ methods_0.next }}" data-card="1" style="grid-area:1 / 1;position:relative;display:flex;flex-direction:column;gap:12px;min-height:250px;padding:20px;border-radius:22px;border:2px solid {{ methods_0.border }};background:#FFF6DC;box-shadow:0 4px 14px rgba(28,34,54,0.12);cursor:pointer;opacity:{{ methods_0.op }};transform:{{ methods_0.tf }};z-index:{{ methods_0.z }};visibility:{{ methods_0.vis }};pointer-events:{{ methods_0.pe }};transition:{{ methods_0.tr }};">
+              <h4 style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:28px;line-height:1.12;text-wrap:pretty;">Stimmungsabfrage</h4>
+              <p style="margin:0;font-size:16px;line-height:1.55;color:#1C2236;text-wrap:pretty;flex:1;">Alle teilen kurz mit, wie sie sich gerade fühlen.</p>
+              <div style="display:flex;flex-direction:column;gap:4px;"><span style="font-size:13px;font-weight:600;color:#4F5466;">Die Frage</span><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-style:italic;font-size:19px;line-height:1.35;color:#1C2236;text-wrap:pretty;">«Wie geht es dir gerade?»</p></div>
+              <div style="display:flex;align-items:center;gap:8px;"><button type="button" onClick="{{ methods_0.take }}" style="display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;min-height:48px;border-radius:99px;border:none;background:{{ methods_0.btnBg }};color:#1C2236;font-size:16px;font-weight:600;cursor:pointer;font-family:inherit;transition:background 0.25s;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">{{ methods_0.btnLabel }}</button><span style="flex:1;"></span><button type="button" onClick="{{ methods_0.prevB }}" aria-label="Zurück" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">‹</button><button type="button" onClick="{{ methods_0.nextB }}" aria-label="Weiter" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">›</button></div>
+            </div>
+            <div onClick="{{ methods_1.next }}" data-card="1" style="grid-area:1 / 1;position:relative;display:flex;flex-direction:column;gap:12px;min-height:250px;padding:20px;border-radius:22px;border:2px solid {{ methods_1.border }};background:#FFF6DC;box-shadow:0 4px 14px rgba(28,34,54,0.12);cursor:pointer;opacity:{{ methods_1.op }};transform:{{ methods_1.tf }};z-index:{{ methods_1.z }};visibility:{{ methods_1.vis }};pointer-events:{{ methods_1.pe }};transition:{{ methods_1.tr }};">
+              <h4 style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:28px;line-height:1.12;text-wrap:pretty;">Erwartungen teilen</h4>
+              <p style="margin:0;font-size:16px;line-height:1.55;color:#1C2236;text-wrap:pretty;flex:1;">Alle sagen, was sie sich vom Meeting erhoffen. Das vermeidet Missverständnisse.</p>
+              <div style="display:flex;flex-direction:column;gap:4px;"><span style="font-size:13px;font-weight:600;color:#4F5466;">Die Frage</span><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-style:italic;font-size:19px;line-height:1.35;color:#1C2236;text-wrap:pretty;">«Was erhoffst du dir von diesem Meeting?»</p></div>
+              <div style="display:flex;align-items:center;gap:8px;"><button type="button" onClick="{{ methods_1.take }}" style="display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;min-height:48px;border-radius:99px;border:none;background:{{ methods_1.btnBg }};color:#1C2236;font-size:16px;font-weight:600;cursor:pointer;font-family:inherit;transition:background 0.25s;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">{{ methods_1.btnLabel }}</button><span style="flex:1;"></span><button type="button" onClick="{{ methods_1.prevB }}" aria-label="Zurück" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">‹</button><button type="button" onClick="{{ methods_1.nextB }}" aria-label="Weiter" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">›</button></div>
+            </div>
+            <div onClick="{{ methods_2.next }}" data-card="1" style="grid-area:1 / 1;position:relative;display:flex;flex-direction:column;gap:12px;min-height:250px;padding:20px;border-radius:22px;border:2px solid {{ methods_2.border }};background:#FFF6DC;box-shadow:0 4px 14px rgba(28,34,54,0.12);cursor:pointer;opacity:{{ methods_2.op }};transform:{{ methods_2.tf }};z-index:{{ methods_2.z }};visibility:{{ methods_2.vis }};pointer-events:{{ methods_2.pe }};transition:{{ methods_2.tr }};">
+              <h4 style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:28px;line-height:1.12;text-wrap:pretty;">Persönliche Updates</h4>
+              <p style="margin:0;font-size:16px;line-height:1.55;color:#1C2236;text-wrap:pretty;flex:1;">Ein kurzes Update zur Arbeitssituation oder zu Privatem, das Einfluss auf die Arbeit haben könnte.</p>
+              <div style="display:flex;flex-direction:column;gap:4px;"><span style="font-size:13px;font-weight:600;color:#4F5466;">Die Frage</span><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-style:italic;font-size:19px;line-height:1.35;color:#1C2236;text-wrap:pretty;">«Was beschäftigt dich gerade, das wir wissen sollten?»</p></div>
+              <div style="display:flex;align-items:center;gap:8px;"><button type="button" onClick="{{ methods_2.take }}" style="display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;min-height:48px;border-radius:99px;border:none;background:{{ methods_2.btnBg }};color:#1C2236;font-size:16px;font-weight:600;cursor:pointer;font-family:inherit;transition:background 0.25s;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">{{ methods_2.btnLabel }}</button><span style="flex:1;"></span><button type="button" onClick="{{ methods_2.prevB }}" aria-label="Zurück" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">‹</button><button type="button" onClick="{{ methods_2.nextB }}" aria-label="Weiter" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">›</button></div>
+            </div>
+            <div onClick="{{ methods_3.next }}" data-card="1" style="grid-area:1 / 1;position:relative;display:flex;flex-direction:column;gap:12px;min-height:250px;padding:20px;border-radius:22px;border:2px solid {{ methods_3.border }};background:#FFF6DC;box-shadow:0 4px 14px rgba(28,34,54,0.12);cursor:pointer;opacity:{{ methods_3.op }};transform:{{ methods_3.tf }};z-index:{{ methods_3.z }};visibility:{{ methods_3.vis }};pointer-events:{{ methods_3.pe }};transition:{{ methods_3.tr }};">
+              <h4 style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:28px;line-height:1.12;text-wrap:pretty;">Dankbarkeitsrunde</h4>
+              <p style="margin:0;font-size:16px;line-height:1.55;color:#1C2236;text-wrap:pretty;flex:1;">Alle teilen etwas, wofür sie dankbar sind.</p>
+              <div style="display:flex;flex-direction:column;gap:4px;"><span style="font-size:13px;font-weight:600;color:#4F5466;">Die Frage</span><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-style:italic;font-size:19px;line-height:1.35;color:#1C2236;text-wrap:pretty;">«Wofür bist du heute dankbar?»</p></div>
+              <div style="display:flex;align-items:center;gap:8px;"><button type="button" onClick="{{ methods_3.take }}" style="display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;min-height:48px;border-radius:99px;border:none;background:{{ methods_3.btnBg }};color:#1C2236;font-size:16px;font-weight:600;cursor:pointer;font-family:inherit;transition:background 0.25s;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">{{ methods_3.btnLabel }}</button><span style="flex:1;"></span><button type="button" onClick="{{ methods_3.prevB }}" aria-label="Zurück" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">‹</button><button type="button" onClick="{{ methods_3.nextB }}" aria-label="Weiter" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">›</button></div>
+            </div>
+            <div onClick="{{ methods_4.next }}" data-card="1" style="grid-area:1 / 1;position:relative;display:flex;flex-direction:column;gap:12px;min-height:250px;padding:20px;border-radius:22px;border:2px solid {{ methods_4.border }};background:#FFF6DC;box-shadow:0 4px 14px rgba(28,34,54,0.12);cursor:pointer;opacity:{{ methods_4.op }};transform:{{ methods_4.tf }};z-index:{{ methods_4.z }};visibility:{{ methods_4.vis }};pointer-events:{{ methods_4.pe }};transition:{{ methods_4.tr }};">
+              <h4 style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:28px;line-height:1.12;text-wrap:pretty;">Rose und Dorn</h4>
+              <p style="margin:0;font-size:16px;line-height:1.55;color:#1C2236;text-wrap:pretty;flex:1;">Etwas Positives («Rose») und etwas Herausforderndes («Dorn») aus der vergangenen Woche.</p>
+              <div style="display:flex;flex-direction:column;gap:4px;"><span style="font-size:13px;font-weight:600;color:#4F5466;">Die Frage</span><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-style:italic;font-size:19px;line-height:1.35;color:#1C2236;text-wrap:pretty;">«Was war deine Rose und was dein Dorn der letzten Woche?»</p></div>
+              <div style="display:flex;align-items:center;gap:8px;"><button type="button" onClick="{{ methods_4.take }}" style="display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;min-height:48px;border-radius:99px;border:none;background:{{ methods_4.btnBg }};color:#1C2236;font-size:16px;font-weight:600;cursor:pointer;font-family:inherit;transition:background 0.25s;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">{{ methods_4.btnLabel }}</button><span style="flex:1;"></span><button type="button" onClick="{{ methods_4.prevB }}" aria-label="Zurück" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">‹</button><button type="button" onClick="{{ methods_4.nextB }}" aria-label="Weiter" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">›</button></div>
+            </div>
+            <div onClick="{{ methods_5.next }}" data-card="1" style="grid-area:1 / 1;position:relative;display:flex;flex-direction:column;gap:12px;min-height:250px;padding:20px;border-radius:22px;border:2px solid {{ methods_5.border }};background:#FFF6DC;box-shadow:0 4px 14px rgba(28,34,54,0.12);cursor:pointer;opacity:{{ methods_5.op }};transform:{{ methods_5.tf }};z-index:{{ methods_5.z }};visibility:{{ methods_5.vis }};pointer-events:{{ methods_5.pe }};transition:{{ methods_5.tr }};">
+              <h4 style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:28px;line-height:1.12;text-wrap:pretty;">Highlight des Tages</h4>
+              <p style="margin:0;font-size:16px;line-height:1.55;color:#1C2236;text-wrap:pretty;flex:1;">Der persönliche Höhepunkt des Tages oder der Woche.</p>
+              <div style="display:flex;flex-direction:column;gap:4px;"><span style="font-size:13px;font-weight:600;color:#4F5466;">Die Frage</span><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-style:italic;font-size:19px;line-height:1.35;color:#1C2236;text-wrap:pretty;">«Was war dein Highlight heute oder diese Woche?»</p></div>
+              <div style="display:flex;align-items:center;gap:8px;"><button type="button" onClick="{{ methods_5.take }}" style="display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;min-height:48px;border-radius:99px;border:none;background:{{ methods_5.btnBg }};color:#1C2236;font-size:16px;font-weight:600;cursor:pointer;font-family:inherit;transition:background 0.25s;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">{{ methods_5.btnLabel }}</button><span style="flex:1;"></span><button type="button" onClick="{{ methods_5.prevB }}" aria-label="Zurück" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">‹</button><button type="button" onClick="{{ methods_5.nextB }}" aria-label="Weiter" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">›</button></div>
+            </div>
+            <div onClick="{{ methods_6.next }}" data-card="1" style="grid-area:1 / 1;position:relative;display:flex;flex-direction:column;gap:12px;min-height:250px;padding:20px;border-radius:22px;border:2px solid {{ methods_6.border }};background:#FFF6DC;box-shadow:0 4px 14px rgba(28,34,54,0.12);cursor:pointer;opacity:{{ methods_6.op }};transform:{{ methods_6.tf }};z-index:{{ methods_6.z }};visibility:{{ methods_6.vis }};pointer-events:{{ methods_6.pe }};transition:{{ methods_6.tr }};">
+              <h4 style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:28px;line-height:1.12;text-wrap:pretty;">Erfolgserlebnisse</h4>
+              <p style="margin:0;font-size:16px;line-height:1.55;color:#1C2236;text-wrap:pretty;flex:1;">Ein kürzlich erreichter Erfolg. Steigert Motivation und Wertschätzung.</p>
+              <div style="display:flex;flex-direction:column;gap:4px;"><span style="font-size:13px;font-weight:600;color:#4F5466;">Die Frage</span><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-style:italic;font-size:19px;line-height:1.35;color:#1C2236;text-wrap:pretty;">«Was ist dir zuletzt richtig gut gelungen?»</p></div>
+              <div style="display:flex;align-items:center;gap:8px;"><button type="button" onClick="{{ methods_6.take }}" style="display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;min-height:48px;border-radius:99px;border:none;background:{{ methods_6.btnBg }};color:#1C2236;font-size:16px;font-weight:600;cursor:pointer;font-family:inherit;transition:background 0.25s;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">{{ methods_6.btnLabel }}</button><span style="flex:1;"></span><button type="button" onClick="{{ methods_6.prevB }}" aria-label="Zurück" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">‹</button><button type="button" onClick="{{ methods_6.nextB }}" aria-label="Weiter" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">›</button></div>
+            </div>
+            <div onClick="{{ methods_7.next }}" data-card="1" style="grid-area:1 / 1;position:relative;display:flex;flex-direction:column;gap:12px;min-height:250px;padding:20px;border-radius:22px;border:2px solid {{ methods_7.border }};background:#FFF6DC;box-shadow:0 4px 14px rgba(28,34,54,0.12);cursor:pointer;opacity:{{ methods_7.op }};transform:{{ methods_7.tf }};z-index:{{ methods_7.z }};visibility:{{ methods_7.vis }};pointer-events:{{ methods_7.pe }};transition:{{ methods_7.tr }};">
+              <h4 style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:28px;line-height:1.12;text-wrap:pretty;">Two Truths and a Lie</h4>
+              <p style="margin:0;font-size:16px;line-height:1.55;color:#1C2236;text-wrap:pretty;flex:1;">Drei Aussagen über sich, zwei wahr, eine falsch. Die anderen raten.</p>
+              <div style="display:flex;flex-direction:column;gap:4px;"><span style="font-size:13px;font-weight:600;color:#4F5466;">Die Frage</span><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-style:italic;font-size:19px;line-height:1.35;color:#1C2236;text-wrap:pretty;">«Welche drei Dinge erzählst du über dich, und welches davon ist gelogen?»</p></div>
+              <div style="display:flex;align-items:center;gap:8px;"><button type="button" onClick="{{ methods_7.take }}" style="display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;min-height:48px;border-radius:99px;border:none;background:{{ methods_7.btnBg }};color:#1C2236;font-size:16px;font-weight:600;cursor:pointer;font-family:inherit;transition:background 0.25s;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">{{ methods_7.btnLabel }}</button><span style="flex:1;"></span><button type="button" onClick="{{ methods_7.prevB }}" aria-label="Zurück" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">‹</button><button type="button" onClick="{{ methods_7.nextB }}" aria-label="Weiter" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">›</button></div>
+            </div>
+
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:14px;flex:1 1 280px;min-width:0;">
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;"><span style="font-size:17px;font-weight:600;">Fachlich</span><span style="margin-left:auto;font-size:15px;color:#4F5466;">{{ stF.count }}</span></div>
+          <div data-stack="1" style="position:relative;display:grid;margin:0 6px 22px;">
+            <div aria-hidden="true" style="position:absolute;inset:0;border-radius:22px;background:#D3F1F2;border:2px solid #FFFFFF;box-shadow:0 2px 8px rgba(28,34,54,0.10);transform:translateY(20px) rotate(3deg);"></div>
+            <div aria-hidden="true" style="position:absolute;inset:0;border-radius:22px;background:#D3F1F2;border:2px solid #FFFFFF;box-shadow:0 2px 8px rgba(28,34,54,0.10);transform:translateY(10px) rotate(-2.5deg);"></div>
+            <div onClick="{{ methods_8.next }}" data-card="1" style="grid-area:1 / 1;position:relative;display:flex;flex-direction:column;gap:12px;min-height:250px;padding:20px;border-radius:22px;border:2px solid {{ methods_8.border }};background:#D3F1F2;box-shadow:0 4px 14px rgba(28,34,54,0.12);cursor:pointer;opacity:{{ methods_8.op }};transform:{{ methods_8.tf }};z-index:{{ methods_8.z }};visibility:{{ methods_8.vis }};pointer-events:{{ methods_8.pe }};transition:{{ methods_8.tr }};">
+              <h4 style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:28px;line-height:1.12;text-wrap:pretty;">Drei Worte</h4>
+              <p style="margin:0;font-size:16px;line-height:1.55;color:#1C2236;text-wrap:pretty;flex:1;">Der aktuelle Arbeitsstatus oder das aktuelle Projekt in drei Worten.</p>
+              <div style="display:flex;flex-direction:column;gap:4px;"><span style="font-size:13px;font-weight:600;color:#4F5466;">Die Frage</span><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-style:italic;font-size:19px;line-height:1.35;color:#1C2236;text-wrap:pretty;">«Wie steht dein Projekt gerade, in drei Worten?»</p></div>
+              <div style="display:flex;align-items:center;gap:8px;"><button type="button" onClick="{{ methods_8.take }}" style="display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;min-height:48px;border-radius:99px;border:none;background:{{ methods_8.btnBg }};color:#1C2236;font-size:16px;font-weight:600;cursor:pointer;font-family:inherit;transition:background 0.25s;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">{{ methods_8.btnLabel }}</button><span style="flex:1;"></span><button type="button" onClick="{{ methods_8.prevB }}" aria-label="Zurück" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">‹</button><button type="button" onClick="{{ methods_8.nextB }}" aria-label="Weiter" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">›</button></div>
+            </div>
+            <div onClick="{{ methods_9.next }}" data-card="1" style="grid-area:1 / 1;position:relative;display:flex;flex-direction:column;gap:12px;min-height:250px;padding:20px;border-radius:22px;border:2px solid {{ methods_9.border }};background:#D3F1F2;box-shadow:0 4px 14px rgba(28,34,54,0.12);cursor:pointer;opacity:{{ methods_9.op }};transform:{{ methods_9.tf }};z-index:{{ methods_9.z }};visibility:{{ methods_9.vis }};pointer-events:{{ methods_9.pe }};transition:{{ methods_9.tr }};">
+              <h4 style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:28px;line-height:1.12;text-wrap:pretty;">Erfolge und Herausforderungen</h4>
+              <p style="margin:0;font-size:16px;line-height:1.55;color:#1C2236;text-wrap:pretty;flex:1;">Ein kürzlicher Erfolg und eine aktuelle Herausforderung in der Arbeit.</p>
+              <div style="display:flex;flex-direction:column;gap:4px;"><span style="font-size:13px;font-weight:600;color:#4F5466;">Die Frage</span><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-style:italic;font-size:19px;line-height:1.35;color:#1C2236;text-wrap:pretty;">«Was lief zuletzt gut, und woran beisst du dir gerade die Zähne aus?»</p></div>
+              <div style="display:flex;align-items:center;gap:8px;"><button type="button" onClick="{{ methods_9.take }}" style="display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;min-height:48px;border-radius:99px;border:none;background:{{ methods_9.btnBg }};color:#1C2236;font-size:16px;font-weight:600;cursor:pointer;font-family:inherit;transition:background 0.25s;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">{{ methods_9.btnLabel }}</button><span style="flex:1;"></span><button type="button" onClick="{{ methods_9.prevB }}" aria-label="Zurück" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">‹</button><button type="button" onClick="{{ methods_9.nextB }}" aria-label="Weiter" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">›</button></div>
+            </div>
+            <div onClick="{{ methods_10.next }}" data-card="1" style="grid-area:1 / 1;position:relative;display:flex;flex-direction:column;gap:12px;min-height:250px;padding:20px;border-radius:22px;border:2px solid {{ methods_10.border }};background:#D3F1F2;box-shadow:0 4px 14px rgba(28,34,54,0.12);cursor:pointer;opacity:{{ methods_10.op }};transform:{{ methods_10.tf }};z-index:{{ methods_10.z }};visibility:{{ methods_10.vis }};pointer-events:{{ methods_10.pe }};transition:{{ methods_10.tr }};">
+              <h4 style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:28px;line-height:1.12;text-wrap:pretty;">Projekt-Update</h4>
+              <p style="margin:0;font-size:16px;line-height:1.55;color:#1C2236;text-wrap:pretty;flex:1;">Ein kurzes Update zum derzeit wichtigsten Projekt. Vertieft das Verständnis füreinander, deckt Synergien auf.</p>
+              <div style="display:flex;flex-direction:column;gap:4px;"><span style="font-size:13px;font-weight:600;color:#4F5466;">Die Frage</span><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-style:italic;font-size:19px;line-height:1.35;color:#1C2236;text-wrap:pretty;">«Wo steht dein wichtigstes Projekt gerade?»</p></div>
+              <div style="display:flex;align-items:center;gap:8px;"><button type="button" onClick="{{ methods_10.take }}" style="display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;min-height:48px;border-radius:99px;border:none;background:{{ methods_10.btnBg }};color:#1C2236;font-size:16px;font-weight:600;cursor:pointer;font-family:inherit;transition:background 0.25s;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">{{ methods_10.btnLabel }}</button><span style="flex:1;"></span><button type="button" onClick="{{ methods_10.prevB }}" aria-label="Zurück" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">‹</button><button type="button" onClick="{{ methods_10.nextB }}" aria-label="Weiter" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">›</button></div>
+            </div>
+            <div onClick="{{ methods_11.next }}" data-card="1" style="grid-area:1 / 1;position:relative;display:flex;flex-direction:column;gap:12px;min-height:250px;padding:20px;border-radius:22px;border:2px solid {{ methods_11.border }};background:#D3F1F2;box-shadow:0 4px 14px rgba(28,34,54,0.12);cursor:pointer;opacity:{{ methods_11.op }};transform:{{ methods_11.tf }};z-index:{{ methods_11.z }};visibility:{{ methods_11.vis }};pointer-events:{{ methods_11.pe }};transition:{{ methods_11.tr }};">
+              <h4 style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:28px;line-height:1.12;text-wrap:pretty;">Lernmomente</h4>
+              <p style="margin:0;font-size:16px;line-height:1.55;color:#1C2236;text-wrap:pretty;flex:1;">Etwas, das man kürzlich gelernt hat. Fachlich, geschäftlich oder persönlich.</p>
+              <div style="display:flex;flex-direction:column;gap:4px;"><span style="font-size:13px;font-weight:600;color:#4F5466;">Die Frage</span><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-style:italic;font-size:19px;line-height:1.35;color:#1C2236;text-wrap:pretty;">«Was hast du zuletzt gelernt?»</p></div>
+              <div style="display:flex;align-items:center;gap:8px;"><button type="button" onClick="{{ methods_11.take }}" style="display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;min-height:48px;border-radius:99px;border:none;background:{{ methods_11.btnBg }};color:#1C2236;font-size:16px;font-weight:600;cursor:pointer;font-family:inherit;transition:background 0.25s;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">{{ methods_11.btnLabel }}</button><span style="flex:1;"></span><button type="button" onClick="{{ methods_11.prevB }}" aria-label="Zurück" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">‹</button><button type="button" onClick="{{ methods_11.nextB }}" aria-label="Weiter" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">›</button></div>
+            </div>
+            <div onClick="{{ methods_12.next }}" data-card="1" style="grid-area:1 / 1;position:relative;display:flex;flex-direction:column;gap:12px;min-height:250px;padding:20px;border-radius:22px;border:2px solid {{ methods_12.border }};background:#D3F1F2;box-shadow:0 4px 14px rgba(28,34,54,0.12);cursor:pointer;opacity:{{ methods_12.op }};transform:{{ methods_12.tf }};z-index:{{ methods_12.z }};visibility:{{ methods_12.vis }};pointer-events:{{ methods_12.pe }};transition:{{ methods_12.tr }};">
+              <h4 style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:28px;line-height:1.12;text-wrap:pretty;">Prioritäten-Sharing</h4>
+              <p style="margin:0;font-size:16px;line-height:1.55;color:#1C2236;text-wrap:pretty;flex:1;">Die obersten zwei oder drei Prioritäten für die kommende Woche oder den kommenden Monat.</p>
+              <div style="display:flex;flex-direction:column;gap:4px;"><span style="font-size:13px;font-weight:600;color:#4F5466;">Die Frage</span><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-style:italic;font-size:19px;line-height:1.35;color:#1C2236;text-wrap:pretty;">«Was sind deine zwei bis drei Prioritäten für die kommende Woche?»</p></div>
+              <div style="display:flex;align-items:center;gap:8px;"><button type="button" onClick="{{ methods_12.take }}" style="display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;min-height:48px;border-radius:99px;border:none;background:{{ methods_12.btnBg }};color:#1C2236;font-size:16px;font-weight:600;cursor:pointer;font-family:inherit;transition:background 0.25s;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">{{ methods_12.btnLabel }}</button><span style="flex:1;"></span><button type="button" onClick="{{ methods_12.prevB }}" aria-label="Zurück" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">‹</button><button type="button" onClick="{{ methods_12.nextB }}" aria-label="Weiter" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;padding:0;border-radius:50%;border:2px solid #FFFFFF;background:#FFFFFF;color:#1C2236;font-size:22px;line-height:1;font-weight:600;cursor:pointer;font-family:inherit;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">›</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section></sc-if>
+
+    <sc-if value="{{ hasChosen }}" hint-placeholder-val="{{ false }}"><section data-chosen="1" style="display:flex;flex-direction:column;gap:14px;padding:28px 24px;border-radius:14px;background:rgba(254,204,50,0.5);color:#1C2236;">
+      <h3 style="margin:0;font-size:15px;font-weight:600;color:#1C2236;">Dein Check-in fürs nächste Meeting</h3>
+      <p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:400;font-size:32px;line-height:1.15;text-wrap:pretty;">{{ chosenName }}</p>
+      <p style="margin:0;font-size:18px;line-height:1.55;text-wrap:pretty;">{{ chosenDesc }}</p>
+      <div style="display:flex;flex-direction:column;gap:4px;"><span style="font-size:13px;font-weight:600;color:#4F5466;">Die Frage</span><p style="margin:0;font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-style:italic;font-size:19px;line-height:1.35;color:#1C2236;text-wrap:pretty;">{{ chosenQ }}</p></div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:6px;">
+        <button type="button" onClick="{{ copyChosen }}" style="display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;min-height:48px;border-radius:12px;border:2px solid #1C2236;background:transparent;color:#1C2236;font-size:18px;font-weight:600;cursor:pointer;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">Kopieren</button>
+      </div>
+    </section>
+    <section data-reveal="1" style="display:flex;flex-direction:column;gap:12px;padding:22px 24px;border-radius:14px;background:#FFF6DC;border:2px solid #FECC32;">
+      <h3 style="margin:0;font-size:15px;font-weight:600;color:#4F5466;">Reflexion</h3>
+      <p style="margin:0;font-size:17px;line-height:1.5;color:#1C2236;max-width:620px;text-wrap:pretty;">Wie hat der Check-in den Start deines Meetings verändert?</p>
+      <textarea value="{{ note }}" onChange="{{ setNote }}" rows="1" data-fill="1" placeholder="Schreibe hier deinen Merksatz …" aria-label="Dein Merksatz" style="width:100%;padding:11px 14px;min-height:48px;border-radius:14px;border:2px solid #CEDFF8;background:#FFFFFF;font-size:16px;line-height:1.5;color:#1C2236;outline:none;resize:vertical;" style-focus="border-color:#50BDC6"></textarea>
+      
+    </section></sc-if>
+
+    
+    </div>
+
+    
+
+    <sc-if value="{{ showOutro }}" hint-placeholder-val="{{ true }}"><section data-reveal="1" style="display:flex;flex-direction:column;gap:16px;padding:36px;border-radius:14px;background:#1C2236;color:#FFFFFF;">
+      <h3 style="margin:0;font-size:15px;font-weight:600;color:#CEDFF8;">Eine Sache noch</h3>
+      <p style="margin:0;font-size:20px;line-height:1.5;color:#FFFFFF;text-wrap:pretty;max-width:560px;">Du kannst mit fachlichen Check-ins anfangen und, sobald die Gruppe eingespielt ist, zu persönlichen wechseln. Wechsle ab, je nach Thema und Stimmung. Achte nur darauf, insgesamt nicht zu viel Zeit zu brauchen.</p>
+    </section></sc-if>
+    <div style="display:flex;justify-content:flex-end;"><button type="button" onClick="{{ clear }}" style="background:none;border:none;padding:8px 0;min-height:44px;font-size:15px;color:#4F5466;cursor:pointer;text-decoration:underline;" style-focus="outline:3px solid #50BDC6;outline-offset:2px">Zurücksetzen</button></div>
+  </main>
+
+  <sc-if value="{{ toastVisible }}" hint-placeholder-val="{{ false }}">
+    <div role="status" data-om-ignore="true" style="position:fixed;left:50%;bottom:92px;transform:translateX(-50%);z-index:70;padding:14px 22px;border-radius:99px;background:#1C2236;color:#FFFFFF;font-size:15px;font-weight:600;box-shadow:0 12px 32px rgba(28,34,54,0.25);animation:toastIn 0.35s cubic-bezier(.2,.8,.2,1);max-width:calc(100vw - 32px);text-align:center;line-height:1.35;">{{ toastText }}</div>
+  </sc-if>
+  <canvas ref="{{ canvasRef }}" aria-hidden="true" data-om-ignore="true" inert="" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:80;"></canvas>
+</div></x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;showOutro&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Verhalten&quot;},&quot;confettiIntensity&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:1,&quot;min&quot;:0.3,&quot;max&quot;:2.5,&quot;step&quot;:0.1,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Verhalten&quot;}}">
+const KEY = 'hof-hack8'; const PERSIST = ['q1', 'q2', 'q3', 'q4', 'chosen', 'history', 'note'];
+const Q1 = ['Neu zusammengewürfelt', 'Kennt sich', 'Eingespielt'], Q2 = ['Angespannt', 'Neutral', 'Gelöst'], Q3 = ['bis 30 Minuten', '30 bis 60', 'über 60'], Q4 = ['bis 6', '7 bis 12', 'mehr als 12'];
+const PATHS = { pers: { name: 'Der persönliche Check-in', text: 'Lassen wir Teilnehmende nicht nur als Teilnehmende teilnehmen, sondern als die Menschen, die sie sind. Der persönliche Check-in fördert Vertrauen, Empathie und damit die Basis für psychologische Sicherheit.' },
+  fach: { name: 'Der fachliche Check-in', text: 'Vertrauen ist gut. Fachwissen ist besser. Der fachliche Check-in bringt alle auf den gleichen Informationsstand und schafft Bewusstsein für die aktuelle Arbeitssituation aller.' } };
+const M = {
+  'Stimmungsabfrage': 'Alle teilen kurz mit, wie sie sich gerade fühlen.',
+  'Erwartungen teilen': 'Alle sagen, was sie sich vom Meeting erhoffen. Das vermeidet Missverständnisse.',
+  'Persönliche Updates': 'Ein kurzes Update zur Arbeitssituation oder zu Privatem, das Einfluss auf die Arbeit haben könnte.',
+  'Dankbarkeitsrunde': 'Alle teilen etwas, wofür sie dankbar sind.',
+  'Rose und Dorn': 'Etwas Positives («Rose») und etwas Herausforderndes («Dorn») aus der vergangenen Woche.',
+  'Highlight des Tages': 'Der persönliche Höhepunkt des Tages oder der Woche.',
+  'Erfolgserlebnisse': 'Ein kürzlich erreichter Erfolg. Steigert Motivation und Wertschätzung.',
+  'Two Truths and a Lie': 'Drei Aussagen über sich, zwei wahr, eine falsch. Die anderen raten.',
+  'Drei Worte': 'Der aktuelle Arbeitsstatus oder das aktuelle Projekt in drei Worten.',
+  'Erfolge und Herausforderungen': 'Ein kürzlicher Erfolg und eine aktuelle Herausforderung in der Arbeit.',
+  'Projekt-Update': 'Ein kurzes Update zum derzeit wichtigsten Projekt. Vertieft das Verständnis füreinander, deckt Synergien auf.',
+  'Lernmomente': 'Etwas, das man kürzlich gelernt hat. Fachlich, geschäftlich oder persönlich.',
+  'Prioritäten-Sharing': 'Die obersten zwei oder drei Prioritäten für die kommende Woche oder den kommenden Monat.',
+};
+const QS = {
+  'Stimmungsabfrage': '«Wie geht es dir gerade?»',
+  'Erwartungen teilen': '«Was erhoffst du dir von diesem Meeting?»',
+  'Persönliche Updates': '«Was beschäftigt dich gerade, das wir wissen sollten?»',
+  'Dankbarkeitsrunde': '«Wofür bist du heute dankbar?»',
+  'Rose und Dorn': '«Was war deine Rose und was dein Dorn der letzten Woche?»',
+  'Highlight des Tages': '«Was war dein Highlight heute oder diese Woche?»',
+  'Erfolgserlebnisse': '«Was ist dir zuletzt richtig gut gelungen?»',
+  'Two Truths and a Lie': '«Welche drei Dinge erzählst du über dich, und welches davon ist gelogen?»',
+  'Drei Worte': '«Wie steht dein Projekt gerade, in drei Worten?»',
+  'Erfolge und Herausforderungen': '«Was lief zuletzt gut, und woran beisst du dir gerade die Zähne aus?»',
+  'Projekt-Update': '«Wo steht dein wichtigstes Projekt gerade?»',
+  'Lernmomente': '«Was hast du zuletzt gelernt?»',
+  'Prioritäten-Sharing': '«Was sind deine zwei bis drei Prioritäten für die kommende Woche?»',
+};
+const QK = ['q1', 'q2', 'q3', 'q4'];
+class Component extends DCLogic {
+  state = { q1: null, q2: null, q3: null, q4: null, chosen: null, history: [], edit: null, overlay: null, wide: false, note: '', openM: null };
+  canvasRef = React.createRef(); panelRef = React.createRef(); closeRef = React.createRef();
+  componentDidMount() {
+    document.documentElement.lang = 'de-CH'; this.fitStacks(); document.fonts && document.fonts.ready && document.fonts.ready.then(() => this.fitStacks());
+    this._rs = () => { this.fitStacks(); const w = window.innerWidth >= 640; if (w !== this.state.wide) this.setState({ wide: w }); }; this._rs(); window.addEventListener('resize', this._rs);
+    this._kd = (e) => {
+      if (!this.state.overlay) return;
+      if (e.key === 'Escape') { this.closeOverlay(); return; }
+      if (e.key === 'Tab' && this.panelRef.current) { const f = this.panelRef.current.querySelectorAll('button'); if (!f.length) return; const first = f[0], last = f[f.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); } else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); } }
+    }; document.addEventListener('keydown', this._kd);
+    import('./hack-shared.js').then((HM) => { this.HM = HM; HM.boot(this, KEY, PERSIST); HM.drawMarks && HM.drawMarks(); });
+  }
+  componentDidUpdate(pp, ps) { this.fitStacks();
+    this.reveal && this.reveal();
+    const open = !!this.state.overlay;
+    if (open && !this._wasOpen) { document.body.style.overflow = 'hidden'; this.closeRef.current && this.closeRef.current.focus(); }
+    if (!open && this._wasOpen) { document.body.style.overflow = ''; this._opener && this._opener.focus && this._opener.focus(); }
+    this._wasOpen = open;
+  }
+  componentWillUnmount() { clearTimeout(this._tt); window.removeEventListener('resize', this._rs); document.removeEventListener('keydown', this._kd); document.body.style.overflow = ''; }
+  fitStacks() { const g = document.querySelectorAll('[data-stack]'); if (!g.length) return; g.forEach((el) => { el.style.minHeight = ''; }); let m = 0; g.forEach((el) => { m = Math.max(m, el.offsetHeight); }); g.forEach((el) => { el.style.minHeight = m + 'px'; }); }
+  save(p, cb) { this.setState(p, cb); }
+  toast() {} burstEl() {} rain() {} copy() {}
+  closeOverlay() { this.setState({ overlay: null }); }
+  chips(options, selected, pick) { return options.map((o) => { const sel = selected === o; return { sel, mark: sel ? '✓' : '', bg: sel ? '#FECC32' : '#FFFFFF', border: sel ? '#FECC32' : '#CEDFF8', pick: () => pick(o) }; }); }
+  answer(k, v) { this.save({ [k]: this.state[k] === v ? null : v, edit: null }, () => { const s = this.state; if (s.q1 && s.q2 && !this._pathToast) { this._pathToast = true; this.toast('Das ist dein Pfad.'); } }); }
+  path() { const s = this.state, q1 = Q1.includes(s.q1) ? s.q1 : Q1[1], q2 = Q2.includes(s.q2) ? s.q2 : Q2[1]; return q1 === Q1[0] || q2 !== Q2[2] ? 'fach' : 'pers'; }
+  methods() {
+    const s = this.state, big = s.q4 === 'mehr als 12', short = s.q3 === 'bis 30 Minuten'; let list;
+    if (s.q1 === 'Neu zusammengewürfelt') list = ['Two Truths and a Lie', 'Erwartungen teilen', big ? 'Highlight des Tages' : 'Die peinlichste Geschichte', 'Stimmungsabfrage'];
+    else if (this.path() === 'pers' && s.q1 === 'Kennt sich') list = [big ? 'Dankbarkeitsrunde' : 'Rose und Dorn', 'Stimmungsabfrage', 'Highlight des Tages', 'Erwartungen teilen'];
+    else if (this.path() === 'pers') list = ['Erfolgserlebnisse', 'Persönliche Updates', 'Erfolge und Herausforderungen', 'Highlight des Tages'];
+    else list = [short ? 'Drei Worte' : 'Projekt-Update', 'Prioritäten-Sharing', 'Lernmomente', short ? 'Projekt-Update' : 'Drei Worte'];
+    return list.slice(0, Math.min(4, Math.max(2, this.props.methodCount ?? 3)));
+  }
+  renderVals() {
+    const s = this.state, ready = true, p = PATHS[this.path()], picked = this.methods(), list = Object.keys(M).filter((n) => picked.includes(n));
+    const cur = s.edit || QK.find((k) => !s[k]) || null;
+    const v = { toastVisible: !!s.toast, toastText: s.toast || '', canvasRef: this.canvasRef, panelRef: this.panelRef, closeRef: this.closeRef,
+      ready: ready && !s.edit, pathName: p.name, pathText: p.text, newGroup: s.q1 === 'Neu zusammengewürfelt', wide: s.wide,
+      q1Idx: Math.max(0, Q1.indexOf(s.q1 || Q1[1])), q1Val: s.q1 || Q1[1], q1Set: (e) => this.save({ q1: Q1[+e.target.value] }),
+      q2Idx: Q2.includes(s.q2) ? Q2.indexOf(s.q2) : 1, q2Val: Q2.includes(s.q2) ? s.q2 : Q2[1], q2Set: (e) => this.save({ q2: Q2[+e.target.value] }), note: s.note || '', setNote: (e) => this.save({ note: e.target.value }),
+      hasChosen: !!s.chosen && ready, chosenName: s.chosen || '', chosenDesc: s.chosen ? M[s.chosen] : '', chosenQ: s.chosen ? QS[s.chosen] : '',
+      copyChosen: () => this.copy(s.chosen + '\n' + M[s.chosen] + '\n' + QS[s.chosen], 'Kopiert.'),
+      done: () => { const h = [{ name: s.chosen, date: this.HM ? this.HM.fmtDate(this.HM.today()) : '' }, ...s.history].slice(0, 20); this.save({ history: h, chosen: null }); this.toast('Geist und Körper im selben Raum.'); this.rain(); },
+      showHistory: (this.props.showHistory ?? true) && s.history.length > 0, history: s.history, hasHistory: s.history.length > 0 && !s.chosen,
+      showOutro: this.props.showOutro ?? true, showBar: !!s.chosen && ready && !s.wide && !s.overlay,
+      clear: () => { this._pathToast = false; this.save({ q1: null, q2: null, q3: null, q4: null, chosen: null, edit: null, note: '', openM: null }); },
+      overlayOpen: !!s.overlay, ovName: s.overlay || '', ovDesc: s.overlay ? M[s.overlay] : '', ovCount: s.overlay ? 'Vorschlag ' + (list.indexOf(s.overlay) + 1) + ' von ' + list.length : '',
+      ovAlign: s.wide ? 'center' : 'flex-end', ovPad: s.wide ? '24px' : '0', ovRadius: s.wide ? '14px' : '20px 20px 0 0', ovAnim: s.wide ? 'popIn' : 'sheetUp',
+      close: () => this.closeOverlay(), stop: (e) => e.stopPropagation(),
+      ovNext: () => this.setState({ overlay: list[(list.indexOf(s.overlay) + 1) % list.length] }),
+      ovTake: () => { this.save({ chosen: s.overlay, overlay: null }, () => this.burstEl('[data-chosen]', 50)); this.toast('Möge der Check-in mit dir sein.'); },
+    };
+    const sets = { q1: Q1, q2: Q2, q3: Q3, q4: Q4 };
+    [['q1', Q1, v.q1Idx], ['q2', Q2, v.q2Idx]].forEach(([k, arr, idx]) => { arr.forEach((o, j) => { v[k + 'Lab_' + j] = { w: j === idx ? 600 : 400, c: j === idx ? '#1C2236' : '#4F5466', pick: () => this.save({ [k]: o }) }; });
+      v[k + 'Pos'] = (idx * 100 / (arr.length - 1)) + '%'; v[k + 'Shadow'] = '0 2px 8px rgba(28,34,54,0.25)' + (s.focusQ === k ? ', 0 0 0 3px #50BDC6' : ''); v[k + 'Focus'] = () => this.setState({ focusQ: k }); });
+    v.qBlur = () => this.setState({ focusQ: null });
+    QK.forEach((k, i) => {
+      this.chips(sets[k], s[k], (val) => this.answer(k, val)).forEach((c, j) => { v[k + 'Chips_' + j] = c; });
+      v['showQ' + (i + 1)] = cur === k;
+      v['sum' + (i + 1)] = { show: !!s[k] && cur !== k, val: s[k] || '', edit: () => this.setState({ edit: k }) };
+    });
+    const hist = s.history.length > 0, st = [ready, !!s.chosen, false];
+    const active = st.findIndex((d) => !d);
+    st.forEach((d, i) => { v['st' + (i + 1)] = { bar: d ? '#FECC32' : i === active ? '#1C2236' : '#CEDFF8', mark: d ? '✓' : '', cur: i === active ? 'step' : undefined }; });
+    const NP = 8, NF = Object.keys(M).length - NP, iP = s.iP || 0, iF = s.iF || 0;
+    const flip = (k, cur, n) => (d) => () => { clearTimeout(this['_ft' + k]); this.setState({ ['i' + k]: (cur + d + n) % n, ['prev' + k]: cur, ['dir' + k]: d }); this['_ft' + k] = setTimeout(() => this.setState({ ['prev' + k]: null }), 520); };
+    const stepP = flip('P', iP, NP), stepF = flip('F', iF, NF);
+    const noMo = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    const pose = (isTop, leaving, dir) => isTop ? { op: 1, tf: 'none', z: 3, vis: 'visible', pe: 'auto', tr: noMo ? 'none' : 'opacity 0.4s ease, transform 0.5s cubic-bezier(.2,.8,.2,1), border-color 0.25s' }
+      : leaving ? { op: 0, tf: dir > 0 ? 'translateX(-70%) rotate(-12deg)' : 'translateX(70%) rotate(12deg)', z: 4, vis: 'visible', pe: 'none', tr: noMo ? 'none' : 'opacity 0.4s ease, transform 0.5s cubic-bezier(.4,0,.2,1)' }
+      : { op: 0, tf: 'translateY(14px) scale(0.94)', z: 1, vis: 'hidden', pe: 'none', tr: 'none' };
+    v.stP = { count: (iP + 1) + ' von ' + NP, prev: stepP(-1), next: stepP(1) }; v.stF = { count: (iF + 1) + ' von ' + NF, prev: stepF(-1), next: stepF(1) };
+    v.recP = this.path() === 'pers'; v.recF = this.path() === 'fach';
+    Object.keys(M).forEach((n, i) => { const on = s.chosen === n, isP = i < NP; v['methods_' + i] = { ...pose(isP ? i === iP : i - NP === iF, isP ? i === s.prevP : i - NP === s.prevF, isP ? s.dirP : s.dirF), top: isP ? i === iP : i - NP === iF, next: isP ? stepP(1) : stepF(1), prevB: (e) => { e.stopPropagation(); (isP ? stepP(-1) : stepF(-1))(); }, nextB: (e) => { e.stopPropagation(); (isP ? stepP(1) : stepF(1))(); }, border: on ? '#50BDC6' : '#FFFFFF', btnLabel: on ? 'Gemerkt' : 'Merken', btnBg: on ? '#50BDC6' : '#FECC32',
+      take: (e) => { e && e.stopPropagation && e.stopPropagation(); if (on) { this.save({ chosen: null }); return; } this.save({ chosen: n }, () => this.burstEl('[data-chosen]', 50)); this.toast('Möge der Check-in mit dir sein.'); } }; });
+    return v;
+  }
+}
+</script>
+</body>
+</html>
